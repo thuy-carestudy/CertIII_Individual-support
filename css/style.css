@@ -148,3 +148,24 @@ nav a.active{background:var(--mint);border-radius:12px}
   background: #fff0ed;
   color: #963b2e;
   border-left: 4px solid #c65b49;
+
+.quiz-question label {
+  display: block;
+  padding: 7px 0;
+  cursor: pointer;
+}
+
+.quiz-question .feedback {
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.correct {
+  color: #246457;
+  font-weight: 600;
+}
+
+.incorrect {
+  color: #b54747;
+  font-weight: 600;
+}
