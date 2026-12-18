@@ -96,3 +96,55 @@ nav a.active{background:var(--mint);border-radius:12px}
     }
 }
 
+
+.quiz-question {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px;
+  margin: 18px 0;
+}
+
+.quiz-question label {
+  display: inline-block;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.quiz-question button {
+  display: block;
+  margin-top: 14px;
+  padding: 9px 18px;
+  background: var(--green2);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.quiz-question button:hover {
+  opacity: 0.9;
+}
+
+.feedback {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  line-height: 1.6;
+}
+
+.feedback:empty {
+  display: none;
+}
+
+.feedback.correct {
+  background: #e9f5ed;
+  color: #205c35;
+  border-left: 4px solid #32834c;
+}
+
+.feedback.incorrect {
+  background: #fff0ed;
+  color: #963b2e;
+  border-left: 4px solid #c65b49;
