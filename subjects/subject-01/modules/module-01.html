@@ -8,8 +8,45 @@
 
   <title>Module 1 – Introduction to the Human Body | CareStudy Australia</title>
 
-  <!-- Main website stylesheet -->
   <link rel="stylesheet" href="../../../css/style.css">
+
+  <style>
+    /* Vietnamese translation formatting */
+    .vi {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted, #687873);
+      font-style: italic;
+      font-weight: normal;
+    }
+
+    .vi-inline {
+      color: var(--muted, #687873);
+      font-style: italic;
+      font-weight: normal;
+    }
+
+    .lesson h3 .vi {
+      font-size: 0.85em;
+    }
+
+    .lesson figcaption .vi {
+      margin-top: 4px;
+    }
+
+    .lesson td .vi {
+      margin-top: 2px;
+    }
+
+    .quiz-question {
+      margin-bottom: 22px;
+    }
+
+    .quiz-question label {
+      display: inline-block;
+      margin: 5px 0;
+    }
+  </style>
 </head>
 
 <body>
@@ -32,64 +69,119 @@
   <p><span class="pill">MODULE 1 OF 14</span></p>
 
   <h2>🫀 Introduction to the Human Body</h2>
+  <p class="vi">Giới thiệu về cơ thể con người</p>
 
   <p class="muted">
     Understand basic body structures and how the body works.
+    <span class="vi">
+      Tìm hiểu các cấu trúc cơ bản của cơ thể và cách cơ thể hoạt động.
+    </span>
   </p>
 
-  <p><b>Study time:</b> 30–45 minutes</p>
+  <p>
+    <b>Study time:</b> 30–45 minutes
+    <span class="vi"><b>Thời gian học:</b> 30–45 phút</span>
+  </p>
 
   <article class="panel lesson">
 
     <!-- LEARNING OUTCOMES -->
     <h3>Learning outcomes</h3>
+    <p class="vi">Mục tiêu học tập</p>
 
     <p>By the end of this module, you should be able to:</p>
+    <p class="vi">Sau khi hoàn thành bài học này, bạn sẽ có thể:</p>
 
     <ul>
-      <li>Explain the difference between anatomy and physiology.</li>
-      <li>Identify the basic levels of body organisation.</li>
-      <li>Describe cells, tissues and organs.</li>
-      <li>Identify major body systems and their functions.</li>
-      <li>Explain why body systems work together.</li>
+      <li>
+        Explain the difference between anatomy and physiology.
+        <span class="vi">
+          Giải thích sự khác biệt giữa giải phẫu học và sinh lý học.
+        </span>
+      </li>
+      <li>
+        Identify the basic levels of body organisation.
+        <span class="vi">
+          Nhận biết các cấp độ tổ chức cơ bản của cơ thể.
+        </span>
+      </li>
+      <li>
+        Describe cells, tissues and organs.
+        <span class="vi">Mô tả tế bào, mô và cơ quan.</span>
+      </li>
+      <li>
+        Identify major body systems and their functions.
+        <span class="vi">
+          Nhận biết các hệ cơ quan chính và chức năng của chúng.
+        </span>
+      </li>
+      <li>
+        Explain why body systems work together.
+        <span class="vi">
+          Giải thích tại sao các hệ cơ quan phối hợp hoạt động với nhau.
+        </span>
+      </li>
     </ul>
 
     <hr>
 
     <!-- SECTION 1 -->
     <h3>1. Anatomy and physiology</h3>
+    <p class="vi">Giải phẫu học và sinh lý học</p>
 
     <p>
       <b>Anatomy (Giải phẫu học):</b>
       The study of the structure of the human body.
+      <span class="vi">
+        Là ngành khoa học nghiên cứu cấu trúc của cơ thể con người.
+      </span>
     </p>
 
     <p>
       <b>Physiology (Sinh lý học):</b>
       The study of how the body and its organs work.
+      <span class="vi">
+        Là ngành khoa học nghiên cứu cách cơ thể và các cơ quan hoạt động.
+      </span>
     </p>
 
     <figure>
-     src="../../../assets/images/human-organs.png"
-    alt="Major organs of the human body"
-    class="lesson-image">
+      <img src="../../../assets/images/human-organs.png"
+           alt="Major organs of the human body"
+           class="lesson-image">
+
+      <figcaption class="muted">
+        Major organs of the human body.
+        <span class="vi">
+          Các cơ quan chính trong cơ thể con người.
+        </span>
+      </figcaption>
     </figure>
 
     <p>
       <b>Aged-care example:</b>
-      A support worker understands that the heart pumps blood
-      around the body. If a resident becomes unusually breathless,
-      the worker should stop the activity and report the change.
+      A support worker understands that the heart pumps blood around the body.
+      If a resident becomes unusually breathless, the worker should stop the
+      activity and report the change.
+      <span class="vi">
+        <b>Ví dụ trong chăm sóc người cao tuổi:</b>
+        Nhân viên hỗ trợ hiểu rằng tim bơm máu đi khắp cơ thể.
+        Nếu người được chăm sóc bị khó thở bất thường, nhân viên cần dừng
+        hoạt động và báo cáo sự thay đổi này.
+      </span>
     </p>
 
     <hr>
 
     <!-- SECTION 2 -->
     <h3>2. Levels of body organisation</h3>
+    <p class="vi">Các cấp độ tổ chức của cơ thể</p>
 
     <p>
-      The human body is organised from small structures
-      to the complete body.
+      The human body is organised from small structures to the complete body.
+      <span class="vi">
+        Cơ thể con người được tổ chức từ những cấu trúc nhỏ đến toàn bộ cơ thể.
+      </span>
     </p>
 
     <figure>
@@ -98,33 +190,65 @@
            class="lesson-image">
 
       <figcaption class="muted">
-        Body organisation: cells → tissues → organs →
-        organ systems → organism.
+        Body organisation: cells → tissues → organs → organ systems → organism.
+        <span class="vi">
+          Tổ chức cơ thể: tế bào → mô → cơ quan → hệ cơ quan → cơ thể hoàn chỉnh.
+        </span>
       </figcaption>
     </figure>
 
     <ul>
-      <li><b>Cell (Tế bào):</b> The smallest living unit.</li>
-      <li><b>Tissue (Mô):</b> A group of similar cells working together.</li>
-      <li><b>Organ (Cơ quan):</b> Different tissues working together, such as the heart.</li>
-      <li><b>Organ system (Hệ cơ quan):</b> Organs working together.</li>
-      <li><b>Organism (Cơ thể):</b> The complete human body.</li>
+      <li>
+        <b>Cell (Tế bào):</b> The smallest living unit.
+        <span class="vi">Đơn vị sống nhỏ nhất của cơ thể.</span>
+      </li>
+      <li>
+        <b>Tissue (Mô):</b> A group of similar cells working together.
+        <span class="vi">
+          Một nhóm tế bào tương tự cùng phối hợp hoạt động.
+        </span>
+      </li>
+      <li>
+        <b>Organ (Cơ quan):</b> Different tissues working together, such as the heart.
+        <span class="vi">
+          Nhiều loại mô khác nhau phối hợp hoạt động, ví dụ như tim.
+        </span>
+      </li>
+      <li>
+        <b>Organ system (Hệ cơ quan):</b> Organs working together.
+        <span class="vi">
+          Các cơ quan phối hợp hoạt động với nhau.
+        </span>
+      </li>
+      <li>
+        <b>Organism (Cơ thể):</b> The complete human body.
+        <span class="vi">Toàn bộ cơ thể con người.</span>
+      </li>
     </ul>
 
     <div class="fact">
       <b>Remember:</b>
-      Cells form tissues, tissues form organs,
-      and organs work together in body systems.
+      Cells form tissues, tissues form organs, and organs work together in body systems.
+      <span class="vi">
+        <b>Ghi nhớ:</b>
+        Tế bào tạo thành mô, mô tạo thành cơ quan và các cơ quan phối hợp
+        hoạt động trong các hệ cơ quan.
+      </span>
     </div>
 
     <hr>
 
     <!-- SECTION 3 -->
     <h3>3. Cells and tissues</h3>
+    <p class="vi">Tế bào và mô</p>
 
     <p>
-      <b>Cells (Tế bào)</b> are the basic building blocks
-      of the body. Different cells have different functions.
+      <b>Cells (Tế bào)</b> are the basic building blocks of the body.
+      Different cells have different functions.
+      <span class="vi">
+        Tế bào là những đơn vị cấu tạo cơ bản của cơ thể.
+        Các loại tế bào khác nhau có những chức năng khác nhau.
+      </span>
     </p>
 
     <figure>
@@ -134,38 +258,97 @@
 
       <figcaption class="muted">
         Basic parts of an animal cell.
+        <span class="vi">
+          Các thành phần cơ bản của tế bào động vật.
+        </span>
       </figcaption>
     </figure>
 
-    <p>Important cell parts:</p>
+    <p>
+      <b>Important cell parts:</b>
+      <span class="vi">Các thành phần quan trọng của tế bào:</span>
+    </p>
 
     <ul>
-      <li><b>Cell membrane (Màng tế bào):</b> Controls what enters and leaves the cell.</li>
-      <li><b>Nucleus (Nhân tế bào):</b> Contains genetic information and controls cell activities.</li>
-      <li><b>Cytoplasm (Tế bào chất):</b> Material inside the cell where many activities occur.</li>
-      <li><b>Mitochondria (Ty thể):</b> Produce energy for the cell.</li>
+      <li>
+        <b>Cell membrane (Màng tế bào):</b>
+        Controls what enters and leaves the cell.
+        <span class="vi">
+          Kiểm soát những chất đi vào và đi ra khỏi tế bào.
+        </span>
+      </li>
+      <li>
+        <b>Nucleus (Nhân tế bào):</b>
+        Contains genetic information and controls cell activities.
+        <span class="vi">
+          Chứa thông tin di truyền và điều khiển các hoạt động của tế bào.
+        </span>
+      </li>
+      <li>
+        <b>Cytoplasm (Tế bào chất):</b>
+        Material inside the cell where many activities occur.
+        <span class="vi">
+          Chất bên trong tế bào, nơi diễn ra nhiều hoạt động của tế bào.
+        </span>
+      </li>
+      <li>
+        <b>Mitochondria (Ty thể):</b>
+        Produce energy for the cell.
+        <span class="vi">Sản xuất năng lượng cho tế bào.</span>
+      </li>
     </ul>
 
-    <p><b>Four main types of tissue:</b></p>
+    <p>
+      <b>Four main types of tissue:</b>
+      <span class="vi">Bốn loại mô chính:</span>
+    </p>
 
     <ul>
-      <li><b>Epithelial tissue (Mô biểu mô):</b> Covers and protects body surfaces.</li>
-      <li><b>Connective tissue (Mô liên kết):</b> Supports and connects body structures.</li>
-      <li><b>Muscle tissue (Mô cơ):</b> Helps the body move.</li>
-      <li><b>Nervous tissue (Mô thần kinh):</b> Sends messages around the body.</li>
+      <li>
+        <b>Epithelial tissue (Mô biểu mô):</b>
+        Covers and protects body surfaces.
+        <span class="vi">
+          Bao phủ và bảo vệ các bề mặt của cơ thể.
+        </span>
+      </li>
+      <li>
+        <b>Connective tissue (Mô liên kết):</b>
+        Supports and connects body structures.
+        <span class="vi">
+          Nâng đỡ và liên kết các cấu trúc của cơ thể.
+        </span>
+      </li>
+      <li>
+        <b>Muscle tissue (Mô cơ):</b>
+        Helps the body move.
+        <span class="vi">Giúp cơ thể vận động.</span>
+      </li>
+      <li>
+        <b>Nervous tissue (Mô thần kinh):</b>
+        Sends messages around the body.
+        <span class="vi">
+          Truyền tín hiệu và thông tin trong cơ thể.
+        </span>
+      </li>
     </ul>
 
     <p>
       <b>Aged-care example:</b>
-      Skin is made up of different tissues. Older people may
-      have more fragile skin, so support workers should use
-      gentle handling and follow skin-care plans.
+      Skin is made up of different tissues. Older people may have more fragile
+      skin, so support workers should use gentle handling and follow skin-care plans.
+      <span class="vi">
+        <b>Ví dụ trong chăm sóc người cao tuổi:</b>
+        Da được cấu tạo từ nhiều loại mô khác nhau. Da của người cao tuổi
+        có thể dễ bị tổn thương hơn, vì vậy nhân viên hỗ trợ cần thao tác nhẹ
+        nhàng và tuân thủ kế hoạch chăm sóc da.
+      </span>
     </p>
 
     <hr>
 
     <!-- SECTION 4 -->
     <h3>4. Major organs and their functions</h3>
+    <p class="vi">Các cơ quan chính và chức năng</p>
 
     <figure>
       <img src="../../../assets/images/body-organs.png"
@@ -174,27 +357,61 @@
 
       <figcaption class="muted">
         Location of major organs.
+        <span class="vi">Vị trí của các cơ quan chính trong cơ thể.</span>
       </figcaption>
     </figure>
 
     <ul>
-      <li><b>Brain (Não):</b> Controls thoughts, movement and body functions.</li>
-      <li><b>Heart (Tim):</b> Pumps blood around the body.</li>
-      <li><b>Lungs (Phổi):</b> Take oxygen into the body and remove carbon dioxide.</li>
-      <li><b>Liver (Gan):</b> Processes nutrients and helps remove harmful substances.</li>
-      <li><b>Stomach (Dạ dày):</b> Helps break down food.</li>
-      <li><b>Kidneys (Thận):</b> Filter blood and produce urine.</li>
-      <li><b>Skin (Da):</b> Protects the body and helps regulate temperature.</li>
+      <li>
+        <b>Brain (Não):</b> Controls thoughts, movement and body functions.
+        <span class="vi">
+          Điều khiển suy nghĩ, vận động và các chức năng của cơ thể.
+        </span>
+      </li>
+      <li>
+        <b>Heart (Tim):</b> Pumps blood around the body.
+        <span class="vi">Bơm máu đi khắp cơ thể.</span>
+      </li>
+      <li>
+        <b>Lungs (Phổi):</b> Take oxygen into the body and remove carbon dioxide.
+        <span class="vi">
+          Đưa oxy vào cơ thể và thải khí carbon dioxide ra ngoài.
+        </span>
+      </li>
+      <li>
+        <b>Liver (Gan):</b> Processes nutrients and helps remove harmful substances.
+        <span class="vi">
+          Chuyển hoá chất dinh dưỡng và hỗ trợ loại bỏ các chất có hại.
+        </span>
+      </li>
+      <li>
+        <b>Stomach (Dạ dày):</b> Helps break down food.
+        <span class="vi">Giúp phân giải thức ăn.</span>
+      </li>
+      <li>
+        <b>Kidneys (Thận):</b> Filter blood and produce urine.
+        <span class="vi">Lọc máu và tạo nước tiểu.</span>
+      </li>
+      <li>
+        <b>Skin (Da):</b> Protects the body and helps regulate temperature.
+        <span class="vi">
+          Bảo vệ cơ thể và giúp điều hoà thân nhiệt.
+        </span>
+      </li>
     </ul>
 
     <hr>
 
     <!-- SECTION 5 -->
     <h3>5. Major body systems</h3>
+    <p class="vi">Các hệ cơ quan chính</p>
 
     <p>
-      A body system is a group of organs that work together
-      to perform a function.
+      A body system is a group of organs that work together to perform a function.
+      <span class="vi">
+        Hệ cơ quan là một nhóm các cơ quan phối hợp hoạt động để thực hiện
+        một chức năng nhất định.
+      </span>
     </p>
 
     <figure>
@@ -204,89 +421,88 @@
 
       <figcaption class="muted">
         Examples of the major body systems.
+        <span class="vi">
+          Ví dụ về các hệ cơ quan chính của cơ thể.
+        </span>
       </figcaption>
     </figure>
 
     <ul>
-      <li><b>Cardiovascular (Hệ tim mạch):</b> Circulates blood.</li>
-      <li><b>Respiratory (Hệ hô hấp):</b> Supports breathing.</li>
-      <li><b>Musculoskeletal (Hệ cơ xương):</b> Supports movement and posture.</li>
-      <li><b>Nervous (Hệ thần kinh):</b> Controls and coordinates body activities.</li>
-      <li><b>Digestive (Hệ tiêu hoá):</b> Breaks down food and absorbs nutrients.</li>
-      <li><b>Urinary (Hệ tiết niệu):</b> Removes waste through urine.</li>
-      <li><b>Endocrine (Hệ nội tiết):</b> Produces hormones.</li>
-      <li><b>Integumentary (Hệ da):</b> Protects the body.</li>
-      <li><b>Immune (Hệ miễn dịch):</b> Helps protect against infection.</li>
-      <li><b>Reproductive (Hệ sinh sản):</b> Supports reproduction.</li>
+      <li>
+        <b>Cardiovascular (Hệ tim mạch):</b> Circulates blood.
+        <span class="vi">Vận chuyển máu đi khắp cơ thể.</span>
+      </li>
+      <li>
+        <b>Respiratory (Hệ hô hấp):</b> Supports breathing.
+        <span class="vi">Thực hiện chức năng hô hấp.</span>
+      </li>
+      <li>
+        <b>Musculoskeletal (Hệ cơ xương):</b> Supports movement and posture.
+        <span class="vi">Hỗ trợ vận động và duy trì tư thế.</span>
+      </li>
+      <li>
+        <b>Nervous (Hệ thần kinh):</b> Controls and coordinates body activities.
+        <span class="vi">
+          Điều khiển và phối hợp các hoạt động của cơ thể.
+        </span>
+      </li>
+      <li>
+        <b>Digestive (Hệ tiêu hoá):</b> Breaks down food and absorbs nutrients.
+        <span class="vi">
+          Phân giải thức ăn và hấp thụ chất dinh dưỡng.
+        </span>
+      </li>
+      <li>
+        <b>Urinary (Hệ tiết niệu):</b> Removes waste through urine.
+        <span class="vi">Loại bỏ chất thải qua nước tiểu.</span>
+      </li>
+      <li>
+        <b>Endocrine (Hệ nội tiết):</b> Produces hormones.
+        <span class="vi">
+          Sản xuất hormone điều hoà các hoạt động của cơ thể.
+        </span>
+      </li>
+      <li>
+        <b>Integumentary (Hệ da):</b> Protects the body.
+        <span class="vi">Bảo vệ cơ thể.</span>
+      </li>
+      <li>
+        <b>Immune (Hệ miễn dịch):</b> Helps protect against infection.
+        <span class="vi">Giúp bảo vệ cơ thể khỏi nhiễm trùng.</span>
+      </li>
+      <li>
+        <b>Reproductive (Hệ sinh sản):</b> Supports reproduction.
+        <span class="vi">Thực hiện chức năng sinh sản.</span>
+      </li>
     </ul>
 
     <hr>
 
     <!-- SECTION 6 -->
-    <h3>6. Anatomical position and directions</h3>
-
-    <p><b>Tư thế và hướng giải phẫu</b></p>
-
-    <p>
-      The standard anatomical position is standing upright,
-      facing forwards, with arms at the sides and palms
-      facing forwards. Left and right refer to the person's
-      own body.
-    </p>
-
-    <figure>
-      <img src="../../../assets/images/anatomical-position-directions.png"
-           alt="Human body in anatomical position showing anatomical directions"
-           class="lesson-image">
-
-      <figcaption class="muted">
-        Anatomical position and directional terms:
-        standard reference points used to describe the
-        location of body structures.
-      </figcaption>
-    </figure>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Term</th>
-            <th>Vietnamese</th>
-            <th>Meaning</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          <tr><td>Superior</td><td>Phía trên</td><td>Towards the head</td></tr>
-          <tr><td>Inferior</td><td>Phía dưới</td><td>Towards the feet</td></tr>
-          <tr><td>Anterior</td><td>Phía trước</td><td>Front of body</td></tr>
-          <tr><td>Posterior</td><td>Phía sau</td><td>Back of body</td></tr>
-          <tr><td>Medial</td><td>Phía trong</td><td>Towards midline</td></tr>
-          <tr><td>Lateral</td><td>Phía ngoài</td><td>Away from midline</td></tr>
-          <tr><td>Proximal</td><td>Gần gốc</td><td>Closer to trunk</td></tr>
-          <tr><td>Distal</td><td>Xa gốc</td><td>Further from trunk</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <hr>
-
-    <!-- SECTION 7 -->
-    <h3>7. How body systems work together</h3>
+    <h3>6. How body systems work together</h3>
+    <p class="vi">Cách các hệ cơ quan phối hợp hoạt động</p>
 
     <p>
-      The human body is made up of different organ systems.
-      Although each system has its own functions, they do not
-      work independently. Instead, they work together to keep
-      the body alive, healthy and functioning.
+      The human body is made up of different organ systems. Although each
+      system has its own functions, they do not work independently. Instead,
+      they work together to keep the body alive, healthy and functioning.
+      <span class="vi">
+        Cơ thể con người bao gồm nhiều hệ cơ quan khác nhau. Mặc dù mỗi hệ
+        có chức năng riêng, chúng không hoạt động độc lập mà phối hợp với
+        nhau để duy trì sự sống, sức khoẻ và hoạt động bình thường của cơ thể.
+      </span>
     </p>
 
     <h3>Watch and Learn: How the Human Body Works</h3>
+    <p class="vi">Xem và học: Cách cơ thể con người hoạt động</p>
 
     <p>
-      Watch the video below to develop your understanding of
-      how the different parts and systems of the human body
-      work together.
+      Watch the video below to develop your understanding of how the different
+      parts and systems of the human body work together.
+      <span class="vi">
+        Xem video dưới đây để hiểu rõ hơn cách các bộ phận và hệ cơ quan
+        khác nhau phối hợp hoạt động.
+      </span>
     </p>
 
     <div class="video-container">
@@ -299,130 +515,316 @@
     </div>
 
     <p class="muted">
-      Learning tip: Pay attention to how the brain, heart,
-      lungs, muscles and bones contribute to body functions.
+      <b>Learning tip:</b>
+      Pay attention to how the brain, heart, lungs, muscles and bones
+      contribute to body functions.
+      <span class="vi">
+        <b>Mẹo học tập:</b>
+        Chú ý cách não, tim, phổi, cơ và xương phối hợp để thực hiện
+        các chức năng của cơ thể.
+      </span>
     </p>
 
-    <p><b>Example: Walking</b></p>
+    <p>
+      <b>Example: Walking</b>
+      <span class="vi">Ví dụ: Hoạt động đi bộ</span>
+    </p>
 
     <ul>
-      <li>The brain sends messages to the muscles.</li>
-      <li>The muscles and bones help the body move.</li>
-      <li>The lungs provide oxygen.</li>
-      <li>The heart pumps oxygen-rich blood to the muscles.</li>
+      <li>
+        The brain sends messages to the muscles.
+        <span class="vi">Não gửi tín hiệu đến các cơ.</span>
+      </li>
+      <li>
+        The muscles and bones help the body move.
+        <span class="vi">Cơ và xương giúp cơ thể vận động.</span>
+      </li>
+      <li>
+        The lungs provide oxygen.
+        <span class="vi">Phổi cung cấp oxy.</span>
+      </li>
+      <li>
+        The heart pumps oxygen-rich blood to the muscles.
+        <span class="vi">Tim bơm máu giàu oxy đến các cơ.</span>
+      </li>
     </ul>
 
     <p>
       <b>Aged-care example:</b>
-      An older resident becomes tired and breathless while
-      walking. Several body systems may be involved. Stop
-      the activity, help the person rest safely and report
-      the change according to workplace procedures.
+      An older resident becomes tired and breathless while walking. Several
+      body systems may be involved. Stop the activity, help the person rest
+      safely and report the change according to workplace procedures.
+      <span class="vi">
+        <b>Ví dụ trong chăm sóc người cao tuổi:</b>
+        Một người cao tuổi cảm thấy mệt và khó thở khi đi bộ. Nhiều hệ cơ quan
+        có thể liên quan. Hãy dừng hoạt động, hỗ trợ người đó nghỉ ngơi an toàn
+        và báo cáo sự thay đổi theo quy trình tại nơi làm việc.
+      </span>
     </p>
 
     <hr>
 
-    <!-- SECTION 8 -->
-    <h3>8. Homeostasis – keeping the body balanced</h3>
+    <!-- SECTION 7 -->
+    <h3>7. Homeostasis – keeping the body balanced</h3>
+    <p class="vi">Cân bằng nội môi – duy trì sự ổn định của cơ thể</p>
 
     <p>
-      <b>Homeostasis (Cân bằng nội môi)</b> is the body's
-      ability to maintain a stable internal environment.
+      <b>Homeostasis (Cân bằng nội môi)</b> is the body's ability to maintain
+      a stable internal environment.
+      <span class="vi">
+        Là khả năng của cơ thể duy trì môi trường bên trong tương đối ổn định.
+      </span>
     </p>
 
-    <p>Examples include:</p>
+    <p>
+      <b>Examples include:</b>
+      <span class="vi">Các ví dụ bao gồm:</span>
+    </p>
 
     <ul>
-      <li>Maintaining body temperature.</li>
-      <li>Keeping blood glucose within a healthy range.</li>
-      <li>Maintaining fluid balance.</li>
+      <li>
+        Maintaining body temperature.
+        <span class="vi">Duy trì thân nhiệt ổn định.</span>
+      </li>
+      <li>
+        Keeping blood glucose within a healthy range.
+        <span class="vi">
+          Duy trì lượng đường trong máu trong giới hạn phù hợp.
+        </span>
+      </li>
+      <li>
+        Maintaining fluid balance.
+        <span class="vi">Duy trì cân bằng chất lỏng trong cơ thể.</span>
+      </li>
     </ul>
 
     <p>
       <b>Aged-care example:</b>
-      An older person may become dehydrated if they do not
-      drink enough fluids. Support hydration according to
-      their care plan and report signs of dehydration.
+      An older person may become dehydrated if they do not drink enough fluids.
+      Support hydration according to their care plan and report signs of dehydration.
+      <span class="vi">
+        <b>Ví dụ trong chăm sóc người cao tuổi:</b>
+        Người cao tuổi có thể bị mất nước nếu không uống đủ chất lỏng.
+        Hỗ trợ người đó uống nước theo kế hoạch chăm sóc và báo cáo các dấu hiệu
+        mất nước.
+      </span>
     </p>
 
     <div class="fact">
       <b>Remember:</b>
-      The body works continuously to maintain balance.
-      Changes in health can affect this balance.
+      The body works continuously to maintain balance. Changes in health
+      can affect this balance.
+      <span class="vi">
+        <b>Ghi nhớ:</b>
+        Cơ thể liên tục hoạt động để duy trì sự cân bằng. Những thay đổi về
+        sức khoẻ có thể ảnh hưởng đến trạng thái cân bằng này.
+      </span>
     </div>
 
     <hr>
 
     <!-- QUICK REVISION -->
     <h3>Quick revision</h3>
+    <p class="vi">Ôn tập nhanh</p>
 
     <ul>
-      <li>Anatomy = body structure.</li>
-      <li>Physiology = how the body works.</li>
-      <li>Cells form tissues, tissues form organs.</li>
-      <li>Organs work together in body systems.</li>
-      <li>Homeostasis = maintaining internal balance.</li>
+      <li>
+        Anatomy = body structure.
+        <span class="vi">Giải phẫu học = cấu trúc cơ thể.</span>
+      </li>
+      <li>
+        Physiology = how the body works.
+        <span class="vi">Sinh lý học = cách cơ thể hoạt động.</span>
+      </li>
+      <li>
+        Cells form tissues, tissues form organs.
+        <span class="vi">Tế bào tạo thành mô, mô tạo thành cơ quan.</span>
+      </li>
+      <li>
+        Organs work together in body systems.
+        <span class="vi">
+          Các cơ quan phối hợp hoạt động trong các hệ cơ quan.
+        </span>
+      </li>
+      <li>
+        Homeostasis = maintaining internal balance.
+        <span class="vi">
+          Cân bằng nội môi = duy trì sự ổn định bên trong cơ thể.
+        </span>
+      </li>
     </ul>
 
     <hr>
 
     <!-- KNOWLEDGE CHECK -->
     <h3>Knowledge check</h3>
+    <p class="vi">Kiểm tra kiến thức</p>
 
     <p>Choose the best answer for each question.</p>
+    <p class="vi">Chọn câu trả lời đúng nhất cho mỗi câu hỏi.</p>
 
     <div class="quiz-question" data-answer="b">
-      <p><b>1. What does anatomy study?</b></p>
-      <label><input type="radio" name="q1" value="a"> How the body works</label><br>
-      <label><input type="radio" name="q1" value="b"> Body structure</label><br>
-      <label><input type="radio" name="q1" value="c"> Food and nutrition</label>
+      <p>
+        <b>1. What does anatomy study?</b>
+        <span class="vi">Giải phẫu học nghiên cứu điều gì?</span>
+      </p>
+
+      <label>
+        <input type="radio" name="q1" value="a">
+        How the body works
+        <span class="vi-inline">– Cách cơ thể hoạt động</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q1" value="b">
+        Body structure
+        <span class="vi-inline">– Cấu trúc cơ thể</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q1" value="c">
+        Food and nutrition
+        <span class="vi-inline">– Thức ăn và dinh dưỡng</span>
+      </label>
+
       <button type="button" onclick="checkAnswer(this)">Check answer</button>
       <p class="feedback" aria-live="polite"></p>
     </div>
 
     <div class="quiz-question" data-answer="c">
-      <p><b>2. What is the basic building block of the body?</b></p>
-      <label><input type="radio" name="q2" value="a"> Organ</label><br>
-      <label><input type="radio" name="q2" value="b"> Tissue</label><br>
-      <label><input type="radio" name="q2" value="c"> Cell</label>
+      <p>
+        <b>2. What is the basic building block of the body?</b>
+        <span class="vi">Đơn vị cấu tạo cơ bản của cơ thể là gì?</span>
+      </p>
+
+      <label>
+        <input type="radio" name="q2" value="a">
+        Organ
+        <span class="vi-inline">– Cơ quan</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q2" value="b">
+        Tissue
+        <span class="vi-inline">– Mô</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q2" value="c">
+        Cell
+        <span class="vi-inline">– Tế bào</span>
+      </label>
+
       <button type="button" onclick="checkAnswer(this)">Check answer</button>
       <p class="feedback" aria-live="polite"></p>
     </div>
 
     <div class="quiz-question" data-answer="a">
-      <p><b>3. Which tissue helps the body move?</b></p>
-      <label><input type="radio" name="q3" value="a"> Muscle tissue</label><br>
-      <label><input type="radio" name="q3" value="b"> Nervous tissue</label><br>
-      <label><input type="radio" name="q3" value="c"> Epithelial tissue</label>
+      <p>
+        <b>3. Which tissue helps the body move?</b>
+        <span class="vi">Loại mô nào giúp cơ thể vận động?</span>
+      </p>
+
+      <label>
+        <input type="radio" name="q3" value="a">
+        Muscle tissue
+        <span class="vi-inline">– Mô cơ</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q3" value="b">
+        Nervous tissue
+        <span class="vi-inline">– Mô thần kinh</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q3" value="c">
+        Epithelial tissue
+        <span class="vi-inline">– Mô biểu mô</span>
+      </label>
+
       <button type="button" onclick="checkAnswer(this)">Check answer</button>
       <p class="feedback" aria-live="polite"></p>
     </div>
 
     <div class="quiz-question" data-answer="b">
-      <p><b>4. What is the main function of the heart?</b></p>
-      <label><input type="radio" name="q4" value="a"> Digest food</label><br>
-      <label><input type="radio" name="q4" value="b"> Pump blood</label><br>
-      <label><input type="radio" name="q4" value="c"> Produce urine</label>
+      <p>
+        <b>4. What is the main function of the heart?</b>
+        <span class="vi">Chức năng chính của tim là gì?</span>
+      </p>
+
+      <label>
+        <input type="radio" name="q4" value="a">
+        Digest food
+        <span class="vi-inline">– Tiêu hoá thức ăn</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q4" value="b">
+        Pump blood
+        <span class="vi-inline">– Bơm máu</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q4" value="c">
+        Produce urine
+        <span class="vi-inline">– Tạo nước tiểu</span>
+      </label>
+
       <button type="button" onclick="checkAnswer(this)">Check answer</button>
       <p class="feedback" aria-live="polite"></p>
     </div>
 
     <div class="quiz-question" data-answer="b">
-      <p><b>5. What does homeostasis mean?</b></p>
-      <label><input type="radio" name="q5" value="a"> Body movement</label><br>
-      <label><input type="radio" name="q5" value="b"> Maintaining internal balance</label><br>
-      <label><input type="radio" name="q5" value="c"> Breaking down food</label>
+      <p>
+        <b>5. What does homeostasis mean?</b>
+        <span class="vi">Cân bằng nội môi có nghĩa là gì?</span>
+      </p>
+
+      <label>
+        <input type="radio" name="q5" value="a">
+        Body movement
+        <span class="vi-inline">– Sự vận động của cơ thể</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q5" value="b">
+        Maintaining internal balance
+        <span class="vi-inline">– Duy trì cân bằng bên trong cơ thể</span>
+      </label><br>
+
+      <label>
+        <input type="radio" name="q5" value="c">
+        Breaking down food
+        <span class="vi-inline">– Phân giải thức ăn</span>
+      </label>
+
       <button type="button" onclick="checkAnswer(this)">Check answer</button>
       <p class="feedback" aria-live="polite"></p>
     </div>
 
     <script>
       const explanations = {
-        q1: "Anatomy studies the structure of the human body, including organs, tissues and body parts.",
-        q2: "The cell is the basic structural and functional unit of the human body. Cells join together to form tissues.",
-        q3: "Muscle tissue contracts and relaxes to produce movement. It also helps maintain posture.",
-        q4: "The heart pumps blood around the body, delivering oxygen and nutrients to tissues.",
-        q5: "Homeostasis is the process of maintaining a relatively stable internal environment, such as body temperature and blood glucose."
+        q1: {
+          en: "Anatomy studies the structure of the human body, including organs, tissues and body parts.",
+          vi: "Giải phẫu học nghiên cứu cấu trúc cơ thể con người, bao gồm các cơ quan, mô và bộ phận cơ thể."
+        },
+        q2: {
+          en: "The cell is the basic structural and functional unit of the human body. Cells join together to form tissues.",
+          vi: "Tế bào là đơn vị cấu trúc và chức năng cơ bản của cơ thể. Các tế bào kết hợp với nhau để tạo thành mô."
+        },
+        q3: {
+          en: "Muscle tissue contracts and relaxes to produce movement. It also helps maintain posture.",
+          vi: "Mô cơ co lại và giãn ra để tạo ra chuyển động. Mô cơ cũng giúp duy trì tư thế."
+        },
+        q4: {
+          en: "The heart pumps blood around the body, delivering oxygen and nutrients to tissues.",
+          vi: "Tim bơm máu đi khắp cơ thể, cung cấp oxy và chất dinh dưỡng cho các mô."
+        },
+        q5: {
+          en: "Homeostasis is the process of maintaining a relatively stable internal environment, such as body temperature and blood glucose.",
+          vi: "Cân bằng nội môi là quá trình duy trì môi trường bên trong cơ thể tương đối ổn định, chẳng hạn như thân nhiệt và lượng đường trong máu."
+        }
       };
 
       function checkAnswer(button) {
@@ -432,7 +834,10 @@
         const feedback = question.querySelector(".feedback");
 
         if (!selected) {
-          feedback.textContent = "Please select an answer before checking.";
+          feedback.innerHTML =
+            "Please select an answer before checking." +
+            "<span class='vi'>Vui lòng chọn câu trả lời trước khi kiểm tra.</span>";
+
           feedback.className = "feedback incorrect";
           return;
         }
@@ -446,15 +851,21 @@
 
         if (selected.value === correctAnswer) {
           feedback.innerHTML =
-            "✓ Correct! Well done.<br><b>Explanation:</b> " +
-            explanations[questionName];
+            "✓ Correct! Well done." +
+            "<span class='vi'>Chính xác! Làm tốt lắm.</span>" +
+            "<br><b>Explanation:</b> " + explanations[questionName].en +
+            "<span class='vi'>" + explanations[questionName].vi + "</span>";
 
           feedback.className = "feedback correct";
 
         } else {
           feedback.innerHTML =
-            "✗ Incorrect.<br><b>Correct answer:</b> " + correctLabel +
-            "<br><b>Explanation:</b> " + explanations[questionName];
+            "✗ Incorrect." +
+            "<span class='vi'>Chưa chính xác.</span>" +
+            "<br><b>Correct answer:</b> " + correctLabel +
+            "<span class='vi'>Đáp án đúng được hiển thị ở trên.</span>" +
+            "<br><b>Explanation:</b> " + explanations[questionName].en +
+            "<span class='vi'>" + explanations[questionName].vi + "</span>";
 
           feedback.className = "feedback incorrect";
         }
@@ -470,12 +881,15 @@
 
     <a class="back" href="../index.html">
       ← Back to Subject 1
+      <span class="vi">Quay lại Chủ đề 1</span>
     </a>
 
     <a class="module" href="module-02.html">
       <span class="grow">
         <b>Next: Module 2</b>
+        <span class="vi">Tiếp theo: Bài học 2</span>
         <span class="small">Medical Terminology and Body Organisation</span>
+        <span class="vi">Thuật ngữ y khoa và tổ chức cơ thể</span>
       </span>
       <span>›</span>
     </a>
@@ -489,7 +903,17 @@
 
   <p>
     Independent study resource for learning and assessment preparation.
+    <span class="vi">
+      Tài liệu học tập độc lập nhằm hỗ trợ việc học và chuẩn bị đánh giá.
+    </span>
+  </p>
+
+  <p>
     Not an accredited qualification or nationally recognised competency assessment.
+    <span class="vi">
+      Đây không phải là bằng cấp được công nhận hoặc bài đánh giá năng lực
+      được công nhận trên toàn quốc.
+    </span>
   </p>
 </footer>
 
