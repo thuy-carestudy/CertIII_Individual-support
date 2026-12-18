@@ -1,20 +1,221 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Reporting Health Concerns and Applying Knowledge | CareStudy Australia</title>
+  <meta name="description" content="Learn how to recognise changes in health, report concerns, document observations and apply knowledge of healthy body systems in aged care.">
+  <title>Module 14: Reporting Health Concerns and Applying Knowledge | CareStudy Australia</title>
   <link rel="stylesheet" href="../../../css/style.css">
+
+  <style>
+    /* MODULE 14 – STUDENT LEARNING DESIGN */
+
+    .module-intro {
+      padding: 24px;
+      border-radius: 12px;
+      background: var(--card-bg, #f3f6f8);
+      margin-bottom: 24px;
+    }
+
+    .module-tag {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background: #e1eee7;
+      color: #245c43;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin: 3px 4px 3px 0;
+    }
+
+    .study-pathway {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .pathway-card {
+      padding: 16px;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 10px;
+      background: var(--card-bg, #fff);
+    }
+
+    .pathway-card h4 {
+      margin-top: 0;
+    }
+
+    .essential-box {
+      border-left: 5px solid #39835d;
+      padding: 15px 18px;
+      margin: 20px 0;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 6px;
+    }
+
+    .warning-box {
+      border-left: 5px solid #c47b30;
+      padding: 15px 18px;
+      margin: 20px 0;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 6px;
+    }
+
+    .case-study {
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 24px 0;
+      background: var(--card-bg, #fff);
+    }
+
+    .case-label {
+      display: inline-block;
+      background: #e8eef8;
+      color: #294c78;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .vietnamese {
+      margin-top: 8px;
+      padding: 10px 14px;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 7px;
+      font-size: 0.92rem;
+    }
+
+    .vietnamese summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .question {
+      padding: 16px;
+      margin: 16px 0;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 9px;
+    }
+
+    .question label {
+      display: block;
+      margin: 9px 0;
+      cursor: pointer;
+    }
+
+    .question input {
+      margin-right: 8px;
+    }
+
+    .feedback {
+      display: none;
+      padding: 12px;
+      margin-top: 12px;
+      border-radius: 7px;
+      background: var(--card-bg, #f0f5f1);
+    }
+
+    .sbar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .sbar-card {
+      padding: 15px;
+      border-radius: 9px;
+      background: var(--card-bg, #f3f6f8);
+      border-top: 4px solid #56836b;
+    }
+
+    .revision-list label {
+      display: block;
+      padding: 9px 0;
+      cursor: pointer;
+    }
+
+    .revision-list input {
+      margin-right: 9px;
+    }
+
+    .progress-message {
+      font-weight: 600;
+      margin-top: 12px;
+    }
+
+    .module-image {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 20px 0;
+    }
+
+    .section-nav a {
+      padding: 7px 12px;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 0.88rem;
+    }
+
+    .section-nav a:hover {
+      background: var(--card-bg, #eee);
+    }
+
+    .answer-template {
+      padding: 16px;
+      border: 1px dashed #8b9e91;
+      border-radius: 9px;
+      margin: 15px 0;
+    }
+
+    .answer-template p {
+      margin: 7px 0;
+    }
+
+    .action-button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 7px;
+      cursor: pointer;
+      background: #315e49;
+      color: white;
+      font-weight: 600;
+      margin: 8px 4px 8px 0;
+    }
+
+    .action-button:hover {
+      background: #244735;
+    }
+
+    @media print {
+      nav, .section-nav, button {
+        display: none !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
   <div class="brand">CARESTUDY AUSTRALIA</div>
-  <p class="eyebrow">CHC33021 Certificate III in Individual Support</p>
-  <h1>CHCCCS041 – Recognise Healthy Body Systems</h1>
-  <p>Module 14: Reporting Health Concerns and Applying Knowledge</p>
-  <p class="muted">Báo cáo các vấn đề sức khoẻ và vận dụng kiến thức</p>
+  <h1>Certificate III in Individual Support</h1>
+  <p>CHCCCS041 – Recognise healthy body systems</p>
 </header>
 
 <nav aria-label="Course navigation">
@@ -24,1580 +225,1244 @@
 
 <main>
 
-  <!-- INTRODUCTION -->
-  <section>
-    <h2>14. Reporting Health Concerns and Applying Knowledge</h2>
+<!-- MODULE INTRODUCTION -->
+
+<section class="module-intro">
+
+  <span class="module-tag">MODULE 14</span>
+  <span class="module-tag">ASSESSMENT PREPARATION</span>
+  <span class="module-tag">WORKPLACE APPLICATION</span>
+
+  <h2>Reporting Health Concerns and Applying Knowledge</h2>
+
+  <p>
+    Recognising changes in health, communicating concerns,
+    documenting observations and applying knowledge of body
+    systems in aged-care settings.
+  </p>
+
+  <p><strong>Estimated study time:</strong> 30–45 minutes</p>
+
+  <p>
+    <strong>Why is this important?</strong>
+  </p>
+
+  <p>
+    As an individual support worker, you spend time with residents
+    during daily activities. You may be the first person to notice
+    a change in their health.
+  </p>
+
+  <p>
+    Understanding body systems helps you recognise when something
+    is not right and when you need to report a concern.
+  </p>
+
+  <details class="vietnamese">
+    <summary>🇻🇳 Vietnamese explanation | Giải thích tiếng Việt</summary>
+    Nhân viên hỗ trợ chăm sóc thường xuyên tiếp xúc với người cao tuổi
+    trong các hoạt động hằng ngày. Bạn có thể là người đầu tiên nhận
+    thấy những thay đổi về sức khỏe của họ.
+
+    Hiểu biết về các hệ cơ quan giúp bạn nhận biết những dấu hiệu bất
+    thường và biết khi nào cần báo cáo cho điều dưỡng hoặc người có
+    trách nhiệm.
+  </details>
+
+</section>
+
+
+<!-- LEARNING OUTCOMES -->
+
+<section id="outcomes">
+
+  <h3>Learning outcomes | Mục tiêu học tập</h3>
+
+  <p>By the end of this module, you should be able to:</p>
+
+  <ul>
+    <li>Explain the responsibilities of an individual support worker when recognising health concerns.</li>
+    <li>Identify changes in a person's physical and functional condition.</li>
+    <li>Recognise warning signs involving different body systems.</li>
+    <li>Explain when and how to report health concerns.</li>
+    <li>Describe the principles of accurate healthcare documentation.</li>
+    <li>Apply appropriate communication and escalation procedures.</li>
+    <li>Explain how healthcare professionals contribute to resident care.</li>
+  </ul>
+
+</section>
+
+
+<!-- MODULE NAVIGATION -->
+
+<section class="section-nav" aria-label="Module contents">
+
+  <a href="#quick-start">Start here</a>
+  <a href="#essential">Essential knowledge</a>
+  <a href="#workplace">Workplace cases</a>
+  <a href="#sbar">SBAR reporting</a>
+  <a href="#documentation">Documentation</a>
+  <a href="#assessment">Assessment practice</a>
+  <a href="#revision">Quick revision</a>
+
+</section>
+
+
+<!-- QUICK START -->
+
+<section id="quick-start">
+
+  <h3>1. Your 15-minute study pathway</h3>
+
+  <p>
+    Short on time? Start with the essential learning activities below.
+    You can return to the detailed explanations whenever you need them.
+  </p>
+
+  <div class="study-pathway">
+
+    <div class="pathway-card">
+      <h4>01. Learn</h4>
+      <strong>3 minutes</strong>
+      <p>Understand your role and responsibilities.</p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>02. Recognise</h4>
+      <strong>4 minutes</strong>
+      <p>Learn to identify changes in residents' health.</p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>03. Apply</h4>
+      <strong>4 minutes</strong>
+      <p>Practise reporting a health concern.</p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>04. Practise</h4>
+      <strong>4 minutes</strong>
+      <p>Complete assessment-style questions.</p>
+    </div>
+
+  </div>
+
+  <div class="essential-box">
+    <strong>Remember:</strong>
 
     <p>
-      Individual support workers play an important role in recognising
-      changes in a person's health and wellbeing. They spend time with
-      people during everyday activities and may be the first to notice
-      signs that something is different.
+      Recognise the change. Respond safely. Report promptly.
+      Record accurately.
     </p>
+  </div>
 
-    <p class="muted"><i>
-      Nhân viên hỗ trợ cá nhân đóng vai trò quan trọng trong việc nhận biết
-      những thay đổi về sức khoẻ và sự an lành của người được chăm sóc.
-      Họ thường xuyên tiếp xúc với người được chăm sóc trong các hoạt động
-      hằng ngày và có thể là người đầu tiên nhận thấy những dấu hiệu bất thường.
-    </i></p>
+</section>
+
+
+<!-- SECTION 14.1 -->
+
+<section id="essential">
+
+  <h3>2. Essential knowledge | Kiến thức cần biết</h3>
+
+  <h4>14.1 Understanding Your Role and Responsibilities</h4>
+
+  <p>
+    Individual support workers help people with daily activities
+    and observe changes in their health and wellbeing.
+  </p>
+
+  <p>Your responsibilities include:</p>
+
+  <ul>
+    <li>Observing changes in a resident's usual condition.</li>
+    <li>Recognising signs that may indicate a health concern.</li>
+    <li>Providing appropriate support within your role.</li>
+    <li>Reporting concerns to the appropriate healthcare professional.</li>
+    <li>Recording observations accurately.</li>
+    <li>Following care plans and workplace procedures.</li>
+    <li>Maintaining privacy, dignity and confidentiality.</li>
+  </ul>
+
+  <div class="essential-box">
+    <strong>Important: Know your scope of practice</strong>
 
     <p>
-      Recognising a concern is only the first step. Support workers must
-      communicate their observations, document information accurately,
-      follow workplace procedures and seek assistance from the appropriate
-      healthcare professional.
+      A support worker observes, supports and reports.
+      They do not independently diagnose medical conditions,
+      prescribe treatment or change medication.
+    </p>
+  </div>
+
+  <details class="vietnamese">
+    <summary>🇻🇳 Vietnamese explanation</summary>
+    Phạm vi công việc (scope of practice) xác định những nhiệm vụ
+    mà nhân viên hỗ trợ được phép thực hiện dựa trên vai trò,
+    đào tạo và quy định tại nơi làm việc.
+
+    Nhân viên hỗ trợ cần quan sát, hỗ trợ và báo cáo. Không tự ý
+    chẩn đoán bệnh hoặc thay đổi phương pháp điều trị.
+  </details>
+
+
+  <!-- SECTION 14.2 -->
+
+  <h4>14.2 Recognising Changes in Health</h4>
+
+  <p>
+    A health concern may involve one or more body systems.
+    Compare the person's current condition with their usual
+    condition (baseline).
+  </p>
+
+  <p>
+    A baseline describes what is normal for that particular person,
+    including their usual mobility, behaviour, communication
+    and daily functioning.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Body system</th>
+        <th>Changes to recognise</th>
+        <th>Vietnamese</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Cardiovascular</td>
+        <td>Chest discomfort, dizziness, swelling, pale skin</td>
+        <td>Hệ tim mạch</td>
+      </tr>
+
+      <tr>
+        <td>Respiratory</td>
+        <td>Breathlessness, coughing, noisy breathing</td>
+        <td>Hệ hô hấp</td>
+      </tr>
+
+      <tr>
+        <td>Nervous system</td>
+        <td>Sudden confusion, weakness, speech changes</td>
+        <td>Hệ thần kinh</td>
+      </tr>
+
+      <tr>
+        <td>Musculoskeletal</td>
+        <td>New pain, difficulty walking, reduced mobility</td>
+        <td>Hệ cơ xương</td>
+      </tr>
+
+      <tr>
+        <td>Integumentary</td>
+        <td>Wounds, redness, bruising, skin breakdown</td>
+        <td>Hệ da</td>
+      </tr>
+
+      <tr>
+        <td>Digestive</td>
+        <td>Vomiting, abdominal pain, appetite changes</td>
+        <td>Hệ tiêu hóa</td>
+      </tr>
+
+      <tr>
+        <td>Urinary</td>
+        <td>Painful urination, changes in urine, reduced output</td>
+        <td>Hệ tiết niệu</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="warning-box">
+    <strong>Do not assume a change is normal ageing.</strong>
+
+    <p>
+      Sudden confusion, new weakness, difficulty breathing or
+      unexpected pain must be taken seriously and reported promptly.
+    </p>
+  </div>
+
+
+  <!-- SECTION 14.3 -->
+
+  <h4>14.3 Responding to Health Concerns</h4>
+
+  <p>
+    When you notice a change, follow your workplace procedures
+    and take appropriate action.
+  </p>
+
+  <ol>
+    <li><strong>Recognise:</strong> Notice the unusual sign or change.</li>
+    <li><strong>Respond:</strong> Maintain safety and provide appropriate immediate support.</li>
+    <li><strong>Report:</strong> Inform the appropriate person promptly.</li>
+    <li><strong>Record:</strong> Document factual observations and actions.</li>
+    <li><strong>Follow up:</strong> Follow instructions and report further changes.</li>
+  </ol>
+
+  <div class="warning-box">
+    <strong>Urgent health concerns</strong>
+
+    <p>
+      If a resident has severe breathing difficulty, becomes
+      unresponsive, experiences sudden stroke-like symptoms or
+      has another life-threatening emergency, activate the
+      emergency response immediately according to workplace
+      procedures, including calling 000 when required.
     </p>
 
-    <p class="muted"><i>
-      Nhận biết vấn đề chỉ là bước đầu tiên. Nhân viên hỗ trợ cần thông báo
-      những quan sát của mình, ghi chép chính xác, tuân theo quy trình
-      tại nơi làm việc và tìm kiếm sự hỗ trợ từ nhân viên y tế phù hợp.
-    </i></p>
+    <p>
+      Do not delay emergency assistance to complete documentation.
+    </p>
+  </div>
+
+
+  <!-- SECTION 14.4 -->
+
+  <h4>14.4 Reporting Health Concerns</h4>
+
+  <p>
+    Reporting means communicating relevant information about
+    a resident's condition to the appropriate person.
+  </p>
+
+  <p>Information to communicate includes:</p>
+
+  <ul>
+    <li>Who the resident is.</li>
+    <li>What change you noticed.</li>
+    <li>When the change occurred.</li>
+    <li>What the resident was doing at the time.</li>
+    <li>What you observed or what the resident told you.</li>
+    <li>What action you have already taken.</li>
+  </ul>
+
+  <p>
+    Use clear, factual and respectful language.
+    Avoid making assumptions or giving a medical diagnosis.
+  </p>
+
+  <details class="vietnamese">
+    <summary>🇻🇳 Vietnamese explanation</summary>
+    Khi báo cáo, hãy trình bày rõ ràng những gì bạn quan sát được:
+    ai là người có vấn đề, điều gì đã thay đổi, xảy ra khi nào,
+    bạn đã làm gì và ai đã được thông báo.
+
+    Không tự đưa ra kết luận về bệnh lý.
+  </details>
+
+</section>
+
+
+<!-- WORKPLACE APPLICATION -->
+
+<section id="workplace">
+
+  <h3>3. Workplace application | Thực hành tại nơi làm việc</h3>
+
+  <p>
+    Apply your knowledge of body systems to realistic aged-care
+    situations.
+  </p>
+
+
+  <!-- CASE 1 -->
+
+  <div class="case-study">
+
+    <span class="case-label">CASE 1 – RESPIRATORY SYSTEM</span>
+
+    <h4>Mr Brown – Unusual breathlessness</h4>
 
     <figure>
-      <img src="../../../assets/images/reporting-health-concerns.png"
-           alt="An aged-care support worker communicating a resident's health concern to a registered nurse"
-           class="lesson-image">
+      <img
+        src="../../../assets/images/mr-brown-breathless.png"
+        alt="Older male resident sitting in a chair appearing unusually breathless"
+        class="module-image">
       <figcaption class="muted">
-        Reporting health concerns and communicating with healthcare professionals.
-        <i>Báo cáo các vấn đề sức khoẻ và trao đổi với nhân viên y tế.</i>
-      </figcaption>
-    </figure>
-  </section>
-
-  <hr>
-
-  <!-- LEARNING OUTCOMES -->
-  <section>
-    <h3>Learning outcomes | Kết quả học tập</h3>
-
-    <p>By the end of this module, you should be able to:</p>
-
-    <p class="muted"><i>Sau khi hoàn thành bài học này, bạn có thể:</i></p>
-
-    <ul>
-      <li>Explain the scope and limitations of an individual support worker's role.</li>
-      <li>Recognise when a health concern needs to be reported.</li>
-      <li>Describe how to document observations accurately and objectively.</li>
-      <li>Explain when and how to escalate health concerns.</li>
-      <li>Identify the roles of different members of a multidisciplinary team.</li>
-      <li>Apply knowledge of body systems to practical aged-care situations.</li>
-      <li>Demonstrate appropriate communication, confidentiality and person-centred care.</li>
-    </ul>
-
-    <p class="muted"><i>
-      Giải thích phạm vi và giới hạn công việc; nhận biết khi nào cần báo cáo
-      vấn đề sức khoẻ; ghi chép quan sát chính xác và khách quan; biết cách
-      chuyển cấp vấn đề; hiểu vai trò của nhóm chăm sóc đa chuyên môn;
-      và vận dụng kiến thức về các hệ cơ quan trong những tình huống chăm sóc
-      người cao tuổi.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 1. SCOPE OF ROLE -->
-  <section>
-    <h3>1. Understanding your scope of role | Hiểu phạm vi công việc</h3>
-
-    <p>
-      The scope of role refers to the tasks, responsibilities and activities
-      an individual support worker is authorised, trained and competent
-      to perform in their workplace.
-    </p>
-
-    <p class="muted"><i>
-      Phạm vi công việc là những nhiệm vụ, trách nhiệm và hoạt động mà
-      nhân viên hỗ trợ cá nhân được phép thực hiện, đã được đào tạo
-      và có đủ năng lực để thực hiện tại nơi làm việc.
-    </i></p>
-
-    <h4>Responsibilities of an individual support worker | Trách nhiệm của nhân viên hỗ trợ</h4>
-
-    <ul>
-      <li>Observe changes in a person's physical and emotional condition.</li>
-      <li>Provide assistance with daily living activities according to the care plan.</li>
-      <li>Support nutrition, hydration, mobility and personal hygiene.</li>
-      <li>Recognise potential signs of illness, injury or deterioration.</li>
-      <li>Report concerns to the RN, supervisor or appropriate staff member.</li>
-      <li>Document observations according to workplace procedures.</li>
-      <li>Respect the person's rights, dignity, privacy and choices.</li>
-      <li>Maintain confidentiality and follow infection prevention procedures.</li>
-    </ul>
-
-    <p class="muted"><i>
-      Quan sát những thay đổi về thể chất và tinh thần; hỗ trợ các hoạt động
-      sinh hoạt hằng ngày theo kế hoạch chăm sóc; hỗ trợ ăn uống, vận động
-      và vệ sinh cá nhân; nhận biết dấu hiệu bệnh tật hoặc chấn thương;
-      báo cáo và ghi chép chính xác; tôn trọng quyền riêng tư và phẩm giá
-      của người được chăm sóc.
-    </i></p>
-
-    <h4>What is outside your role? | Những việc nằm ngoài phạm vi công việc</h4>
-
-    <p>
-      Individual support workers must not perform tasks that require
-      professional assessment, clinical judgement or authorisation
-      unless they have the required training, delegation and workplace
-      approval.
-    </p>
-
-    <p class="muted"><i>
-      Nhân viên hỗ trợ cá nhân không được thực hiện những nhiệm vụ đòi hỏi
-      đánh giá chuyên môn, quyết định lâm sàng hoặc sự cho phép của người
-      có thẩm quyền nếu chưa được đào tạo, phân công và phê duyệt phù hợp.
-    </i></p>
-
-    <ul>
-      <li>Diagnosing a medical condition.</li>
-      <li>Independently interpreting clinical test results.</li>
-      <li>Changing medication doses or treatment plans.</li>
-      <li>Providing clinical advice outside their training.</li>
-      <li>Changing prescribed diets or fluid restrictions.</li>
-      <li>Performing clinical procedures without appropriate training and authorisation.</li>
-      <li>Ignoring or delaying the reporting of a health concern.</li>
-    </ul>
-
-    <p class="muted"><i>
-      Không tự chẩn đoán bệnh, diễn giải kết quả xét nghiệm lâm sàng,
-      thay đổi liều thuốc hoặc kế hoạch điều trị, tư vấn y tế vượt quá
-      năng lực, thay đổi chế độ ăn hoặc lượng nước được chỉ định,
-      hay thực hiện thủ thuật khi chưa được đào tạo và cho phép.
-    </i></p>
-
-    <h4>Example | Ví dụ</h4>
-
-    <p>
-      A resident tells you that they have chest pain. You should not
-      attempt to diagnose the cause or suggest medication. You must
-      treat this as a potentially serious concern and follow emergency
-      procedures immediately.
-    </p>
-
-    <p class="muted"><i>
-      Một người được chăm sóc nói rằng họ bị đau ngực. Bạn không được
-      tự chẩn đoán nguyên nhân hoặc đề nghị dùng thuốc. Đây có thể là
-      tình trạng nghiêm trọng và cần thực hiện quy trình cấp cứu ngay lập tức.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 2. RECOGNISING HEALTH CONCERNS -->
-  <section>
-    <h3>2. Recognising and identifying health concerns | Nhận biết và xác định các vấn đề sức khoẻ</h3>
-
-    <p>
-      A health concern may involve a new symptom, an injury, a change
-      in behaviour or a decline in a person's usual level of functioning.
-      It is important to compare observations with the person's usual
-      condition or baseline.
-    </p>
-
-    <p class="muted"><i>
-      Vấn đề sức khoẻ có thể là triệu chứng mới, chấn thương, thay đổi
-      hành vi hoặc suy giảm khả năng hoạt động thường ngày.
-      Cần so sánh những quan sát với tình trạng sức khoẻ và khả năng
-      hoạt động thông thường của người được chăm sóc.
-    </i></p>
-
-    <h4>Common health concerns | Các vấn đề sức khoẻ thường gặp</h4>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Area</th>
-          <th>Possible signs or changes</th>
-          <th>Tiếng Việt</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Cardiovascular</td>
-          <td>Chest discomfort, dizziness, swelling or unusual fatigue.</td>
-          <td>Đau tức ngực, chóng mặt, phù hoặc mệt mỏi bất thường.</td>
-        </tr>
-        <tr>
-          <td>Respiratory</td>
-          <td>Shortness of breath, persistent cough or unusual breathing.</td>
-          <td>Khó thở, ho kéo dài hoặc nhịp thở bất thường.</td>
-        </tr>
-        <tr>
-          <td>Musculoskeletal</td>
-          <td>New pain, weakness, stiffness or difficulty walking.</td>
-          <td>Đau mới xuất hiện, yếu cơ, cứng khớp hoặc khó đi lại.</td>
-        </tr>
-        <tr>
-          <td>Nervous system</td>
-          <td>Sudden confusion, weakness, changes in speech or coordination.</td>
-          <td>Lú lẫn đột ngột, yếu cơ, thay đổi lời nói hoặc phối hợp vận động.</td>
-        </tr>
-        <tr>
-          <td>Digestive</td>
-          <td>Vomiting, abdominal pain, constipation or diarrhoea.</td>
-          <td>Nôn, đau bụng, táo bón hoặc tiêu chảy.</td>
-        </tr>
-        <tr>
-          <td>Urinary</td>
-          <td>Painful urination, changes in urine or reduced output.</td>
-          <td>Tiểu đau, thay đổi nước tiểu hoặc lượng nước tiểu giảm.</td>
-        </tr>
-        <tr>
-          <td>Integumentary (skin)</td>
-          <td>New redness, wounds, bruising, rashes or skin breakdown.</td>
-          <td>Da đỏ, vết thương, bầm tím, phát ban hoặc tổn thương da.</td>
-        </tr>
-        <tr>
-          <td>General wellbeing</td>
-          <td>Reduced appetite, poor sleep, fatigue or changes in mood.</td>
-          <td>Ăn kém, ngủ không ngon, mệt mỏi hoặc thay đổi tâm trạng.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <p class="muted"><i>
-      Những thay đổi về tim mạch, hô hấp, cơ xương, thần kinh, tiêu hoá,
-      tiết niệu, da và sức khoẻ tổng thể đều cần được quan sát và báo cáo
-      khi có dấu hiệu bất thường.
-    </i></p>
-
-    <h4>Why is baseline important? | Tại sao tình trạng ban đầu quan trọng?</h4>
-
-    <p>
-      A baseline is the person's usual condition, abilities and behaviour.
-      It provides a reference point for recognising changes.
-    </p>
-
-    <p class="muted"><i>
-      Tình trạng ban đầu là sức khoẻ, khả năng hoạt động và hành vi
-      thông thường của một người. Đây là cơ sở để nhận biết những thay đổi.
-    </i></p>
-
-    <p><b>Example:</b></p>
-
-    <p>
-      An older person usually walks independently but now needs assistance
-      to stand up. This is a change from their usual mobility and should
-      be reported.
-    </p>
-
-    <p class="muted"><i>
-      Ví dụ: Một người cao tuổi thường tự đi lại nhưng hiện tại cần hỗ trợ
-      khi đứng lên. Đây là thay đổi so với khả năng vận động thông thường
-      và cần được báo cáo.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 3. DOCUMENTATION -->
-  <section>
-    <h3>3. Documentation and record keeping | Ghi chép và lưu trữ hồ sơ</h3>
-
-    <p>
-      Documentation is the written or electronic recording of care
-      activities, observations, incidents and relevant information
-      about a person's condition.
-    </p>
-
-    <p class="muted"><i>
-      Ghi chép hồ sơ là việc lưu lại bằng văn bản hoặc hệ thống điện tử
-      các hoạt động chăm sóc, quan sát, sự cố và thông tin liên quan
-      đến tình trạng của người được chăm sóc.
-    </i></p>
-
-    <p>
-      Accurate documentation helps ensure continuity of care,
-      supports communication between staff and provides a record
-      of what was observed and reported.
-    </p>
-
-    <p class="muted"><i>
-      Ghi chép chính xác giúp duy trì tính liên tục trong chăm sóc,
-      hỗ trợ giao tiếp giữa các nhân viên và lưu lại những gì đã được
-      quan sát và báo cáo.
-    </i></p>
-
-    <figure>
-      <img src="../../../assets/images/healthcare-documentation.png"
-           alt="A support worker recording observations in a resident's care record"
-           class="lesson-image">
-      <figcaption class="muted">
-        Accurate documentation supports safe and continuous care.
-        <i>Ghi chép chính xác giúp đảm bảo chăm sóc an toàn và liên tục.</i>
-      </figcaption>
-    </figure>
-
-    <h4>What should be documented? | Cần ghi chép những gì?</h4>
-
-    <ul>
-      <li>Date and time of the observation.</li>
-      <li>The person's name or approved identification according to workplace policy.</li>
-      <li>What you observed, heard or were told.</li>
-      <li>Any relevant changes from the person's usual condition.</li>
-      <li>Actions taken within your role.</li>
-      <li>Who was notified and when.</li>
-      <li>Any instructions received and follow-up actions completed.</li>
-    </ul>
-
-    <p class="muted"><i>
-      Ghi rõ ngày giờ, thông tin nhận dạng theo quy định, những gì đã
-      quan sát hoặc nghe được, thay đổi so với tình trạng thông thường,
-      hành động đã thực hiện, người đã được thông báo và các bước theo dõi.
-    </i></p>
-
-    <h4>Principles of good documentation | Nguyên tắc ghi chép tốt</h4>
-
-    <ul>
-      <li><b>Accurate:</b> Record information correctly.</li>
-      <li><b>Objective:</b> Describe facts rather than personal opinions.</li>
-      <li><b>Clear:</b> Use simple and understandable language.</li>
-      <li><b>Timely:</b> Complete records as soon as practicable after the event, following workplace policy.</li>
-      <li><b>Complete:</b> Include relevant details and actions taken.</li>
-      <li><b>Confidential:</b> Protect the person's personal and health information.</li>
-      <li><b>Professional:</b> Follow approved abbreviations and documentation procedures.</li>
-    </ul>
-
-    <p class="muted"><i>
-      Ghi chép phải chính xác, khách quan, rõ ràng, kịp thời, đầy đủ,
-      bảo mật và tuân theo quy trình chuyên môn tại nơi làm việc.
-    </i></p>
-
-    <h4>Objective versus subjective documentation | Ghi chép khách quan và chủ quan</h4>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Less appropriate</th>
-          <th>More appropriate</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>"The resident looks terrible."</td>
-          <td>"The resident appeared pale and was sweating more than usual."</td>
-        </tr>
-        <tr>
-          <td>"The resident is lazy."</td>
-          <td>"The resident declined to participate in the scheduled walking activity."</td>
-        </tr>
-        <tr>
-          <td>"The resident is confused."</td>
-          <td>"The resident asked three times where they were and did not recognise the dining room."</td>
-        </tr>
-        <tr>
-          <td>"The resident is not eating."</td>
-          <td>"The resident ate approximately one-quarter of the meal and declined further food."</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <p class="muted"><i>
-      Ghi chép khách quan mô tả những gì thực sự quan sát được thay vì
-      đưa ra nhận xét hoặc phán đoán cá nhân.
-    </i></p>
-
-    <h4>Example of a care note | Ví dụ ghi chép chăm sóc</h4>
-
-    <blockquote>
-      <b>Date:</b> 19 December 2026
-
-      <b>Time:</b> 10:15 am
-
-      <b>Observation:</b> Mr Brown usually walks independently to the dining
-      room. This morning, he walked slowly and held onto the wall for support.
-      He stated, "I feel weak today."
-
-      <b>Action taken:</b> Assisted him to sit in a safe position and informed
-      the registered nurse immediately.
-
-      <b>Follow-up:</b> RN attended and provided further instructions.
-    </blockquote>
-
-    <p class="muted"><i>
-      Ngày 19 tháng 12 năm 2026, lúc 10 giờ 15 phút sáng:
-      Ông Brown thường tự đi đến phòng ăn. Sáng nay, ông đi chậm và phải
-      vịn vào tường để giữ thăng bằng. Ông nói: "Hôm nay tôi cảm thấy yếu".
-      Nhân viên hỗ trợ giúp ông ngồi ở vị trí an toàn và thông báo ngay
-      cho điều dưỡng phụ trách. Điều dưỡng đã đến đánh giá và hướng dẫn
-      các bước tiếp theo.
-    </i></p>
-
-    <p>
-      <b>Important:</b> Never alter, delete or falsify a care record.
-      If a correction is needed, follow your workplace's approved
-      correction procedure. Do not share records or personal health
-      information with unauthorised people.
-    </p>
-
-    <p class="muted"><i>
-      Không tự ý sửa đổi, xoá hoặc làm sai lệch hồ sơ chăm sóc.
-      Nếu cần chỉnh sửa, hãy làm theo quy trình của nơi làm việc.
-      Không chia sẻ hồ sơ hoặc thông tin sức khoẻ cá nhân với người
-      không được phép.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 4. ESCALATION -->
-  <section>
-    <h3>4. Reporting and escalating health concerns | Báo cáo và chuyển cấp các vấn đề sức khoẻ</h3>
-
-    <p>
-      Escalation means communicating a concern to someone with the
-      appropriate responsibility or authority so that further assessment
-      or action can occur.
-    </p>
-
-    <p class="muted"><i>
-      Chuyển cấp là việc thông báo vấn đề cho người có trách nhiệm
-      hoặc thẩm quyền phù hợp để họ có thể đánh giá và thực hiện
-      những hành động tiếp theo.
-    </i></p>
-
-    <h4>When should you report a concern? | Khi nào cần báo cáo?</h4>
-
-    <ul>
-      <li>When a person develops a new or unusual symptom.</li>
-      <li>When their condition suddenly changes.</li>
-      <li>When they experience a fall, injury or unexplained pain.</li>
-      <li>When there are changes in breathing, consciousness or mobility.</li>
-      <li>When they show signs of infection or dehydration.</li>
-      <li>When they have a significant change in eating, drinking or continence.</li>
-      <li>When you are unsure whether a situation is safe.</li>
-    </ul>
-
-    <p class="muted"><i>
-      Cần báo cáo khi xuất hiện triệu chứng mới, tình trạng thay đổi đột ngột,
-      té ngã, chấn thương, đau không rõ nguyên nhân, thay đổi hô hấp,
-      ý thức, vận động, dấu hiệu nhiễm trùng hoặc mất nước, hay thay đổi
-      đáng kể về ăn uống và bài tiết.
-    </i></p>
-
-    <h4>How to escalate a concern | Các bước chuyển cấp vấn đề</h4>
-
-    <figure>
-      <img src="../../../assets/images/health-concern-escalation.png"
-           alt="Flow diagram showing observe, ensure safety, report, document and monitor"
-           class="lesson-image">
-      <figcaption class="muted">
-        A practical approach to responding to health concerns.
-        <i>Quy trình thực tế khi xử lý các vấn đề sức khoẻ.</i>
+        A resident experiencing a change in breathing.
       </figcaption>
     </figure>
 
+    <p>
+      Mr Brown usually walks independently to the dining room.
+      Today, you notice that he is unusually breathless and tired.
+      He needs to stop walking and sit down.
+    </p>
+
+    <p><strong>Think about it:</strong></p>
+
     <ol>
-      <li>
-        <b>Observe:</b> Identify what has changed and compare it with the person's usual condition.
-      </li>
-      <li>
-        <b>Ensure immediate safety:</b> Stay with the person if needed and reduce immediate risks.
-      </li>
-      <li>
-        <b>Report:</b> Contact the RN, supervisor or appropriate staff member promptly.
-      </li>
-      <li>
-        <b>Document:</b> Record objective observations, the time and actions taken.
-      </li>
-      <li>
-        <b>Follow instructions:</b> Carry out appropriate actions within your role and training.
-      </li>
-      <li>
-        <b>Monitor:</b> Continue observing and report further changes.
-      </li>
+      <li>What changes have you observed?</li>
+      <li>Which body system may be involved?</li>
+      <li>What should you do immediately?</li>
+      <li>How would you report this to the registered nurse?</li>
     </ol>
 
-    <p class="muted"><i>
-      Quan sát, đảm bảo an toàn, báo cáo kịp thời, ghi chép khách quan,
-      làm theo hướng dẫn và tiếp tục theo dõi tình trạng của người được chăm sóc.
-    </i></p>
+    <details class="vietnamese">
+      <summary>🇻🇳 Vietnamese explanation</summary>
+      Ông Brown thường tự đi bộ đến phòng ăn. Hôm nay ông khó thở
+      và mệt mỏi bất thường, phải dừng lại và ngồi xuống.
 
-    <h4>Urgent and non-urgent concerns | Vấn đề khẩn cấp và không khẩn cấp</h4>
+      Bạn cần nhận biết sự thay đổi trong nhịp thở và khả năng
+      vận động, sau đó báo cáo kịp thời.
+    </details>
 
-    <table>
-      <thead>
-        <tr>
-          <th>Level</th>
-          <th>Examples</th>
-          <th>Response</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><b>Emergency</b></td>
-          <td>Severe breathing difficulty, chest pain, collapse, stroke signs, choking or unresponsiveness.</td>
-          <td>Activate emergency procedures immediately. Call 000 in Australia when required.</td>
-        </tr>
-        <tr>
-          <td><b>Urgent</b></td>
-          <td>Sudden confusion, new weakness, significant pain, suspected infection or rapid deterioration.</td>
-          <td>Seek prompt clinical assistance and notify the RN or supervisor immediately.</td>
-        </tr>
-        <tr>
-          <td><b>Routine concern</b></td>
-          <td>Gradual changes in appetite, sleep, mood or mobility without immediate danger.</td>
-          <td>Report to the appropriate staff member and document according to workplace procedures.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="answer-template">
+      <strong>Example reporting statement</strong>
 
-    <p class="muted"><i>
-      Tình huống cấp cứu cần được xử lý ngay lập tức; vấn đề khẩn cấp
-      cần được thông báo nhanh cho nhân viên y tế; các thay đổi không
-      khẩn cấp vẫn cần được báo cáo và ghi chép theo quy định.
-    </i></p>
+      <p>
+        "Mr Brown is more breathless than usual today.
+        He normally walks independently to the dining room,
+        but today he needed to stop and sit down.
+        I have notified the registered nurse."
+      </p>
+    </div>
+
+  </div>
+
+
+  <!-- CASE 2 -->
+
+  <div class="case-study">
+
+    <span class="case-label">CASE 2 – NERVOUS SYSTEM</span>
+
+    <h4>Mrs Wilson – Sudden confusion</h4>
 
     <p>
-      <b>Remember:</b> If you are unsure about the seriousness of a change,
-      seek advice promptly. Do not wait until the end of your shift
-      to report a concern that may require attention.
+      Mrs Wilson is usually alert and communicates clearly.
+      Today, she suddenly becomes confused and has difficulty
+      speaking.
     </p>
 
-    <p class="muted"><i>
-      Nếu không chắc chắn về mức độ nghiêm trọng, hãy tìm kiếm sự hướng dẫn
-      ngay. Không chờ đến cuối ca làm việc mới báo cáo một vấn đề có thể
-      cần được xử lý.
-    </i></p>
-  </section>
+    <p><strong>Think about it:</strong></p>
 
-  <hr>
+    <ol>
+      <li>Is this an expected change associated with ageing?</li>
+      <li>What warning signs can you recognise?</li>
+      <li>What immediate action is required?</li>
+    </ol>
 
-  <!-- 5. COMMUNICATION -->
-  <section>
-    <h3>5. Communicating health concerns | Giao tiếp khi báo cáo vấn đề sức khoẻ</h3>
+    <div class="warning-box">
+      <strong>Important:</strong>
 
-    <p>
-      Clear communication helps healthcare professionals understand
-      the person's condition and decide what further support may be needed.
-      Information should be accurate, relevant and communicated promptly.
-    </p>
+      Sudden difficulty speaking or new weakness may indicate
+      a stroke. Activate emergency procedures immediately.
+      Do not wait for a routine nursing review.
+    </div>
 
-    <p class="muted"><i>
-      Giao tiếp rõ ràng giúp nhân viên y tế hiểu tình trạng của người
-      được chăm sóc và xác định sự hỗ trợ cần thiết. Thông tin cần
-      chính xác, phù hợp và được truyền đạt kịp thời.
-    </i></p>
+  </div>
 
-    <h4>Using SBAR | Sử dụng phương pháp SBAR</h4>
 
-    <p>
-      SBAR is a structured communication tool used in healthcare
-      to organise information when reporting a concern.
-    </p>
+  <!-- CASE 3 -->
 
-    <p class="muted"><i>
-      SBAR là công cụ giao tiếp có cấu trúc được sử dụng trong lĩnh vực
-      y tế để trình bày thông tin khi báo cáo một vấn đề.
-    </i></p>
+  <div class="case-study">
 
-    <table>
-      <thead>
-        <tr>
-          <th>SBAR</th>
-          <th>Meaning</th>
-          <th>Tiếng Việt</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><b>S – Situation</b></td>
-          <td>What is happening now?</td>
-          <td>Tình huống hiện tại là gì?</td>
-        </tr>
-        <tr>
-          <td><b>B – Background</b></td>
-          <td>What relevant background information is important?</td>
-          <td>Thông tin nền liên quan là gì?</td>
-        </tr>
-        <tr>
-          <td><b>A – Assessment</b></td>
-          <td>What have you observed?</td>
-          <td>Bạn đã quan sát thấy những gì?</td>
-        </tr>
-        <tr>
-          <td><b>R – Recommendation / Request</b></td>
-          <td>What assistance or action is needed?</td>
-          <td>Cần sự hỗ trợ hoặc hành động nào?</td>
-        </tr>
-      </tbody>
-    </table>
+    <span class="case-label">CASE 3 – SKIN AND MUSCULOSKELETAL SYSTEMS</span>
 
-    <h4>Example of SBAR communication | Ví dụ giao tiếp theo SBAR</h4>
-
-    <p><b>Scenario:</b> Mr Brown is unusually breathless and tired.</p>
-
-    <p class="muted"><i>
-      Tình huống: Ông Brown bị khó thở và mệt mỏi bất thường.
-    </i></p>
-
-    <ul>
-      <li>
-        <b>Situation:</b> "I am calling about Mr Brown. He is more breathless than usual today."
-        <p class="muted"><i>Tôi gọi để báo cáo về ông Brown. Hôm nay ông khó thở hơn bình thường.</i></p>
-      </li>
-      <li>
-        <b>Background:</b> "He normally walks independently to the dining room."
-        <p class="muted"><i>Bình thường ông có thể tự đi đến phòng ăn.</i></p>
-      </li>
-      <li>
-        <b>Assessment:</b> "Today, he is unusually tired and needs to stop when walking."
-        <p class="muted"><i>Hôm nay ông mệt bất thường và phải dừng lại khi đi bộ.</i></p>
-      </li>
-      <li>
-        <b>Recommendation / Request:</b> "Could you please assess him as soon as possible?"
-        <p class="muted"><i>Anh/chị có thể đến đánh giá tình trạng của ông sớm nhất có thể không?</i></p>
-      </li>
-    </ul>
-
-    <p>
-      Support workers should report observations and relevant information.
-      Clinical assessment and decisions remain the responsibility of
-      appropriately qualified healthcare professionals.
-    </p>
-
-    <p class="muted"><i>
-      Nhân viên hỗ trợ cần báo cáo những gì đã quan sát và thông tin liên quan.
-      Việc đánh giá lâm sàng và quyết định chuyên môn thuộc trách nhiệm
-      của nhân viên y tế có trình độ phù hợp.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 6. MULTIDISCIPLINARY TEAM -->
-  <section>
-    <h3>6. Multidisciplinary teamwork | Nhóm chăm sóc đa ngành </h3>
-
-    <p>
-      A multidisciplinary team (MDT) consists of professionals from
-      different healthcare and support disciplines who work together
-      to meet a person's needs.
-    </p>
-
-    <p class="muted"><i>
-      Nhóm chăm sóc đa ngành bao gồm các chuyên gia thuộc nhiều
-      lĩnh vực y tế và hỗ trợ khác nhau, cùng phối hợp để đáp ứng
-      nhu cầu của người được chăm sóc.
-    </i></p>
+    <h4>Mr Lee – New skin injury and pain</h4>
 
     <figure>
-      <img src="../../../assets/images/multidisciplinary-aged-care-team.png"
-           alt="A multidisciplinary aged-care team discussing a resident's care"
-           class="lesson-image">
+      <img
+        src="../../../assets/images/mr-lee-leg-injury.png"
+        alt="Educational example of a skin injury on the front of an older adult's lower leg"
+        class="module-image">
       <figcaption class="muted">
-        Different healthcare professionals work together to support a person's wellbeing.
-        <i>Các chuyên gia y tế phối hợp để hỗ trợ sức khoẻ và sự an lành.</i>
+        A skin injury on the anterior lower leg.
       </figcaption>
     </figure>
 
-    <h4>Common members of the healthcare team | Các thành viên thường gặp</h4>
+    <p>
+      Mr Lee has a new skin injury on his left lower leg,
+      below the knee and towards the front of the leg.
+      He reports pain when walking.
+    </p>
 
-    <table>
-      <thead>
-        <tr>
-          <th>Professional</th>
-          <th>Role</th>
-          <th>Vai trò</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Registered Nurse (RN)</td>
-          <td>Assesses health concerns, coordinates nursing care and provides clinical guidance.</td>
-          <td>Đánh giá vấn đề sức khoẻ, điều phối chăm sóc điều dưỡng và hướng dẫn chuyên môn.</td>
-        </tr>
-        <tr>
-          <td>General Practitioner (GP)</td>
-          <td>Provides medical assessment, diagnosis and treatment.</td>
-          <td>Khám, chẩn đoán và điều trị bệnh.</td>
-        </tr>
-        <tr>
-          <td>Physiotherapist</td>
-          <td>Supports mobility, strength, balance and physical rehabilitation.</td>
-          <td>Hỗ trợ vận động, sức mạnh, thăng bằng và phục hồi chức năng.</td>
-        </tr>
-        <tr>
-          <td>Occupational Therapist (OT)</td>
-          <td>Supports independence in daily activities and recommends equipment or environmental modifications.</td>
-          <td>Hỗ trợ sự độc lập trong sinh hoạt và đề xuất thiết bị hoặc điều chỉnh môi trường.</td>
-        </tr>
-        <tr>
-          <td>Dietitian</td>
-          <td>Assesses nutritional needs and develops dietary recommendations.</td>
-          <td>Đánh giá nhu cầu dinh dưỡng và đưa ra khuyến nghị về chế độ ăn.</td>
-        </tr>
-        <tr>
-          <td>Speech Pathologist</td>
-          <td>Assesses communication and swallowing difficulties.</td>
-          <td>Đánh giá khó khăn về giao tiếp và nuốt.</td>
-        </tr>
-        <tr>
-          <td>Pharmacist</td>
-          <td>Provides advice on medication safety and use.</td>
-          <td>Tư vấn về sử dụng thuốc và an toàn thuốc.</td>
-        </tr>
-        <tr>
-          <td>Podiatrist</td>
-          <td>Assesses and treats foot and lower limb conditions.</td>
-          <td>Đánh giá và điều trị các vấn đề ở bàn chân và chi dưới.</td>
-        </tr>
-        <tr>
-          <td>Social Worker</td>
-          <td>Supports social, emotional, family and practical needs.</td>
-          <td>Hỗ trợ nhu cầu xã hội, tinh thần, gia đình và thực tế.</td>
-        </tr>
-        <tr>
-          <td>Individual Support Worker</td>
-          <td>Provides daily support, observes changes and reports concerns.</td>
-          <td>Hỗ trợ sinh hoạt hằng ngày, quan sát thay đổi và báo cáo vấn đề.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <h4>Working effectively as a team | Phối hợp làm việc hiệu quả</h4>
+    <p><strong>Think about it:</strong></p>
 
     <ul>
-      <li>Share relevant information with authorised team members.</li>
-      <li>Follow the person's agreed care plan.</li>
-      <li>Respect the expertise and responsibilities of other professionals.</li>
-      <li>Communicate changes promptly.</li>
-      <li>Participate in handovers and team discussions as required.</li>
-      <li>Maintain confidentiality and professional boundaries.</li>
+      <li>What should you observe about the injury?</li>
+      <li>What information should you report?</li>
+      <li>What should be documented?</li>
+      <li>Which healthcare professionals may become involved?</li>
     </ul>
 
-    <p class="muted"><i>
-      Chia sẻ thông tin phù hợp với người có thẩm quyền, tuân theo kế hoạch
-      chăm sóc, tôn trọng chuyên môn của các thành viên khác, thông báo
-      kịp thời những thay đổi và bảo mật thông tin cá nhân.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 7. CONFIDENTIALITY -->
-  <section>
-    <h3>7. Privacy, confidentiality and professional conduct | Quyền riêng tư, bảo mật và tác phong chuyên nghiệp</h3>
-
     <p>
-      Health information is private and must be handled responsibly.
-      Support workers should only access or share information when
-      it is necessary for their work and permitted by workplace policy
-      and applicable privacy requirements.
+      Describe the location, visible appearance and any reported
+      discomfort. Follow your workplace wound-care procedures
+      and do not independently prescribe treatment.
     </p>
 
-    <p class="muted"><i>
-      Thông tin sức khoẻ là thông tin riêng tư và phải được xử lý
-      một cách có trách nhiệm. Nhân viên hỗ trợ chỉ được truy cập hoặc
-      chia sẻ thông tin khi cần thiết cho công việc và được cho phép
-      theo quy định của nơi làm việc và các yêu cầu về quyền riêng tư.
-    </i></p>
+  </div>
 
-    <h4>Good professional practice | Thực hành chuyên nghiệp</h4>
 
-    <ul>
-      <li>Discuss a person's health information only with authorised people.</li>
-      <li>Do not discuss residents in public areas or social settings.</li>
-      <li>Keep paper records and electronic systems secure.</li>
-      <li>Do not take photographs or recordings without appropriate authorisation and consent.</li>
-      <li>Respect cultural, religious and personal preferences.</li>
-      <li>Seek consent before providing personal care or sharing information when required.</li>
-      <li>Use professional and respectful language.</li>
-    </ul>
+  <!-- CASE 4 -->
 
-    <p class="muted"><i>
-      Chỉ trao đổi thông tin sức khoẻ với người được phép; không thảo luận
-      về người được chăm sóc ở nơi công cộng; bảo vệ hồ sơ giấy và điện tử;
-      không tự ý chụp ảnh hoặc ghi âm; tôn trọng văn hoá và sở thích cá nhân;
-      xin sự đồng ý khi cần thiết và luôn giao tiếp một cách chuyên nghiệp.
-    </i></p>
+  <div class="case-study">
 
-    <h4>Example | Ví dụ</h4>
+    <span class="case-label">CASE 4 – DIGESTIVE AND URINARY SYSTEMS</span>
+
+    <h4>Mrs Tran – Changes in appetite and urination</h4>
 
     <p>
-      A support worker notices that a resident has a new wound.
-      They should report the concern to the appropriate staff member
-      using an approved communication method. They should not share
-      a photograph of the wound in a personal messaging group.
+      Mrs Tran has eaten very little today. She has vomited
+      and has been passing less urine than usual.
     </p>
 
-    <p class="muted"><i>
-      Nhân viên hỗ trợ phát hiện một người được chăm sóc có vết thương mới.
-      Họ cần báo cáo cho nhân viên có trách nhiệm bằng phương thức giao tiếp
-      được phê duyệt. Không được chia sẻ hình ảnh vết thương trong nhóm
-      nhắn tin cá nhân.
-    </i></p>
-  </section>
+    <p><strong>Think about it:</strong></p>
 
-  <hr>
-
-  <!-- 8. APPLYING BODY SYSTEM KNOWLEDGE -->
-  <section>
-    <h3>8. Applying knowledge of body systems | Vận dụng kiến thức về các hệ cơ quan</h3>
+    <ol>
+      <li>Which body systems may be involved?</li>
+      <li>What changes should you communicate?</li>
+      <li>Why is early reporting important?</li>
+    </ol>
 
     <p>
-      Understanding how body systems work helps support workers recognise
-      possible health concerns. Different body systems are connected,
-      so a change in one system may affect the whole person.
+      Reduced food and fluid intake, vomiting and reduced urine
+      output may indicate a health concern. Report these changes
+      promptly and follow the resident's care plan.
     </p>
 
-    <p class="muted"><i>
-      Hiểu cách các hệ cơ quan hoạt động giúp nhân viên hỗ trợ nhận biết
-      những vấn đề sức khoẻ có thể xảy ra. Các hệ cơ quan có mối liên hệ
-      với nhau nên thay đổi ở một hệ có thể ảnh hưởng đến toàn bộ cơ thể.
-    </i></p>
+  </div>
+
+</section>
+
+
+<!-- SBAR -->
+
+<section id="sbar">
+
+  <h3>4. Communicating with healthcare professionals</h3>
+
+  <h4>Using the SBAR communication framework</h4>
+
+  <p>
+    SBAR is a structured method of communicating important
+    information about a person's health.
+  </p>
+
+  <div class="sbar-grid">
+
+    <div class="sbar-card">
+      <h4>S – Situation</h4>
+      <strong>Tình huống</strong>
+      <p>What is happening now?</p>
+      <p>"Mr Brown is more breathless than usual."</p>
+    </div>
+
+    <div class="sbar-card">
+      <h4>B – Background</h4>
+      <strong>Thông tin nền</strong>
+      <p>What is normally expected?</p>
+      <p>"He normally walks independently."</p>
+    </div>
+
+    <div class="sbar-card">
+      <h4>A – Assessment</h4>
+      <strong>Quan sát</strong>
+      <p>What have you observed?</p>
+      <p>"He appears tired and needed to stop walking."</p>
+    </div>
+
+    <div class="sbar-card">
+      <h4>R – Recommendation</h4>
+      <strong>Đề nghị</strong>
+      <p>What assistance is needed?</p>
+      <p>"Could you please assess him urgently?"</p>
+    </div>
+
+  </div>
+
+  <div class="essential-box">
+    <strong>Remember:</strong>
+
+    <p>
+      As a support worker, your assessment information consists
+      of your observations and what the resident tells you.
+      You do not diagnose the condition.
+    </p>
+  </div>
+
+  <h4>Useful English phrases | Câu tiếng Anh hữu ích</h4>
+
+  <table>
+    <thead>
+      <tr>
+        <th>English phrase</th>
+        <th>Vietnamese meaning</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>I noticed a change in his condition.</td>
+        <td>Tôi nhận thấy tình trạng của ông ấy có thay đổi.</td>
+      </tr>
+
+      <tr>
+        <td>He is more breathless than usual.</td>
+        <td>Ông ấy khó thở hơn bình thường.</td>
+      </tr>
+
+      <tr>
+        <td>She reports pain when walking.</td>
+        <td>Bà ấy nói bị đau khi đi bộ.</td>
+      </tr>
+
+      <tr>
+        <td>Could you please assess the resident?</td>
+        <td>Anh/chị có thể kiểm tra tình trạng của cư dân không?</td>
+      </tr>
+
+      <tr>
+        <td>I have informed the registered nurse.</td>
+        <td>Tôi đã thông báo cho điều dưỡng.</td>
+      </tr>
+
+      <tr>
+        <td>I would like to report a change.</td>
+        <td>Tôi muốn báo cáo một sự thay đổi.</td>
+      </tr>
+    </tbody>
+  </table>
+
+</section>
+
+
+<!-- DOCUMENTATION -->
+
+<section id="documentation">
+
+  <h3>5. Healthcare documentation | Ghi chép hồ sơ chăm sóc</h3>
+
+  <h4>14.5 Principles of accurate documentation</h4>
+
+  <p>
+    Documentation provides a record of the care provided,
+    observations made and actions taken.
+  </p>
+
+  <p>Good documentation should be:</p>
+
+  <ul>
+    <li><strong>Accurate:</strong> Record correct information.</li>
+    <li><strong>Objective:</strong> Describe what you actually observe.</li>
+    <li><strong>Clear:</strong> Use simple, professional language.</li>
+    <li><strong>Timely:</strong> Record information as soon as practicable.</li>
+    <li><strong>Complete:</strong> Include relevant observations and actions.</li>
+    <li><strong>Confidential:</strong> Protect the resident's personal information.</li>
+  </ul>
+
+  <h4>Example: Good versus poor documentation</h4>
+
+  <div class="essential-box">
+    <strong>GOOD DOCUMENTATION</strong>
+
+    <p>
+      "At 10:15 am, Mr Brown appeared more breathless than usual
+      while walking to the dining room. He stopped walking and
+      sat down. RN Maria was notified immediately."
+    </p>
+  </div>
+
+  <div class="warning-box">
+    <strong>POOR DOCUMENTATION</strong>
+
+    <p>
+      "Mr Brown was very sick today. He probably has a lung infection."
+    </p>
+
+    <p>
+      <strong>Why is this inappropriate?</strong>
+      It includes an assumption and an unsupported diagnosis.
+    </p>
+  </div>
+
+  <h4>Documentation checklist</h4>
+
+  <ul>
+    <li>Date and time of observation.</li>
+    <li>Resident's relevant details according to workplace requirements.</li>
+    <li>What was observed or reported.</li>
+    <li>Actions taken.</li>
+    <li>Who was notified and when.</li>
+    <li>Further instructions or follow-up, where relevant.</li>
+  </ul>
+
+  <details class="vietnamese">
+    <summary>🇻🇳 Vietnamese explanation</summary>
+    Hồ sơ chăm sóc cần ghi lại những gì bạn quan sát được,
+    hành động đã thực hiện và người đã được thông báo.
+
+    Ghi chép phải chính xác, khách quan, rõ ràng và bảo mật.
+    Không ghi suy đoán hoặc tự đưa ra chẩn đoán.
+  </details>
+
+</section>
+
+
+<!-- MULTIDISCIPLINARY TEAM -->
+
+<section>
+
+  <h3>6. Multidisciplinary teamwork | Làm việc nhóm đa chuyên ngành</h3>
+
+  <p>
+    Residents may receive support from different healthcare
+    professionals. Each professional contributes specialised
+    knowledge to the person's care.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Professional</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Registered nurse (RN)</td>
+        <td>Clinical assessment, nursing care and care coordination.</td>
+      </tr>
+
+      <tr>
+        <td>General practitioner (GP)</td>
+        <td>Medical assessment, diagnosis and treatment.</td>
+      </tr>
+
+      <tr>
+        <td>Physiotherapist</td>
+        <td>Mobility, strength, balance and rehabilitation.</td>
+      </tr>
+
+      <tr>
+        <td>Occupational therapist</td>
+        <td>Daily activities, independence and adaptive equipment.</td>
+      </tr>
+
+      <tr>
+        <td>Speech pathologist</td>
+        <td>Communication and swallowing difficulties.</td>
+      </tr>
+
+      <tr>
+        <td>Dietitian</td>
+        <td>Nutrition and dietary requirements.</td>
+      </tr>
+
+      <tr>
+        <td>Pharmacist</td>
+        <td>Medication-related advice and medication review.</td>
+      </tr>
+
+      <tr>
+        <td>Podiatrist</td>
+        <td>Foot health and foot-related conditions.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="essential-box">
+    <strong>Your contribution as a support worker</strong>
+
+    <p>
+      You provide valuable information through daily observations,
+      communication with the team and following the resident's
+      care plan.
+    </p>
+  </div>
+
+</section>
+
+
+<!-- ASSESSMENT PREPARATION -->
+
+<section id="assessment">
+
+  <h3>7. Assessment preparation | Chuẩn bị đánh giá</h3>
+
+  <h4>14.7 Understanding assessment question words</h4>
+
+  <p>
+    Assessment questions use different instruction words.
+    Understanding these words helps you give the right type of answer.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Instruction</th>
+        <th>What you should do</th>
+        <th>Example</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Identify</td>
+        <td>Name something.</td>
+        <td>Identify two signs of breathing difficulty.</td>
+      </tr>
+
+      <tr>
+        <td>Describe</td>
+        <td>Give details.</td>
+        <td>Describe what you observed.</td>
+      </tr>
+
+      <tr>
+        <td>Explain</td>
+        <td>Give reasons or explain how something happens.</td>
+        <td>Explain why changes should be reported.</td>
+      </tr>
+
+      <tr>
+        <td>Outline</td>
+        <td>Summarise the main steps.</td>
+        <td>Outline the reporting process.</td>
+      </tr>
+
+      <tr>
+        <td>Demonstrate</td>
+        <td>Show how to perform a task.</td>
+        <td>Demonstrate appropriate communication.</td>
+      </tr>
+
+      <tr>
+        <td>Report</td>
+        <td>Communicate relevant information.</td>
+        <td>Report a change to the RN.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h4>14.8 Assessment answer templates</h4>
+
+  <div class="answer-template">
+    <strong>Question: Identify two signs of respiratory problems.</strong>
+
+    <p>1. The person may experience breathlessness.</p>
+    <p>2. The person may have unusual or noisy breathing.</p>
+
+    <details class="vietnamese">
+      <summary>Vietnamese support</summary>
+      Câu hỏi yêu cầu nêu tên hai dấu hiệu. Không cần viết
+      một đoạn giải thích dài.
+    </details>
+  </div>
+
+  <div class="answer-template">
+    <strong>Question: Explain why health changes should be reported.</strong>
+
+    <p>
+      Health changes should be reported promptly so that the
+      appropriate healthcare professional can assess the person
+      and arrange suitable care.
+    </p>
+  </div>
+
+  <div class="answer-template">
+    <strong>Question: Describe how you would report a concern.</strong>
+
+    <p>
+      I would provide clear and factual information about the
+      resident, the changes I observed, when they occurred
+      and the actions I took. I would report this to the
+      appropriate person according to workplace procedures.
+    </p>
+  </div>
+
+
+  <!-- INTERACTIVE QUIZ -->
+
+  <h4>14.9 Knowledge check | Kiểm tra kiến thức</h4>
+
+  <p>
+    Choose the best answer for each question.
+    Select Check answers to receive immediate feedback.
+  </p>
+
+  <form id="moduleQuiz">
+
+    <div class="question" data-answer="b">
+      <strong>1. What is the main responsibility of a support worker when noticing a change in a resident's health?</strong>
+
+      <label>
+        <input type="radio" name="q1" value="a">
+        Diagnose the medical condition.
+      </label>
+
+      <label>
+        <input type="radio" name="q1" value="b">
+        Recognise the change and report it appropriately.
+      </label>
+
+      <label>
+        <input type="radio" name="q1" value="c">
+        Prescribe medication.
+      </label>
+
+      <div class="feedback">
+        Correct answer: Recognise and report the change.
+        Support workers do not independently diagnose conditions.
+      </div>
+    </div>
+
+
+    <div class="question" data-answer="c">
+      <strong>2. A resident suddenly becomes confused and has difficulty speaking. What should you do?</strong>
+
+      <label>
+        <input type="radio" name="q2" value="a">
+        Wait until the next shift.
+      </label>
+
+      <label>
+        <input type="radio" name="q2" value="b">
+        Encourage the resident to sleep.
+      </label>
+
+      <label>
+        <input type="radio" name="q2" value="c">
+        Activate emergency procedures immediately.
+      </label>
+
+      <div class="feedback">
+        Correct answer: Activate emergency procedures immediately.
+        Sudden speech difficulties may indicate a stroke.
+      </div>
+    </div>
+
+
+    <div class="question" data-answer="a">
+      <strong>3. Which is an example of objective documentation?</strong>
+
+      <label>
+        <input type="radio" name="q3" value="a">
+        The resident stopped walking and appeared breathless.
+      </label>
+
+      <label>
+        <input type="radio" name="q3" value="b">
+        The resident probably has a heart condition.
+      </label>
+
+      <label>
+        <input type="radio" name="q3" value="c">
+        The resident was being difficult.
+      </label>
+
+      <div class="feedback">
+        Correct answer: The resident stopped walking and appeared
+        breathless. This describes an observation without guessing
+        the cause.
+      </div>
+    </div>
+
+
+    <div class="question" data-answer="b">
+      <strong>4. What does the B in SBAR stand for?</strong>
+
+      <label>
+        <input type="radio" name="q4" value="a">
+        Breathing.
+      </label>
+
+      <label>
+        <input type="radio" name="q4" value="b">
+        Background.
+      </label>
+
+      <label>
+        <input type="radio" name="q4" value="c">
+        Behaviour.
+      </label>
+
+      <div class="feedback">
+        Correct answer: Background. It provides relevant information
+        about the resident's usual condition and circumstances.
+      </div>
+    </div>
+
+
+    <div class="question" data-answer="c">
+      <strong>5. Why is it important to compare a resident's current condition with their baseline?</strong>
+
+      <label>
+        <input type="radio" name="q5" value="a">
+        To decide which medication they need.
+      </label>
+
+      <label>
+        <input type="radio" name="q5" value="b">
+        To avoid reporting minor changes.
+      </label>
+
+      <label>
+        <input type="radio" name="q5" value="c">
+        To recognise unexpected changes in their health and functioning.
+      </label>
+
+      <div class="feedback">
+        Correct answer: Comparing with baseline helps identify
+        changes from the person's usual condition.
+      </div>
+    </div>
+
+
+    <button type="button" class="action-button" onclick="checkQuiz()">
+      Check my answers
+    </button>
+
+    <button type="reset" class="action-button">
+      Try again
+    </button>
+
+    <div id="quizResult" class="essential-box" aria-live="polite"></div>
+
+  </form>
+
+</section>
+
+
+<!-- FINAL REVISION -->
+
+<section id="revision">
+
+  <h3>8. Quick revision | Ôn tập nhanh</h3>
+
+  <p>
+    Before finishing this module, check that you understand
+    the following essential points.
+  </p>
+
+  <div class="revision-list">
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I understand my role and scope of practice.
+    </label>
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I can recognise changes in a resident's usual condition.
+    </label>
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I can identify warning signs involving different body systems.
+    </label>
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I understand when to seek urgent assistance.
+    </label>
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I can report a health concern using clear language.
+    </label>
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I understand the SBAR communication framework.
+    </label>
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I can document observations accurately.
+    </label>
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I understand the importance of confidentiality.
+    </label>
+
+    <label>
+      <input type="checkbox" class="revision-check">
+      I understand how healthcare professionals work together.
+    </label>
+
+  </div>
+
+  <p id="revisionProgress" class="progress-message" aria-live="polite">
+    0 of 9 learning points completed.
+  </p>
+
+  <div class="essential-box">
+    <h4>10 key terms to remember</h4>
 
     <table>
       <thead>
         <tr>
-          <th>Body system</th>
-          <th>What to observe</th>
-          <th>What to report</th>
+          <th>English</th>
+          <th>Vietnamese</th>
         </tr>
       </thead>
+
       <tbody>
-        <tr>
-          <td>Cardiovascular</td>
-          <td>Breathing during activity, swelling, unusual fatigue.</td>
-          <td>Chest pain, sudden dizziness, unusual swelling or marked fatigue.</td>
-        </tr>
-        <tr>
-          <td>Respiratory</td>
-          <td>Breathing pattern, cough and activity tolerance.</td>
-          <td>New or worsening breathlessness, persistent cough or breathing difficulty.</td>
-        </tr>
-        <tr>
-          <td>Musculoskeletal</td>
-          <td>Walking, transfers, posture and movement.</td>
-          <td>New weakness, pain, falls or reduced mobility.</td>
-        </tr>
-        <tr>
-          <td>Nervous</td>
-          <td>Awareness, speech, coordination and behaviour.</td>
-          <td>Sudden confusion, new weakness, speech changes or seizures.</td>
-        </tr>
-        <tr>
-          <td>Digestive</td>
-          <td>Appetite, eating, bowel movements and abdominal comfort.</td>
-          <td>Vomiting, persistent diarrhoea, constipation or abdominal pain.</td>
-        </tr>
-        <tr>
-          <td>Urinary</td>
-          <td>Urination patterns and continence.</td>
-          <td>Painful urination, blood in urine or significant changes.</td>
-        </tr>
-        <tr>
-          <td>Integumentary</td>
-          <td>Skin colour, moisture, wounds and pressure areas.</td>
-          <td>New wounds, redness, swelling or signs of infection.</td>
-        </tr>
-        <tr>
-          <td>Endocrine</td>
-          <td>General wellbeing, thirst, appetite and energy.</td>
-          <td>Unusual changes, particularly when a person has a known endocrine condition.</td>
-        </tr>
+        <tr><td>Observation</td><td>Quan sát</td></tr>
+        <tr><td>Deterioration</td><td>Sự suy giảm</td></tr>
+        <tr><td>Escalation</td><td>Báo cáo lên cấp có trách nhiệm</td></tr>
+        <tr><td>Documentation</td><td>Ghi chép hồ sơ</td></tr>
+        <tr><td>Scope of practice</td><td>Phạm vi công việc</td></tr>
+        <tr><td>Baseline</td><td>Tình trạng thông thường</td></tr>
+        <tr><td>Urgent</td><td>Khẩn cấp</td></tr>
+        <tr><td>Referral</td><td>Chuyển gửi chuyên môn</td></tr>
+        <tr><td>Multidisciplinary team</td><td>Nhóm đa chuyên ngành</td></tr>
+        <tr><td>Confidentiality</td><td>Bảo mật thông tin</td></tr>
       </tbody>
     </table>
+  </div>
 
-    <p class="muted"><i>
-      Kiến thức về hệ tim mạch, hô hấp, cơ xương, thần kinh, tiêu hoá,
-      tiết niệu, da và nội tiết giúp nhân viên hỗ trợ hiểu những dấu hiệu
-      cần quan sát và báo cáo.
-    </i></p>
+</section>
 
-    <p>
-      <b>Important:</b> Observing a sign does not mean you have identified
-      its medical cause. Report what you see and hear rather than making
-      a diagnosis.
-    </p>
 
-    <p class="muted"><i>
-      Quan sát một dấu hiệu không có nghĩa là bạn đã xác định được
-      nguyên nhân y khoa. Hãy báo cáo những gì bạn nhìn thấy và nghe được
-      thay vì tự đưa ra chẩn đoán.
-    </i></p>
-  </section>
+<!-- MODULE COMPLETION -->
 
-  <hr>
+<section class="module-intro">
 
-  <!-- 9. PRACTICAL CASE STUDIES -->
-  <section>
-    <h3>9. Practical aged-care case studies | Tình huống thực hành chăm sóc người cao tuổi</h3>
+  <h3>Module 14 completed?</h3>
 
-    <h4>Case study 1: Sudden breathing difficulty</h4>
+  <p>
+    You have reached the end of the CHCCCS041 learning modules.
+  </p>
 
-    <p><b>Scenario:</b></p>
+  <p>
+    Remember the four essential responsibilities of an individual
+    support worker:
+  </p>
 
-    <p>
-      Mr Brown usually walks independently around the facility.
-      Today, he becomes very breathless while walking a short distance.
-      He stops, appears distressed and says he cannot catch his breath.
-    </p>
+  <h3>Recognise. Respond. Report. Record.</h3>
 
-    <p class="muted"><i>
-      Ông Brown thường tự đi lại trong cơ sở chăm sóc. Hôm nay, ông bị
-      khó thở nghiêm trọng khi đi một đoạn ngắn. Ông dừng lại, có vẻ
-      rất khó chịu và nói rằng không thể thở bình thường.
-    </i></p>
+  <p>
+    Your understanding of body systems helps you recognise
+    health changes, communicate concerns and contribute to
+    safe, person-centred care.
+  </p>
 
-    <p><b>What should you do?</b></p>
+  <a href="../index.html" class="action-button">
+    ← Back to CHCCCS041
+  </a>
 
-    <ol>
-      <li>Stop the activity and help him into a safe, comfortable position.</li>
-      <li>Stay with him and seek immediate assistance.</li>
-      <li>Activate the emergency response procedure and call 000 when required.</li>
-      <li>Do not leave him alone or ask him to continue walking.</li>
-      <li>Provide information to the responding healthcare professionals.</li>
-      <li>Document the event according to workplace procedures after immediate care is addressed.</li>
-    </ol>
+  <a href="../../../index.html" class="action-button">
+    Course home
+  </a>
 
-    <p class="muted"><i>
-      Dừng hoạt động, giúp ông ở tư thế an toàn và thoải mái, ở bên cạnh,
-      tìm kiếm hỗ trợ ngay lập tức, thực hiện quy trình cấp cứu và cung cấp
-      thông tin cho nhân viên y tế. Sau khi xử lý tình huống khẩn cấp,
-      ghi chép sự việc theo quy định.
-    </i></p>
-
-    <h4>Case study 2: Sudden confusion</h4>
-
-    <p><b>Scenario:</b></p>
-
-    <p>
-      Mrs Lee is usually alert and recognises staff members.
-      This morning, she appears confused, does not recognise her room
-      and repeatedly asks where she is.
-    </p>
-
-    <p class="muted"><i>
-      Bà Lee thường tỉnh táo và nhận biết các nhân viên chăm sóc.
-      Sáng nay, bà có biểu hiện lú lẫn, không nhận ra phòng của mình
-      và liên tục hỏi mình đang ở đâu.
-    </i></p>
-
-    <p><b>What should you do?</b></p>
-
-    <ol>
-      <li>Stay calm and reassure her using simple, clear language.</li>
-      <li>Ensure she is safe and reduce the risk of falls.</li>
-      <li>Report the sudden change to the RN immediately.</li>
-      <li>Describe what is different from her usual behaviour.</li>
-      <li>Document the observations and follow instructions.</li>
-    </ol>
-
-    <p class="muted"><i>
-      Giữ bình tĩnh, trấn an bằng ngôn ngữ đơn giản, đảm bảo an toàn,
-      báo cáo ngay tình trạng lú lẫn mới xuất hiện, mô tả sự khác biệt
-      so với hành vi thông thường và ghi chép theo hướng dẫn.
-    </i></p>
-
-    <p>
-      <b>Learning point:</b> Sudden confusion may be associated with an
-      acute health problem, such as infection, dehydration or delirium.
-      It should not automatically be assumed to be normal ageing or dementia.
-    </p>
-
-    <p class="muted"><i>
-      <b>Bài học:</b> Lú lẫn đột ngột có thể liên quan đến vấn đề sức khoẻ
-      cấp tính như nhiễm trùng, mất nước hoặc mê sảng. Không nên mặc định
-      đây là dấu hiệu lão hoá bình thường hoặc sa sút trí tuệ.
-    </i></p>
-
-    <h4>Case study 3: Possible pressure injury</h4>
-
-    <p><b>Scenario:</b></p>
-
-    <p>
-      During personal care, you notice a persistent red area on a resident's
-      lower back. The resident spends most of the day in bed.
-    </p>
-
-    <p class="muted"><i>
-      Trong lúc chăm sóc cá nhân, bạn phát hiện một vùng da đỏ kéo dài
-      ở phần lưng dưới của người được chăm sóc. Người này dành phần lớn
-      thời gian trong ngày nằm trên giường.
-    </i></p>
-
-    <p><b>What should you do?</b></p>
-
-    <ol>
-      <li>Do not rub or massage the area.</li>
-      <li>Report the observation promptly to the RN.</li>
-      <li>Follow the pressure injury prevention and repositioning plan.</li>
-      <li>Document the location and appearance of the area according to policy.</li>
-      <li>Follow further instructions from the healthcare team.</li>
-    </ol>
-
-    <p class="muted"><i>
-      Không xoa bóp vùng da đỏ, báo cáo kịp thời cho điều dưỡng,
-      làm theo kế hoạch phòng ngừa tổn thương do tì đè, ghi chép vị trí
-      và đặc điểm vùng da theo quy định và thực hiện các hướng dẫn tiếp theo.
-    </i></p>
-
-    <h4>Case study 4: Reduced food and fluid intake</h4>
-
-    <p><b>Scenario:</b></p>
-
-    <p>
-      Mrs Nguyen has eaten very little over the past two days.
-      She has also been drinking less than usual and appears tired.
-      She tells you that she does not feel hungry.
-    </p>
-
-    <p class="muted"><i>
-      Bà Nguyen ăn rất ít trong hai ngày qua. Bà cũng uống ít nước hơn
-      bình thường và có vẻ mệt mỏi. Bà nói rằng không cảm thấy đói.
-    </i></p>
-
-    <p><b>What should you do?</b></p>
-
-    <ol>
-      <li>Ask about her concerns and respect her choices.</li>
-      <li>Observe and record her food and fluid intake as required.</li>
-      <li>Offer appropriate food and drinks according to her care plan.</li>
-      <li>Report the reduced intake and tiredness to the RN or supervisor.</li>
-      <li>Monitor and follow the care team's instructions.</li>
-    </ol>
-
-    <p class="muted"><i>
-      Hỏi thăm và tôn trọng lựa chọn, theo dõi và ghi chép lượng thức ăn
-      và nước uống, hỗ trợ theo kế hoạch chăm sóc, báo cáo tình trạng ăn uống
-      kém và mệt mỏi, sau đó tiếp tục theo dõi theo hướng dẫn.
-    </i></p>
-
-    <h4>Case study 5: Fall and possible injury</h4>
-
-    <p><b>Scenario:</b></p>
-
-    <p>
-      You find Mr Wilson sitting on the floor beside his bed.
-      He says that he slipped while trying to stand up.
-      He reports pain in his hip.
-    </p>
-
-    <p class="muted"><i>
-      Bạn phát hiện ông Wilson đang ngồi trên sàn cạnh giường.
-      Ông nói rằng mình bị trượt chân khi cố gắng đứng dậy
-      và cảm thấy đau ở vùng hông.
-    </i></p>
-
-    <p><b>What should you do?</b></p>
-
-    <ol>
-      <li>Stay with him and reassure him.</li>
-      <li>Do not attempt to lift him unless directed and trained to do so under the emergency procedure.</li>
-      <li>Seek immediate assistance and report the fall.</li>
-      <li>Follow the workplace post-fall procedure.</li>
-      <li>Observe for changes and document what happened.</li>
-    </ol>
-
-    <p class="muted"><i>
-      Ở bên cạnh và trấn an ông, không tự ý nâng ông dậy khi chưa được
-      hướng dẫn và đào tạo phù hợp, tìm kiếm hỗ trợ ngay lập tức,
-      làm theo quy trình xử lý té ngã, theo dõi và ghi chép sự việc.
-    </i></p>
-
-    <h4>Case study 6: New difficulty swallowing</h4>
-
-    <p><b>Scenario:</b></p>
-
-    <p>
-      During lunch, Mrs Taylor begins coughing repeatedly when drinking
-      water. She says that the water feels difficult to swallow.
-    </p>
-
-    <p class="muted"><i>
-      Trong bữa trưa, bà Taylor bắt đầu ho liên tục khi uống nước.
-      Bà nói rằng cảm thấy khó nuốt nước.
-    </i></p>
-
-    <p><b>What should you do?</b></p>
-
-    <ol>
-      <li>Stop offering food or drink while swallowing safety is in question.</li>
-      <li>Follow the person's swallowing management plan and workplace procedures.</li>
-      <li>Report the coughing and swallowing difficulty promptly.</li>
-      <li>Seek emergency assistance if choking or severe breathing difficulty occurs.</li>
-      <li>Do not change food texture or fluid thickness independently.</li>
-    </ol>
-
-    <p class="muted"><i>
-      Tạm dừng việc cho ăn uống khi có nghi ngờ về an toàn nuốt,
-      làm theo kế hoạch hỗ trợ nuốt và quy trình tại nơi làm việc,
-      báo cáo kịp thời và tìm kiếm hỗ trợ cấp cứu nếu xảy ra nghẹt thở
-      hoặc khó thở nghiêm trọng. Không tự ý thay đổi độ đặc của thức ăn
-      hoặc nước uống.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 10. INTEGRATING KNOWLEDGE -->
-  <section>
-    <h3>10. Bringing the modules together | Tổng hợp kiến thức các bài học</h3>
-
-    <p>
-      Recognising and reporting health concerns requires an understanding
-      of how the body works and how different systems interact.
-      The knowledge from previous modules helps support workers
-      recognise changes and communicate them appropriately.
-    </p>
-
-    <p class="muted"><i>
-      Nhận biết và báo cáo các vấn đề sức khoẻ đòi hỏi sự hiểu biết
-      về hoạt động của cơ thể và mối liên hệ giữa các hệ cơ quan.
-      Kiến thức từ những bài học trước giúp nhân viên hỗ trợ nhận biết
-      thay đổi và thông báo phù hợp.
-    </i></p>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Previous module</th>
-          <th>How the knowledge is applied</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Module 1: Introduction to the Human Body</td>
-          <td>Understand body organisation, anatomy and physiology.</td>
-        </tr>
-        <tr>
-          <td>Module 3: Cardiovascular and Respiratory Systems</td>
-          <td>Recognise changes in breathing, circulation and activity tolerance.</td>
-        </tr>
-        <tr>
-          <td>Module 4: Musculoskeletal System</td>
-          <td>Observe changes in movement, strength and mobility.</td>
-        </tr>
-        <tr>
-          <td>Module 5: Nervous System and Special Senses</td>
-          <td>Recognise changes in awareness, behaviour, communication and senses.</td>
-        </tr>
-        <tr>
-          <td>Module 6: Digestive System and Nutrition</td>
-          <td>Recognise changes in appetite, swallowing and bowel function.</td>
-        </tr>
-        <tr>
-          <td>Module 7: Urinary and Renal Systems</td>
-          <td>Observe changes in urination, continence and hydration.</td>
-        </tr>
-        <tr>
-          <td>Module 8: Endocrine and Reproductive Systems</td>
-          <td>Understand hormonal regulation and common health changes.</td>
-        </tr>
-        <tr>
-          <td>Module 9: Integumentary, Lymphatic and Immune Systems</td>
-          <td>Recognise skin changes and possible signs of infection.</td>
-        </tr>
-        <tr>
-          <td>Module 10: Healthy Body Regulation</td>
-          <td>Understand temperature, fluid balance and internal regulation.</td>
-        </tr>
-        <tr>
-          <td>Module 11: Ageing, Disability and Body System Changes</td>
-          <td>Understand how ageing and disability may affect body function.</td>
-        </tr>
-        <tr>
-          <td>Module 12: Recognising Changes in Health and Physical Condition</td>
-          <td>Compare observations with a person's usual condition.</td>
-        </tr>
-        <tr>
-          <td>Module 13: Supporting Health and Wellbeing</td>
-          <td>Apply daily support strategies for nutrition, hydration, movement and wellbeing.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <p class="muted"><i>
-      Kiến thức từ các bài học trước được vận dụng để hiểu cấu trúc cơ thể,
-      hoạt động của các hệ cơ quan, tác động của lão hoá, nhận biết thay đổi
-      sức khoẻ và cung cấp hỗ trợ phù hợp trong chăm sóc hằng ngày.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 11. QUICK REVISION -->
-  <section>
-    <h3>11. Quick revision | Ôn tập nhanh</h3>
-
-    <ul>
-      <li><b>Scope of role:</b> Work within your training, competence and authorisation.</li>
-      <li><b>Observation:</b> Recognise changes compared with the person's usual condition.</li>
-      <li><b>Documentation:</b> Record accurate, objective and timely information.</li>
-      <li><b>Reporting:</b> Inform the appropriate staff member about health concerns.</li>
-      <li><b>Escalation:</b> Seek further assistance when a concern requires attention.</li>
-      <li><b>SBAR:</b> Use a structured approach to communicate important information.</li>
-      <li><b>Teamwork:</b> Work with healthcare professionals to support the person.</li>
-      <li><b>Confidentiality:</b> Protect personal and health information.</li>
-      <li><b>Person-centred care:</b> Respect the person's choices, dignity and preferences.</li>
-    </ul>
-
-    <p class="muted"><i>
-      Làm việc đúng phạm vi nhiệm vụ; nhận biết thay đổi so với tình trạng
-      thông thường; ghi chép chính xác, khách quan và kịp thời; báo cáo
-      và chuyển cấp khi cần; giao tiếp theo SBAR; phối hợp với nhóm chăm sóc;
-      bảo mật thông tin và tôn trọng người được chăm sóc.
-    </i></p>
-  </section>
-
-  <hr>
-
-  <!-- 12. KNOWLEDGE CHECK -->
-  <section>
-    <h3>12. Knowledge check | Kiểm tra kiến thức</h3>
-
-    <p>
-      Select the best answer for each question. Check your answer
-      immediately and read the feedback.
-    </p>
-
-    <p class="muted"><i>
-      Chọn câu trả lời phù hợp nhất cho mỗi câu hỏi.
-      Kiểm tra đáp án ngay và đọc phần giải thích.
-    </i></p>
-
-    <div class="quiz-question" data-answer="b">
-      <p><b>Question 1.</b> What does scope of role mean?</p>
-      <p class="muted"><i>Phạm vi công việc có nghĩa là gì?</i></p>
-
-      <label><input type="radio" name="q1" value="a"> A. Performing any task requested by a resident.</label><br>
-      <label><input type="radio" name="q1" value="b"> B. Tasks and responsibilities you are trained, competent and authorised to perform.</label><br>
-      <label><input type="radio" name="q1" value="c"> C. Making independent medical decisions.</label><br>
-      <label><input type="radio" name="q1" value="d"> D. Replacing the registered nurse.</label>
-
-      <button type="button" class="check-answer">Check answer</button>
-      <p class="feedback" aria-live="polite"></p>
-      <p class="muted"><i>
-        Đáp án đúng: B. Phạm vi công việc bao gồm những nhiệm vụ
-        mà bạn đã được đào tạo, có năng lực và được phép thực hiện.
-      </i></p>
-    </div>
-
-    <hr>
-
-    <div class="quiz-question" data-answer="c">
-      <p><b>Question 2.</b> Which documentation is most appropriate?</p>
-      <p class="muted"><i>Cách ghi chép nào phù hợp nhất?</i></p>
-
-      <label><input type="radio" name="q2" value="a"> A. "The resident was difficult."</label><br>
-      <label><input type="radio" name="q2" value="b"> B. "The resident was acting strangely."</label><br>
-      <label><input type="radio" name="q2" value="c"> C. "The resident ate approximately one-quarter of the meal and declined more food."</label><br>
-      <label><input type="radio" name="q2" value="d"> D. "The resident was lazy today."</label>
-
-      <button type="button" class="check-answer">Check answer</button>
-      <p class="feedback" aria-live="polite"></p>
-      <p class="muted"><i>
-        Đáp án đúng: C. Đây là cách ghi chép khách quan, cụ thể và mô tả
-        những gì thực sự xảy ra.
-      </i></p>
-    </div>
-
-    <hr>
-
-    <div class="quiz-question" data-answer="a">
-      <p><b>Question 3.</b> What should you do if a resident suddenly becomes confused?</p>
-      <p class="muted"><i>Bạn nên làm gì khi người được chăm sóc đột nhiên bị lú lẫn?</i></p>
-
-      <label><input type="radio" name="q3" value="a"> A. Ensure safety and report the sudden change immediately.</label><br>
-      <label><input type="radio" name="q3" value="b"> B. Assume it is normal ageing.</label><br>
-      <label><input type="radio" name="q3" value="c"> C. Ignore the behaviour.</label><br>
-      <label><input type="radio" name="q3" value="d"> D. Wait until the next day.</label>
-
-      <button type="button" class="check-answer">Check answer</button>
-      <p class="feedback" aria-live="polite"></p>
-      <p class="muted"><i>
-        Đáp án đúng: A. Lú lẫn đột ngột cần được báo cáo ngay và phải
-        đảm bảo an toàn cho người được chăm sóc.
-      </i></p>
-    </div>
-
-    <hr>
-
-    <div class="quiz-question" data-answer="d">
-      <p><b>Question 4.</b> What does the 'S' in SBAR stand for?</p>
-      <p class="muted"><i>Chữ 'S' trong SBAR có nghĩa là gì?</i></p>
-
-      <label><input type="radio" name="q4" value="a"> A. Safety.</label><br>
-      <label><input type="radio" name="q4" value="b"> B. Support.</label><br>
-      <label><input type="radio" name="q4" value="c"> C. Summary.</label><br>
-      <label><input type="radio" name="q4" value="d"> D. Situation.</label>
-
-      <button type="button" class="check-answer">Check answer</button>
-      <p class="feedback" aria-live="polite"></p>
-      <p class="muted"><i>
-        Đáp án đúng: D. Situation có nghĩa là tình huống hiện tại
-        cần được báo cáo.
-      </i></p>
-    </div>
-
-    <hr>
-
-    <div class="quiz-question" data-answer="b">
-      <p><b>Question 5.</b> Who should you notify about a new health concern?</p>
-      <p class="muted"><i>Bạn nên thông báo vấn đề sức khoẻ mới xuất hiện cho ai?</i></p>
-
-      <label><input type="radio" name="q5" value="a"> A. Other residents.</label><br>
-      <label><input type="radio" name="q5" value="b"> B. The RN, supervisor or appropriate staff member.</label><br>
-      <label><input type="radio" name="q5" value="c"> C. Friends on social media.</label><br>
-      <label><input type="radio" name="q5" value="d"> D. Anyone in the facility.</label>
-
-      <button type="button" class="check-answer">Check answer</button>
-      <p class="feedback" aria-live="polite"></p>
-      <p class="muted"><i>
-        Đáp án đúng: B. Cần thông báo cho điều dưỡng phụ trách,
-        người giám sát hoặc nhân viên phù hợp theo quy trình.
-      </i></p>
-    </div>
-
-    <hr>
-
-    <div class="quiz-question" data-answer="c">
-      <p><b>Question 6.</b> Which professional commonly supports mobility and balance?</p>
-      <p class="muted"><i>Chuyên gia nào thường hỗ trợ khả năng vận động và giữ thăng bằng?</i></p>
-
-      <label><input type="radio" name="q6" value="a"> A. Dietitian.</label><br>
-      <label><input type="radio" name="q6" value="b"> B. Pharmacist.</label><br>
-      <label><input type="radio" name="q6" value="c"> C. Physiotherapist.</label><br>
-      <label><input type="radio" name="q6" value="d"> D. Social worker.</label>
-
-      <button type="button" class="check-answer">Check answer</button>
-      <p class="feedback" aria-live="polite"></p>
-      <p class="muted"><i>
-        Đáp án đúng: C. Chuyên viên vật lý trị liệu hỗ trợ vận động,
-        sức mạnh cơ bắp và khả năng giữ thăng bằng.
-      </i></p>
-    </div>
-
-    <hr>
-
-    <div class="quiz-question" data-answer="a">
-      <p><b>Question 7.</b> What should you do if a resident reports chest pain?</p>
-      <p class="muted"><i>Bạn nên làm gì khi người được chăm sóc báo bị đau ngực?</i></p>
-
-      <label><input type="radio" name="q7" value="a"> A. Treat it as a potentially serious concern and seek immediate assistance.</label><br>
-      <label><input type="radio" name="q7" value="b"> B. Tell the resident to walk around.</label><br>
-      <label><input type="radio" name="q7" value="c"> C. Wait until the next routine check.</label><br>
-      <label><input type="radio" name="q7" value="d"> D. Give medication without authorisation.</label>
-
-      <button type="button" class="check-answer">Check answer</button>
-      <p class="feedback" aria-live="polite"></p>
-      <p class="muted"><i>
-        Đáp án đúng: A. Đau ngực có thể là dấu hiệu của tình trạng nghiêm trọng.
-        Cần tìm kiếm sự hỗ trợ ngay lập tức và làm theo quy trình cấp cứu.
-      </i></p>
-    </div>
-
-    <hr>
-
-    <div class="quiz-question" data-answer="d">
-      <p><b>Question 8.</b> Why is confidentiality important?</p>
-      <p class="muted"><i>Tại sao bảo mật thông tin lại quan trọng?</i></p>
-
-      <label><input type="radio" name="q8" value="a"> A. It allows staff to share information freely.</label><br>
-      <label><input type="radio" name="q8" value="b"> B. It prevents all communication between staff.</label><br>
-      <label><input type="radio" name="q8" value="c"> C. It means health records do not need to be completed.</label><br>
-      <label><input type="radio" name="q8" value="d"> D. It protects a person's privacy and personal information.</label>
-
-      <button type="button" class="check-answer">Check answer</button>
-      <p class="feedback" aria-live="polite"></p>
-      <p class="muted"><i>
-        Đáp án đúng: D. Bảo mật giúp bảo vệ quyền riêng tư và thông tin
-        cá nhân của người được chăm sóc.
-      </i></p>
-    </div>
-
-    <div class="quiz-summary" aria-live="polite">
-      <p><b>Quiz score:</b> <span id="quiz-score">0</span> out of 8 correct.</p>
-      <p class="muted"><i>
-        Kết quả: Số câu trả lời đúng trên tổng số 8 câu hỏi.
-      </i></p>
-    </div>
-
-  </section>
-
-  <hr>
-
-  <!-- 13. KEY TERMINOLOGY -->
-  <section>
-    <h3>13. Key terminology | Thuật ngữ quan trọng</h3>
-
-    <table>
-      <thead>
-        <tr>
-          <th>English term</th>
-          <th>Vietnamese meaning</th>
-          <th>Explanation</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Scope of role</td>
-          <td>Phạm vi công việc</td>
-          <td>Tasks and responsibilities a worker is authorised to perform.</td>
-        </tr>
-        <tr>
-          <td>Baseline</td>
-          <td>Tình trạng ban đầu</td>
-          <td>A person's usual condition and level of functioning.</td>
-        </tr>
-        <tr>
-          <td>Observation</td>
-          <td>Sự quan sát</td>
-          <td>Noticing and describing changes or signs.</td>
-        </tr>
-        <tr>
-          <td>Documentation</td>
-          <td>Ghi chép hồ sơ</td>
-          <td>Recording relevant information about care and observations.</td>
-        </tr>
-        <tr>
-          <td>Escalation</td>
-          <td>Chuyển cấp vấn đề</td>
-          <td>Communicating a concern to someone with appropriate authority.</td>
-        </tr>
-        <tr>
-          <td>Objective</td>
-          <td>Khách quan</td>
-          <td>Based on facts rather than personal opinions.</td>
-        </tr>
-        <tr>
-          <td>Confidentiality</td>
-          <td>Bảo mật</td>
-          <td>Protecting private and personal information.</td>
-        </tr>
-        <tr>
-          <td>Multidisciplinary team</td>
-          <td>Nhóm đa chuyên môn</td>
-          <td>Professionals from different disciplines working together.</td>
-        </tr>
-        <tr>
-          <td>Handover</td>
-          <td>Bàn giao ca</td>
-          <td>Sharing important information between staff members.</td>
-        </tr>
-        <tr>
-          <td>Deterioration</td>
-          <td>Tình trạng xấu đi</td>
-          <td>A decline in a person's health or condition.</td>
-        </tr>
-        <tr>
-          <td>Clinical assessment</td>
-          <td>Đánh giá lâm sàng</td>
-          <td>Professional assessment of a person's health condition.</td>
-        </tr>
-        <tr>
-          <td>SBAR</td>
-          <td>Phương pháp giao tiếp SBAR</td>
-          <td>Situation, Background, Assessment and Recommendation/Request.</td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
-
-  <hr>
-
-  <!-- END OF MODULE -->
-  <section>
-    <h3>End of Module 14 | Kết thúc Module 14</h3>
-
-    <p>
-      Recognising and reporting health concerns is a fundamental
-      responsibility in individual support work. Support workers
-      contribute to safe and effective care by observing changes,
-      communicating clearly, documenting accurately and working
-      within their scope of role.
-    </p>
-
-    <p class="muted"><i>
-      Nhận biết và báo cáo các vấn đề sức khoẻ là trách nhiệm cơ bản
-      trong công việc hỗ trợ cá nhân. Nhân viên hỗ trợ góp phần đảm bảo
-      chăm sóc an toàn và hiệu quả thông qua việc quan sát thay đổi,
-      giao tiếp rõ ràng, ghi chép chính xác và làm việc đúng phạm vi
-      nhiệm vụ.
-    </i></p>
-
-    <p>
-      The knowledge developed throughout this subject helps you
-      understand the human body, recognise changes in health and
-      provide appropriate person-centred support.
-    </p>
-
-    <p class="muted"><i>
-      Kiến thức được học trong toàn bộ môn học giúp bạn hiểu cơ thể người,
-      nhận biết những thay đổi về sức khoẻ và cung cấp sự hỗ trợ phù hợp,
-      lấy người được chăm sóc làm trung tâm.
-    </i></p>
-
-    <p><b>Key message:</b></p>
-
-    <blockquote>
-      Observe carefully. Report promptly. Document accurately.
-      Work within your role. Always put the person's safety,
-      dignity and wellbeing first.
-    </blockquote>
-
-    <p class="muted"><i>
-      Quan sát cẩn thận. Báo cáo kịp thời. Ghi chép chính xác.
-      Làm việc đúng phạm vi nhiệm vụ. Luôn đặt sự an toàn,
-      phẩm giá và sức khoẻ của người được chăm sóc lên hàng đầu.
-    </i></p>
-  </section>
+</section>
 
 </main>
 
+
 <footer>
   <p>CARESTUDY AUSTRALIA</p>
-  <p class="muted">CHC33021 Certificate III in Individual Support</p>
-  <p class="muted">CHCCCS041 – Recognise Healthy Body Systems</p>
+  <p>Certificate III in Individual Support</p>
+  <p>Learning resources for safe, informed and person-centred care.</p>
 </footer>
 
+
+<!-- INTERACTIVE JAVASCRIPT -->
+
 <script>
-  // Individual answer feedback and quiz score
 
-  document.querySelectorAll(".quiz-question").forEach(question => {
-    const button = question.querySelector(".check-answer");
-    const feedback = question.querySelector(".feedback");
-    const correctAnswer = question.dataset.answer;
+  // KNOWLEDGE CHECK
 
-    button.addEventListener("click", () => {
-      const selected = question.querySelector("input[type='radio']:checked");
+  function checkQuiz() {
+
+    const questions = document.querySelectorAll(".question");
+    let score = 0;
+    let unanswered = 0;
+
+    questions.forEach((question) => {
+
+      const correctAnswer = question.dataset.answer;
+      const selected = question.querySelector("input:checked");
+      const feedback = question.querySelector(".feedback");
+
+      feedback.style.display = "block";
 
       if (!selected) {
-        feedback.textContent =
-          "Please select an answer first. | Vui lòng chọn một đáp án trước.";
-        feedback.className = "feedback incorrect";
-        return;
+        unanswered++;
+        feedback.style.background = "#fff3df";
+        feedback.textContent = "Please select an answer. " +
+          feedback.textContent;
       }
 
-      if (selected.value === correctAnswer) {
-        feedback.textContent =
-          "Correct! Well done. | Chính xác! Làm tốt lắm.";
-        feedback.className = "feedback correct";
-      } else {
-        feedback.textContent =
-          "Not quite. Please review the explanation and try again. | Chưa chính xác. Hãy xem lại phần giải thích và thử lại.";
-        feedback.className = "feedback incorrect";
+      else if (selected.value === correctAnswer) {
+        score++;
+        feedback.style.background = "#e4f2e8";
       }
 
-      updateQuizScore();
+      else {
+        feedback.style.background = "#fce8e6";
+        feedback.textContent = "Not quite. " + feedback.textContent;
+      }
+
     });
+
+    const result = document.getElementById("quizResult");
+
+    result.style.display = "block";
+
+    if (unanswered > 0) {
+      result.innerHTML =
+        "You have answered " + (questions.length - unanswered) +
+        " of " + questions.length +
+        " questions. Please complete the remaining questions.";
+    }
+
+    else {
+      result.innerHTML =
+        "Your score: " + score + " / " + questions.length +
+        "<br>" +
+        (score === questions.length
+          ? "Excellent! You have answered all questions correctly."
+          : "Review the explanations and try again.");
+    }
+
+  }
+
+
+  // REVISION CHECKLIST PROGRESS
+
+  const revisionChecks = document.querySelectorAll(".revision-check");
+
+  function updateRevisionProgress() {
+
+    const completed = document.querySelectorAll(
+      ".revision-check:checked"
+    ).length;
+
+    const total = revisionChecks.length;
+
+    document.getElementById("revisionProgress").textContent =
+      completed + " of " + total + " learning points completed.";
+
+  }
+
+  revisionChecks.forEach((checkbox) => {
+    checkbox.addEventListener("change", updateRevisionProgress);
   });
 
-  function updateQuizScore() {
-    let score = 0;
 
-    document.querySelectorAll(".quiz-question").forEach(question => {
-      const selected = question.querySelector("input[type='radio']:checked");
+  // RESET QUIZ FEEDBACK
 
-      if (selected && selected.value === question.dataset.answer) {
-        score++;
-      }
+  document.getElementById("moduleQuiz").addEventListener("reset", () => {
+
+    document.querySelectorAll(".feedback").forEach((feedback) => {
+      feedback.style.display = "none";
+      feedback.style.background = "";
     });
 
-    document.getElementById("quiz-score").textContent = score;
-  }
+    document.getElementById("quizResult").style.display = "none";
+
+  });
+
 </script>
 
 </body>
