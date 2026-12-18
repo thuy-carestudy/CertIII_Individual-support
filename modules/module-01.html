@@ -284,93 +284,91 @@
 <h3>Knowledge check</h3>
 <p>Choose the best answer for each question.</p>
 
-<div class="quiz-question">
+<div class="quiz-question" data-answer="b">
   <p><b>1. What does anatomy study?</b></p>
   <label><input type="radio" name="q1" value="a"> How the body works</label><br>
   <label><input type="radio" name="q1" value="b"> Body structure</label><br>
   <label><input type="radio" name="q1" value="c"> Food and nutrition</label>
+  <button type="button" onclick="checkAnswer(this)">Check answer</button>
+  <p class="feedback" aria-live="polite"></p>
 </div>
 
-<div class="quiz-question">
+<div class="quiz-question" data-answer="c">
   <p><b>2. What is the basic building block of the body?</b></p>
   <label><input type="radio" name="q2" value="a"> Organ</label><br>
   <label><input type="radio" name="q2" value="b"> Tissue</label><br>
   <label><input type="radio" name="q2" value="c"> Cell</label>
+  <button type="button" onclick="checkAnswer(this)">Check answer</button>
+  <p class="feedback" aria-live="polite"></p>
 </div>
 
-<div class="quiz-question">
+<div class="quiz-question" data-answer="a">
   <p><b>3. Which tissue helps the body move?</b></p>
   <label><input type="radio" name="q3" value="a"> Muscle tissue</label><br>
   <label><input type="radio" name="q3" value="b"> Nervous tissue</label><br>
   <label><input type="radio" name="q3" value="c"> Epithelial tissue</label>
+  <button type="button" onclick="checkAnswer(this)">Check answer</button>
+  <p class="feedback" aria-live="polite"></p>
 </div>
 
-<div class="quiz-question">
+<div class="quiz-question" data-answer="b">
   <p><b>4. What is the main function of the heart?</b></p>
   <label><input type="radio" name="q4" value="a"> Digest food</label><br>
   <label><input type="radio" name="q4" value="b"> Pump blood</label><br>
   <label><input type="radio" name="q4" value="c"> Produce urine</label>
+  <button type="button" onclick="checkAnswer(this)">Check answer</button>
+  <p class="feedback" aria-live="polite"></p>
 </div>
 
-<div class="quiz-question">
+<div class="quiz-question" data-answer="b">
   <p><b>5. What does homeostasis mean?</b></p>
   <label><input type="radio" name="q5" value="a"> Body movement</label><br>
   <label><input type="radio" name="q5" value="b"> Maintaining internal balance</label><br>
   <label><input type="radio" name="q5" value="c"> Breaking down food</label>
+  <button type="button" onclick="checkAnswer(this)">Check answer</button>
+  <p class="feedback" aria-live="polite"></p>
 </div>
 
-<button type="button" class="primary" onclick="checkQuiz()">Check answers</button>
-
-<p id="quiz-result" aria-live="polite"></p>
-
 <script>
-function checkQuiz() {
-  const answers = {
-    q1: "b",
-    q2: "c",
-    q3: "a",
-    q4: "b",
-    q5: "b"
-  };
+const explanations = {
+  q1: "Anatomy studies the structure of the human body, including organs, tissues and body parts.",
+  q2: "The cell is the basic structural and functional unit of the human body. Cells join together to form tissues.",
+  q3: "Muscle tissue contracts and relaxes to produce movement. It also helps maintain posture.",
+  q4: "The heart pumps blood around the body, delivering oxygen and nutrients to tissues.",
+  q5: "Homeostasis is the process of maintaining a relatively stable internal environment, such as body temperature and blood glucose."
+};
 
-  let score = 0;
-  let unanswered = 0;
+function checkAnswer(button) {
+  const question = button.closest(".quiz-question");
+  const correctAnswer = question.dataset.answer;
+  const selected = question.querySelector("input[type='radio']:checked");
+  const feedback = question.querySelector(".feedback");
 
-  for (const question in answers) {
-    const selected = document.querySelector(
-      'input[name="' + question + '"]:checked'
-    );
-
-    if (!selected) {
-      unanswered++;
-    } else if (selected.value === answers[question]) {
-      score++;
-    }
+  if (!selected) {
+    feedback.textContent = "Please select an answer before checking.";
+    feedback.className = "feedback incorrect";
+    return;
   }
 
-  const result = document.getElementById("quiz-result");
+  const questionName = selected.name;
+  const correctLabel = question.querySelector(
+    "input[value='" + correctAnswer + "']"
+  ).parentElement.textContent.trim();
 
-  if (unanswered > 0) {
-    result.textContent =
-      "Please answer all questions. " + unanswered +
-      " question(s) remaining.";
+  if (selected.value === correctAnswer) {
+    feedback.innerHTML =
+      "✓ Correct! Well done.<br><b>Explanation:</b> " +
+      explanations[questionName];
+    feedback.className = "feedback correct";
   } else {
-    result.textContent =
-      "Your score: " + score + "/5. " +
-      (score === 5
-        ? "Excellent work!"
-        : "Review the revision notes and try again.");
+    feedback.innerHTML =
+      "✗ Incorrect.<br><b>Correct answer:</b> " + correctLabel +
+      "<br><b>Explanation:</b> " + explanations[questionName];
+    feedback.className = "feedback incorrect";
   }
 }
 </script>
-
-</article>
-
-<div class="next">
-  <a class="secondary" href="../subject-01.html">← All modules</a>
-  <a class="primary" href="module-02.html">Next module →</a>
-</div>
-
+  
 </main>
 
 <footer>
