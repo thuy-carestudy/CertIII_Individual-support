@@ -6,15 +6,196 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
 
-  <title>Module 1 – Introduction to the Human Body | CareStudy Australia</title>
+  <meta name="description" content="Introduction to the human body, anatomy, physiology, levels of body organisation and major body systems for Certificate III in Individual Support students.">
+
+  <title>Module 1: Introduction to the Human Body | CareStudy Australia</title>
 
   <link rel="stylesheet" href="../../../css/style.css">
 
   <style>
-    /* Vietnamese translation formatting */
+    /* MODULE 1 – STUDENT LEARNING DESIGN */
+
+    .module-intro {
+      padding: 24px;
+      border-radius: 12px;
+      background: var(--card-bg, #f3f6f8);
+      margin-bottom: 24px;
+    }
+
+    .module-tag {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background: #e1eee7;
+      color: #245c43;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin: 3px 4px 3px 0;
+    }
+
+    .study-pathway {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .pathway-card {
+      padding: 16px;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 10px;
+      background: var(--card-bg, #fff);
+    }
+
+    .pathway-card h4 {
+      margin-top: 0;
+    }
+
+    .essential-box {
+      border-left: 5px solid #39835d;
+      padding: 15px 18px;
+      margin: 20px 0;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 6px;
+    }
+
+    .warning-box {
+      border-left: 5px solid #c47b30;
+      padding: 15px 18px;
+      margin: 20px 0;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 6px;
+    }
+
+    .case-study {
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 24px 0;
+      background: var(--card-bg, #fff);
+    }
+
+    .case-label {
+      display: inline-block;
+      background: #e8eef8;
+      color: #294c78;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .vietnamese {
+      margin-top: 8px;
+      padding: 10px 14px;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 7px;
+      font-size: 0.92rem;
+    }
+
+    .vietnamese summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .question {
+      padding: 16px;
+      margin: 16px 0;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 9px;
+    }
+
+    .question label {
+      display: block;
+      margin: 9px 0;
+      cursor: pointer;
+    }
+
+    .question input {
+      margin-right: 8px;
+    }
+
+    .feedback {
+      display: none;
+      padding: 12px;
+      margin-top: 12px;
+      border-radius: 7px;
+      background: var(--card-bg, #f0f5f1);
+    }
+
+    .revision-list label {
+      display: block;
+      padding: 9px 0;
+      cursor: pointer;
+    }
+
+    .revision-list input {
+      margin-right: 9px;
+    }
+
+    .progress-message {
+      font-weight: 600;
+      margin-top: 12px;
+    }
+
+    .module-image {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 20px 0;
+    }
+
+    .section-nav a {
+      padding: 7px 12px;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 0.88rem;
+    }
+
+    .section-nav a:hover {
+      background: var(--card-bg, #eee);
+    }
+
+    .answer-template {
+      padding: 16px;
+      border: 1px dashed #8b9e91;
+      border-radius: 9px;
+      margin: 15px 0;
+    }
+
+    .answer-template p {
+      margin: 7px 0;
+    }
+
+    .action-button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 7px;
+      cursor: pointer;
+      background: #315e49;
+      color: white;
+      font-weight: 600;
+      margin: 8px 4px 8px 0;
+    }
+
+    .action-button:hover {
+      background: #244735;
+    }
+
     .vi {
       display: block;
-      margin-top: 3px;
+      margin-top: 4px;
+      font-size: 0.92rem;
       color: var(--muted, #687873);
       font-style: italic;
       font-weight: normal;
@@ -26,26 +207,30 @@
       font-weight: normal;
     }
 
-    .lesson h3 .vi {
-      font-size: 0.85em;
+    .term-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
     }
 
-    .lesson figcaption .vi {
-      margin-top: 4px;
+    .term-table th,
+    .term-table td {
+      padding: 11px;
+      border: 1px solid var(--border-color, #ddd);
+      text-align: left;
+      vertical-align: top;
     }
 
-    .lesson td .vi {
-      margin-top: 2px;
+    .term-table th {
+      background: var(--card-bg, #f3f6f8);
     }
 
-    .quiz-question {
-      margin-bottom: 22px;
+    @media print {
+      nav, .section-nav, button {
+        display: none !important;
+      }
     }
 
-    .quiz-question label {
-      display: inline-block;
-      margin: 5px 0;
-    }
   </style>
 </head>
 
@@ -59,71 +244,200 @@
 
 <nav aria-label="Course navigation">
   <a href="../../../index.html">⌂ Course home</a>
-  <a href="../index.html">▤ Subject 1 – CHCCCS041</a>
+  <a href="../index.html">▤ CHCCCS041</a>
 </nav>
 
 <main>
 
-  <a class="back" href="../index.html">← All modules</a>
+<!-- MODULE INTRODUCTION -->
 
-  <p><span class="pill">MODULE 1 OF 14</span></p>
+<section class="module-intro">
 
-  <h2>🫀 Introduction to the Human Body</h2>
-  <p class="vi">Giới thiệu về cơ thể con người</p>
+  <span class="module-tag">MODULE 1</span>
+  <span class="module-tag">FOUNDATION KNOWLEDGE</span>
+  <span class="module-tag">BODY SYSTEMS</span>
 
-  <p class="muted">
-    Understand basic body structures and how the body works.
-    <span class="vi">
-      Tìm hiểu các cấu trúc cơ bản của cơ thể và cách cơ thể hoạt động.
-    </span>
+  <h2>Introduction to the Human Body</h2>
+
+  <p>
+    Understand the basic structures of the human body,
+    how the body functions and how different body systems
+    work together to maintain health.
+  </p>
+
+  <p><strong>Estimated study time:</strong> 30–45 minutes</p>
+
+  <p><strong>Why is this important?</strong></p>
+
+  <p>
+    As an individual support worker, you need to understand
+    how the human body normally works before you can recognise
+    changes in a person's health.
   </p>
 
   <p>
-    <b>Study time:</b> 30–45 minutes
-    <span class="vi"><b>Thời gian học:</b> 30–45 phút</span>
+    Learning about anatomy and physiology provides the foundation
+    for understanding body systems, common health conditions
+    and changes that may affect older people.
   </p>
 
-  <article class="panel lesson">
+  <details class="vietnamese">
+    <summary>Vietnamese explanation | Giải thích tiếng Việt</summary>
 
-    <!-- LEARNING OUTCOMES -->
-    <h3>Learning outcomes</h3>
-    <p class="vi">Mục tiêu học tập</p>
+    Trước khi có thể nhận biết những thay đổi về sức khỏe
+    của người cao tuổi, nhân viên hỗ trợ cần hiểu cơ thể
+    con người bình thường được cấu tạo và hoạt động như thế nào.
 
-    <p>By the end of this module, you should be able to:</p>
-    <p class="vi">Sau khi hoàn thành bài học này, bạn sẽ có thể:</p>
+    Kiến thức về giải phẫu học và sinh lý học là nền tảng
+    để hiểu các hệ cơ quan, những bệnh lý thường gặp và
+    những thay đổi có thể ảnh hưởng đến sức khỏe người cao tuổi.
 
-    <ul>
-      <li>
-        Explain the difference between anatomy and physiology.
-        <span class="vi">
-          Giải thích sự khác biệt giữa giải phẫu học và sinh lý học.
-        </span>
-      </li>
-      <li>
-        Identify the basic levels of body organisation.
-        <span class="vi">
-          Nhận biết các cấp độ tổ chức cơ bản của cơ thể.
-        </span>
-      </li>
-      <li>
-        Describe cells, tissues and organs.
-        <span class="vi">Mô tả tế bào, mô và cơ quan.</span>
-      </li>
-      <li>
-        Identify major body systems and their functions.
-        <span class="vi">
-          Nhận biết các hệ cơ quan chính và chức năng của chúng.
-        </span>
-      </li>
-      <li>
-        Explain why body systems work together.
-        <span class="vi">
-          Giải thích tại sao các hệ cơ quan phối hợp hoạt động với nhau.
-        </span>
-      </li>
-    </ul>
+  </details>
 
-    <hr>
+</section>
+
+
+<!-- LEARNING OUTCOMES -->
+
+<section id="outcomes">
+
+  <h3>Learning outcomes | Mục tiêu học tập</h3>
+
+  <p>By the end of this module, you should be able to:</p>
+
+  <ul>
+
+    <li>
+      Explain the difference between anatomy and physiology.
+      <span class="vi">
+        Giải thích sự khác biệt giữa giải phẫu học và sinh lý học.
+      </span>
+    </li>
+
+    <li>
+      Identify the basic levels of body organisation.
+      <span class="vi">
+        Nhận biết các cấp độ tổ chức cơ bản của cơ thể.
+      </span>
+    </li>
+
+    <li>
+      Describe cells, tissues and organs.
+      <span class="vi">
+        Mô tả tế bào, mô và cơ quan.
+      </span>
+    </li>
+
+    <li>
+      Identify the major body systems and their functions.
+      <span class="vi">
+        Nhận biết các hệ cơ quan chính và chức năng của chúng.
+      </span>
+    </li>
+
+    <li>
+      Explain how different body systems work together.
+      <span class="vi">
+        Giải thích cách các hệ cơ quan phối hợp hoạt động với nhau.
+      </span>
+    </li>
+
+    <li>
+      Relate basic knowledge of body structures and functions
+      to the health and wellbeing of older people.
+      <span class="vi">
+        Liên hệ kiến thức cơ bản về cấu trúc và chức năng cơ thể
+        với sức khỏe và sự an lành của người cao tuổi.
+      </span>
+    </li>
+
+  </ul>
+
+</section>
+
+
+<!-- MODULE NAVIGATION -->
+
+<section class="section-nav" aria-label="Module contents">
+
+  <a href="#quick-start">Start here</a>
+  <a href="#essential">Essential knowledge</a>
+  <a href="#organisation">Body organisation</a>
+  <a href="#systems">Major body systems</a>
+  <a href="#workplace">Workplace application</a>
+  <a href="#assessment">Assessment practice</a>
+  <a href="#revision">Quick revision</a>
+
+</section>
+
+
+<!-- QUICK START -->
+
+<section id="quick-start">
+
+  <h3>1. Your 15-minute study pathway</h3>
+
+  <p>
+    Short on time? Start with the essential learning activities
+    below. You can return to the detailed explanations whenever
+    you need them.
+  </p>
+
+  <div class="study-pathway">
+
+    <div class="pathway-card">
+      <h4>01. Understand</h4>
+      <strong>3 minutes</strong>
+      <p>
+        Learn what anatomy and physiology mean.
+      </p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>02. Explore</h4>
+      <strong>4 minutes</strong>
+      <p>
+        Understand cells, tissues, organs and body organisation.
+      </p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>03. Identify</h4>
+      <strong>4 minutes</strong>
+      <p>
+        Explore the major body systems and their functions.
+      </p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>04. Apply</h4>
+      <strong>4 minutes</strong>
+      <p>
+        Connect your knowledge to everyday aged-care situations.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="essential-box">
+
+    <strong>Remember:</strong>
+
+    <p>
+      Structure and function are connected.
+      Understanding how the body normally works helps you
+      recognise when something may not be right.
+    </p>
+
+    <p class="vi">
+      Cấu trúc và chức năng của cơ thể có mối liên hệ với nhau.
+      Hiểu cách cơ thể hoạt động bình thường giúp bạn nhận biết
+      khi có điều gì đó bất thường.
+    </p>
+
+  </div>
+
+</section>
 
     <!-- SECTION 1 -->
     <h3>1. Anatomy and physiology</h3>
