@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 
@@ -6,10 +5,233 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
 
-  <title>Module 2 – Medical Terminology and Body Organisation | CareStudy Australia</title>
+  <meta name="description" content="Learn medical terminology, anatomical directions, body planes, body cavities and healthcare documentation language for aged-care support workers.">
 
-  <!-- Main website stylesheet -->
+  <title>Module 2: Medical Terminology and Body Organisation | CareStudy Australia</title>
+
   <link rel="stylesheet" href="../../../css/style.css">
+
+  <style>
+    /* MODULE 2 – STUDENT LEARNING DESIGN */
+
+    .module-intro {
+      padding: 24px;
+      border-radius: 12px;
+      background: var(--card-bg, #f3f6f8);
+      margin-bottom: 24px;
+    }
+
+    .module-tag {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background: #e1eee7;
+      color: #245c43;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin: 3px 4px 3px 0;
+    }
+
+    .study-pathway {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .pathway-card {
+      padding: 16px;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 10px;
+      background: var(--card-bg, #fff);
+    }
+
+    .pathway-card h4 {
+      margin-top: 0;
+    }
+
+    .essential-box {
+      border-left: 5px solid #39835d;
+      padding: 15px 18px;
+      margin: 20px 0;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 6px;
+    }
+
+    .warning-box {
+      border-left: 5px solid #c47b30;
+      padding: 15px 18px;
+      margin: 20px 0;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 6px;
+    }
+
+    .case-study {
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 24px 0;
+      background: var(--card-bg, #fff);
+    }
+
+    .case-label {
+      display: inline-block;
+      background: #e8eef8;
+      color: #294c78;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .vietnamese {
+      margin-top: 8px;
+      padding: 10px 14px;
+      background: var(--card-bg, #f3f6f8);
+      border-radius: 7px;
+      font-size: 0.92rem;
+    }
+
+    .vietnamese summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .question {
+      padding: 16px;
+      margin: 16px 0;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 9px;
+    }
+
+    .question label {
+      display: block;
+      margin: 9px 0;
+      cursor: pointer;
+    }
+
+    .question input {
+      margin-right: 8px;
+    }
+
+    .question select,
+    .question textarea {
+      max-width: 100%;
+      margin: 7px 0 14px;
+    }
+
+    .feedback {
+      display: none;
+      padding: 12px;
+      margin-top: 12px;
+      border-radius: 7px;
+      background: var(--card-bg, #f0f5f1);
+    }
+
+    .revision-list label {
+      display: block;
+      padding: 9px 0;
+      cursor: pointer;
+    }
+
+    .revision-list input {
+      margin-right: 9px;
+    }
+
+    .module-image {
+      width: 100%;
+      max-height: 350px;
+      object-fit: contain;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 20px 0;
+    }
+
+    .section-nav a {
+      padding: 7px 12px;
+      border: 1px solid var(--border-color, #ddd);
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 0.88rem;
+    }
+
+    .section-nav a:hover {
+      background: var(--card-bg, #eee);
+    }
+
+    .answer-template {
+      padding: 16px;
+      border: 1px dashed #8b9e91;
+      border-radius: 9px;
+      margin: 15px 0;
+    }
+
+    .answer-template p {
+      margin: 7px 0;
+    }
+
+    .action-button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 7px;
+      cursor: pointer;
+      background: #315e49;
+      color: white;
+      font-weight: 600;
+      margin: 8px 4px 8px 0;
+    }
+
+    .action-button:hover {
+      background: #244735;
+    }
+
+    .term-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    .term-table th,
+    .term-table td {
+      padding: 11px;
+      border: 1px solid var(--border-color, #ddd);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .term-table th {
+      background: var(--card-bg, #f3f6f8);
+    }
+
+    .vi {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted, #687873);
+      font-size: 0.92rem;
+      font-style: italic;
+      font-weight: normal;
+    }
+
+    .vi-inline {
+      color: var(--muted, #687873);
+      font-style: italic;
+      font-weight: normal;
+    }
+
+    @media print {
+      nav, .section-nav, button {
+        display: none !important;
+      }
+    }
+
+  </style>
 </head>
 
 <body>
@@ -22,72 +244,184 @@
 
 <nav aria-label="Course navigation">
   <a href="../../../index.html">⌂ Course home</a>
-  <a href="../index.html">▤ Subject 1 – CHCCCS041</a>
+  <a href="../index.html">▤ CHCCCS041</a>
 </nav>
 
 <main>
 
-  <a class="back" href="../index.html">← All modules</a>
+<!-- MODULE INTRODUCTION -->
 
-  <p><span class="pill">MODULE 2 OF 14</span></p>
+<section class="module-intro">
 
-  <h2>📖 Medical Terminology and Body Organisation</h2>
+  <span class="module-tag">MODULE 2</span>
+  <span class="module-tag">MEDICAL TERMINOLOGY</span>
+  <span class="module-tag">FOUNDATION KNOWLEDGE</span>
 
-  <p class="muted">
-    Understand common medical language, anatomical descriptions
-    and terminology used in Australian aged-care settings.
-    <br>
-    <i>
-      Tìm hiểu các thuật ngữ y khoa, mô tả giải phẫu và ngôn ngữ
-      chuyên môn được sử dụng trong môi trường chăm sóc người cao tuổi tại Úc.
-    </i>
+  <h2>Medical Terminology and Body Organisation</h2>
+
+  <p>
+    Understand common medical language, anatomical descriptions,
+    body regions, directions and terminology used in Australian
+    healthcare and aged-care settings.
   </p>
 
-  <p><b>Study time:</b> 45–60 minutes</p>
+  <p><strong>Estimated study time:</strong> 45–60 minutes</p>
 
-  <article class="panel lesson">
+  <p><strong>Why is this important?</strong></p>
 
-    <!-- LEARNING OUTCOMES -->
-    <h3>Learning outcomes | Mục tiêu học tập</h3>
+  <p>
+    Healthcare professionals use specific medical terminology
+    to communicate information about body structures, symptoms,
+    medical conditions and care needs.
+  </p>
 
-    <p>By the end of this module, you should be able to:</p>
+  <p>
+    As an individual support worker, you need to understand
+    commonly used terms so you can follow instructions,
+    communicate observations and accurately report changes
+    in a resident's condition.
+  </p>
 
-    <p><i>Sau khi hoàn thành mô-đun này, bạn có thể:</i></p>
+  <details class="vietnamese">
+    <summary>Vietnamese explanation | Giải thích tiếng Việt</summary>
 
-    <ul>
-      <li>
-        Explain common medical terminology.
-        <br><i>Giải thích các thuật ngữ y khoa thông dụng.</i>
-      </li>
-      <li>
-        Identify common medical prefixes, roots and suffixes.
-        <br><i>Nhận biết tiền tố, từ gốc và hậu tố y khoa.</i>
-      </li>
-      <li>
-        Describe anatomical regions and directions.
-        <br><i>Mô tả các vùng và hướng giải phẫu.</i>
-      </li>
-      <li>
-        Identify body planes and cavities.
-        <br><i>Xác định các mặt phẳng và khoang cơ thể.</i>
-      </li>
-      <li>
-        Interpret medical terms associated with major body systems.
-        <br><i>Hiểu các thuật ngữ y khoa liên quan đến những hệ cơ quan chính.</i>
-      </li>
-      <li>
-        Recognise common medical abbreviations and documentation terms.
-        <br><i>Nhận biết các chữ viết tắt y khoa và thuật ngữ ghi chép hồ sơ.</i>
-      </li>
-      <li>
-        Apply medical terminology in aged-care situations.
-        <br><i>Áp dụng thuật ngữ y khoa trong các tình huống chăm sóc người cao tuổi.</i>
-      </li>
-    </ul>
+    Nhân viên y tế sử dụng các thuật ngữ chuyên môn để trao đổi
+    thông tin về cấu trúc cơ thể, triệu chứng, bệnh lý và nhu cầu
+    chăm sóc của người bệnh.
 
-    <hr>
+    Là nhân viên hỗ trợ, bạn cần hiểu những thuật ngữ thường gặp
+    để làm theo hướng dẫn, trao đổi thông tin và báo cáo chính xác
+    những thay đổi về tình trạng sức khỏe của người cao tuổi.
+
+  </details>
+
+</section>
+
+
+<!-- LEARNING OUTCOMES -->
+
+<section id="outcomes">
+
+  <h3>Learning outcomes | Mục tiêu học tập</h3>
+
+  <p>By the end of this module, you should be able to:</p>
+
+  <ul>
+
+    <li>
+      Explain common medical terminology.
+      <span class="vi">Giải thích các thuật ngữ y khoa thông dụng.</span>
+    </li>
+
+    <li>
+      Identify common medical prefixes, roots and suffixes.
+      <span class="vi">Nhận biết tiền tố, từ gốc và hậu tố y khoa.</span>
+    </li>
+
+    <li>
+      Describe anatomical regions and directions.
+      <span class="vi">Mô tả các vùng và hướng giải phẫu.</span>
+    </li>
+
+    <li>
+      Identify anatomical planes and body cavities.
+      <span class="vi">Xác định các mặt phẳng và khoang cơ thể.</span>
+    </li>
+
+    <li>
+      Interpret medical terms associated with major body systems.
+      <span class="vi">Hiểu các thuật ngữ y khoa liên quan đến những hệ cơ quan chính.</span>
+    </li>
+
+    <li>
+      Recognise common medical abbreviations and documentation terms.
+      <span class="vi">Nhận biết các chữ viết tắt y khoa và thuật ngữ ghi chép hồ sơ.</span>
+    </li>
+
+    <li>
+      Apply medical terminology in aged-care situations.
+      <span class="vi">Áp dụng thuật ngữ y khoa trong các tình huống chăm sóc người cao tuổi.</span>
+    </li>
+
+  </ul>
+
+</section>
+
+
+<!-- MODULE NAVIGATION -->
+
+<section class="section-nav" aria-label="Module contents">
+
+  <a href="#quick-start">Start here</a>
+  <a href="#anatomy">Anatomical terminology</a>
+  <a href="#planes">Planes and cavities</a>
+  <a href="#medical-terms">Medical language</a>
+  <a href="#workplace">Workplace cases</a>
+  <a href="#revision">Quick revision</a>
+
+</section>
+
+
+<!-- QUICK START -->
+
+<section id="quick-start">
+
+  <h3>1. Your 15-minute study pathway</h3>
+
+  <p>
+    Short on time? Start with the essential learning activities
+    below. You can return to the detailed explanations whenever
+    you need them.
+  </p>
+
+  <div class="study-pathway">
+
+    <div class="pathway-card">
+      <h4>01. Understand</h4>
+      <strong>3 minutes</strong>
+      <p>Learn the building blocks of medical terminology.</p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>02. Identify</h4>
+      <strong>4 minutes</strong>
+      <p>Learn anatomical directions and body regions.</p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>03. Interpret</h4>
+      <strong>4 minutes</strong>
+      <p>Understand medical terms and common abbreviations.</p>
+    </div>
+
+    <div class="pathway-card">
+      <h4>04. Apply</h4>
+      <strong>4 minutes</strong>
+      <p>Practise using medical language in aged-care situations.</p>
+    </div>
+
+  </div>
+
+  <div class="essential-box">
+
+    <strong>Remember:</strong>
+
+    <p>
+      Understand the term, identify the body location and
+      communicate the information clearly.
+    </p>
+
+    <p class="vi">
+      Hiểu thuật ngữ, xác định vị trí trên cơ thể và truyền đạt
+      thông tin một cách rõ ràng.
+    </p>
+
+  </div>
+
+</section>
 
     <!-- TOPIC 2.1 -->
+  <section id="essential">
     <h3>2.1 Introduction to Medical Terminology</h3>
     <p><b>Giới thiệu về thuật ngữ y khoa</b></p>
 
@@ -106,20 +440,22 @@
     </p>
 
     <p>
-      As an individual support worker, you need to understand
-      common medical terms to follow care plans, communicate
-      with healthcare professionals and report changes in a
-      person's health.
-    </p>
+    Medical terminology helps healthcare workers:
+  </p>
 
-    <p>
-      <i>
-        Là nhân viên hỗ trợ chăm sóc cá nhân, bạn cần hiểu các
-        thuật ngữ y khoa thông dụng để thực hiện kế hoạch chăm sóc,
-        giao tiếp với nhân viên y tế và báo cáo những thay đổi
-        về tình trạng sức khoẻ của người được chăm sóc.
-      </i>
-    </p>
+  <ul>
+    <li>Communicate accurately with other healthcare professionals.</li>
+    <li>Describe body locations and physical symptoms.</li>
+    <li>Understand care instructions and clinical documentation.</li>
+    <li>Record observations using consistent language.</li>
+    <li>Reduce misunderstandings when sharing health information.</li>
+  </ul>
+
+  <p class="vi">
+    Thuật ngữ y khoa giúp nhân viên y tế giao tiếp chính xác,
+    mô tả vị trí cơ thể và triệu chứng, hiểu hướng dẫn chăm sóc,
+    ghi chép hồ sơ và giảm hiểu lầm khi trao đổi thông tin.
+  </p>
 
     <h4>How are medical words formed?</h4>
     <p><i>Các thuật ngữ y khoa được hình thành như thế nào?</i></p>
@@ -225,6 +561,7 @@
       </li>
     </ul>
 
+    
     <div class="fact">
       <b>Remember | Ghi nhớ:</b>
       <p>
@@ -327,6 +664,7 @@
     <hr>
 
     <!-- TOPIC 2.3 -->
+    <section id="anatomy">
     <h3>2.3 Anatomical Directions and Positions</h3>
     <p><b>Các hướng và tư thế giải phẫu</b></p>
 
@@ -601,6 +939,7 @@
     <hr>
 
     <!-- TOPIC 2.5 -->
+      <section id="medical-terms">
     <h3>2.5 Medical Terms Associated with Body Systems</h3>
     <p><b>Thuật ngữ y khoa liên quan đến các hệ cơ quan</b></p>
 
@@ -944,6 +1283,7 @@
     <hr>
 
     <!-- TOPIC 2.7 -->
+    <section id="workplace">
     <h3>2.7 Applying Medical Terminology in Aged Care</h3>
     <p><b>Áp dụng thuật ngữ y khoa trong chăm sóc người cao tuổi</b></p>
 
