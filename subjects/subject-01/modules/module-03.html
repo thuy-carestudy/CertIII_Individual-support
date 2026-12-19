@@ -1,11 +1,171 @@
-
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Cardiovascular and Respiratory Systems | CareStudy Australia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 3 – Cardiovascular and Respiratory Systems | CareStudy Australia</title>
   <link rel="stylesheet" href="../../../css/style.css">
+
+  <style>
+    .module-intro {
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      border-radius: 12px;
+      background: #f3f7fa;
+    }
+
+    .module-tag {
+      display: inline-block;
+      margin: 0 0.4rem 0.5rem 0;
+      padding: 0.3rem 0.7rem;
+      border-radius: 20px;
+      background: #e1edf5;
+      font-size: 0.85rem;
+    }
+
+    .study-pathway,
+    .sbar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin: 1.2rem 0;
+    }
+
+    .pathway-card,
+    .sbar-card {
+      padding: 1rem;
+      border: 1px solid #d9e1e8;
+      border-radius: 10px;
+      background: #fff;
+    }
+
+    .essential-box,
+    .warning-box {
+      padding: 1rem 1.2rem;
+      margin: 1.2rem 0;
+      border-left: 4px solid #477b9c;
+      border-radius: 6px;
+      background: #f2f7fa;
+    }
+
+    .warning-box {
+      border-left-color: #c58b36;
+      background: #fff8ec;
+    }
+
+    .case-study {
+      padding: 1.2rem;
+      margin: 1.5rem 0;
+      border: 1px solid #d8e1e8;
+      border-radius: 12px;
+      background: #fff;
+    }
+
+    .case-label {
+      display: inline-block;
+      margin-bottom: 0.7rem;
+      font-size: 0.85rem;
+      font-weight: bold;
+      letter-spacing: 0.03em;
+      color: #477b9c;
+    }
+
+    .vietnamese {
+      margin: 1rem 0;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      background: #f8f8f8;
+    }
+
+    .vietnamese summary {
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .question {
+      padding: 1rem;
+      margin: 1rem 0;
+      border: 1px solid #d9e1e8;
+      border-radius: 10px;
+    }
+
+    .question label {
+      display: block;
+      margin: 0.5rem 0;
+      cursor: pointer;
+    }
+
+    .feedback {
+      display: none;
+      margin-top: 0.8rem;
+      padding: 0.7rem;
+      border-radius: 6px;
+      background: #eef5f0;
+    }
+
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .section-nav a {
+      padding: 0.5rem 0.8rem;
+      border: 1px solid #d6e0e7;
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .module-image {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 1.2rem auto;
+      border-radius: 10px;
+    }
+
+    .revision-list li {
+      margin-bottom: 0.5rem;
+    }
+
+    .progress-message {
+      padding: 1rem;
+      margin-top: 1.5rem;
+      border-radius: 10px;
+      background: #f3f7fa;
+    }
+
+    .action-button {
+      padding: 0.65rem 1rem;
+      border: 0;
+      border-radius: 7px;
+      background: #315f7c;
+      color: white;
+      cursor: pointer;
+    }
+
+    .answer-template {
+      padding: 1rem;
+      border: 1px dashed #9aabb8;
+      border-radius: 8px;
+      background: #fafcfd;
+    }
+
+    @media print {
+      nav,
+      .section-nav,
+      .action-button {
+        display: none;
+      }
+
+      .case-study,
+      .question {
+        break-inside: avoid;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -26,1170 +186,1366 @@
 
   <a href="../index.html">← Back to all modules</a>
 
-  <p class="pill">MODULE 03</p>
+  <!-- MODULE INTRODUCTION -->
 
-  <h2>Cardiovascular and Respiratory Systems</h2>
+  <section class="module-intro">
 
-  <p class="muted">
-    Understand how the heart, blood, blood vessels and lungs
-    work together to maintain life and support healthy body functions.
-  </p>
+    <span class="module-tag">MODULE 03 OF 14</span>
+    <span class="module-tag">Body systems</span>
+    <span class="module-tag">Aged-care practice</span>
 
-  <p>
-    The cardiovascular and respiratory systems work closely together
-    to deliver oxygen to body cells and remove carbon dioxide.
-    Understanding these systems helps support workers recognise
-    changes in the health of older people.
-  </p>
+    <h2>Cardiovascular and Respiratory Systems</h2>
 
-  <p><i>
-    Hệ tim mạch và hệ hô hấp phối hợp với nhau để cung cấp oxy
-    cho các tế bào và loại bỏ carbon dioxide. Hiểu về hai hệ thống
-    này giúp nhân viên hỗ trợ nhận biết những thay đổi trong tình
-    trạng sức khoẻ của người cao tuổi.
-  </i></p>
+    <p>
+      Understand how the heart, blood, blood vessels and lungs work
+      together to maintain life, deliver oxygen and support healthy
+      body functions.
+    </p>
 
-  <hr>
+    <p>
+      The cardiovascular and respiratory systems work closely together
+      to deliver oxygen to body cells and remove carbon dioxide.
+      Understanding these systems helps support workers recognise
+      changes in the health and wellbeing of older people.
+    </p>
+
+    <details class="vietnamese">
+      <summary>Đọc giải thích bằng tiếng Việt</summary>
+      <p>
+        Hệ tim mạch và hệ hô hấp phối hợp với nhau để cung cấp oxy
+        cho các tế bào và loại bỏ carbon dioxide. Việc hiểu cấu trúc
+        và chức năng của hai hệ thống này giúp nhân viên hỗ trợ nhận
+        biết những thay đổi về sức khoẻ của người cao tuổi.
+      </p>
+    </details>
+
+    <p><strong>Estimated study time:</strong> 60–90 minutes</p>
+
+    <h3>Why is this important in aged care?</h3>
+
+    <p>
+      Older people may experience changes in circulation, breathing
+      and physical endurance. A support worker may be among the first
+      people to notice that a resident is more breathless, unusually
+      tired, pale, dizzy or less able to complete everyday activities.
+      Recognising and reporting these changes promptly can help
+      residents receive appropriate assessment and care.
+    </p>
+
+    <details class="vietnamese">
+      <summary>Tại sao kiến thức này quan trọng trong chăm sóc người cao tuổi?</summary>
+      <p>
+        Người cao tuổi có thể gặp những thay đổi về tuần hoàn máu,
+        hô hấp và khả năng vận động. Nhân viên hỗ trợ có thể là người
+        đầu tiên nhận thấy người được chăm sóc khó thở hơn, mệt mỏi
+        bất thường, da nhợt nhạt, chóng mặt hoặc giảm khả năng thực
+        hiện các hoạt động hằng ngày.
+      </p>
+    </details>
+
+  </section>
 
   <!-- LEARNING OUTCOMES -->
 
-  <h3>Learning outcomes | Mục tiêu học tập</h3>
+  <section id="outcomes">
 
-  <p>By the end of this module, you should be able to:</p>
+    <h3>Learning outcomes | Mục tiêu học tập</h3>
 
-  <ul>
-    <li>Identify the main structures of the cardiovascular system.</li>
-    <li>Explain how the heart pumps blood around the body.</li>
-    <li>Describe the functions of blood and blood vessels.</li>
-    <li>Identify the main structures of the respiratory system.</li>
-    <li>Explain breathing and gas exchange.</li>
-    <li>Describe how the cardiovascular and respiratory systems work together.</li>
-    <li>Recognise common cardiovascular and respiratory conditions in older people.</li>
-    <li>Identify changes in health and report observations appropriately.</li>
-  </ul>
+    <p>By the end of this module, you should be able to:</p>
 
-  <p><i>
-    Nhận biết cấu trúc và chức năng của hệ tim mạch và hệ hô hấp;
-    hiểu cách hai hệ thống phối hợp và nhận biết những thay đổi
-    sức khoẻ thường gặp ở người cao tuổi.
-  </i></p>
+    <ul>
+      <li>Identify the main structures of the cardiovascular system.</li>
+      <li>Explain how the heart pumps blood around the body.</li>
+      <li>Describe the functions of blood and blood vessels.</li>
+      <li>Identify the main structures of the respiratory system.</li>
+      <li>Explain the processes of breathing and gas exchange.</li>
+      <li>Describe how the cardiovascular and respiratory systems work together.</li>
+      <li>Recognise common cardiovascular and respiratory conditions in older people.</li>
+      <li>Identify changes in a person's health and report observations appropriately.</li>
+      <li>Apply relevant body-system knowledge to everyday aged-care situations.</li>
+    </ul>
 
-  <hr>
+    <details class="vietnamese">
+      <summary>Mục tiêu học tập bằng tiếng Việt</summary>
+      <p>
+        Sau khi hoàn thành bài học, bạn có thể nhận biết các cấu trúc
+        chính của hệ tim mạch và hệ hô hấp, giải thích chức năng của
+        tim, máu, mạch máu và phổi, hiểu cách hai hệ thống phối hợp
+        với nhau và nhận biết những thay đổi sức khoẻ cần được báo cáo.
+      </p>
+    </details>
 
-  <!-- SECTION 1 -->
+  </section>
 
-  <h3>1. Introduction to the cardiovascular system</h3>
-  <p><i>Giới thiệu về hệ tim mạch</i></p>
+  <!-- SECTION NAVIGATION -->
 
-  <p>
-    The cardiovascular system, also called the circulatory system,
-    transports blood around the body.
-  </p>
+  <nav class="section-nav" aria-label="Module sections">
+    <a href="#quick-start">Study pathway</a>
+    <a href="#cardiovascular">Cardiovascular system</a>
+    <a href="#blood">Blood and circulation</a>
+    <a href="#respiratory">Respiratory system</a>
+    <a href="#systems-working-together">How systems work together</a>
+    <a href="#conditions">Common conditions</a>
+    <a href="#recognising-changes">Recognising changes</a>
+    <a href="#case-studies">Case studies</a>
+    <a href="#assessment">Assessment practice</a>
+    <a href="#revision">Revision checklist</a>
+  </nav>
 
-  <p>It consists of three main components:</p>
+  <!-- QUICK START -->
 
-  <ul>
-    <li><b>Heart:</b> Pumps blood around the body.</li>
-    <li><b>Blood vessels:</b> Carry blood throughout the body.</li>
-    <li><b>Blood:</b> Transports oxygen, nutrients and waste products.</li>
-  </ul>
+  <section id="quick-start">
 
-  <p><i>
-    Hệ tim mạch vận chuyển máu đi khắp cơ thể, bao gồm ba thành phần
-    chính: tim, mạch máu và máu.
-  </i></p>
+    <h3>Your study pathway | Lộ trình học tập</h3>
 
-  <figure>
-    <img src="../../../assets/images/cardiovascular-system.png"
-         alt="Human cardiovascular system showing the heart, arteries and veins"
-         class="lesson-image">
-    <figcaption class="muted">
-      The cardiovascular system: heart, blood vessels and blood.
-      <br>Hệ tim mạch: tim, mạch máu và máu.
-    </figcaption>
-  </figure>
-
-  <h4>Main functions | Chức năng chính</h4>
-
-  <ul>
-    <li>Deliver oxygen to body cells.</li>
-    <li>Transport nutrients to tissues and organs.</li>
-    <li>Remove carbon dioxide and other waste products.</li>
-    <li>Help regulate body temperature.</li>
-    <li>Transport hormones and support immune defence.</li>
-  </ul>
-
-  <p><i>
-    Cung cấp oxy, vận chuyển chất dinh dưỡng, loại bỏ chất thải,
-    điều hoà nhiệt độ và hỗ trợ hệ miễn dịch.
-  </i></p>
-
-  <hr>
-
-  <!-- SECTION 2 -->
-
-  <h3>2. The heart: structure and function</h3>
-  <p><i>Tim: cấu tạo và chức năng</i></p>
-
-  <p>
-    The heart is a muscular organ located in the chest,
-    between the lungs. Its main function is to pump blood
-    around the body.
-  </p>
-
-  <p><i>
-    Tim là một cơ quan cơ nằm trong lồng ngực, giữa hai lá phổi.
-    Chức năng chính là bơm máu đi khắp cơ thể.
-  </i></p>
-
-  <figure>
-    <img src="../../../assets/images/heart-anatomy.png"
-         alt="Anatomical illustration showing the four chambers of the human heart"
-         class="lesson-image">
-    <figcaption class="muted">
-      The four chambers of the heart.
-      <br>Bốn buồng của tim.
-    </figcaption>
-  </figure>
-
-  <h4>The four chambers of the heart</h4>
-
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Structure</th>
-          <th>Function</th>
-          <th>Vietnamese</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Right atrium</td>
-          <td>Receives oxygen-poor blood from the body.</td>
-          <td>Tâm nhĩ phải</td>
-        </tr>
-        <tr>
-          <td>Right ventricle</td>
-          <td>Pumps blood to the lungs.</td>
-          <td>Tâm thất phải</td>
-        </tr>
-        <tr>
-          <td>Left atrium</td>
-          <td>Receives oxygen-rich blood from the lungs.</td>
-          <td>Tâm nhĩ trái</td>
-        </tr>
-        <tr>
-          <td>Left ventricle</td>
-          <td>Pumps oxygen-rich blood to the body.</td>
-          <td>Tâm thất trái</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="fact">
-    <b>Remember | Ghi nhớ</b>
     <p>
-      The right side of the heart sends blood to the lungs.
-      The left side sends oxygen-rich blood to the rest of the body.
+      Follow these learning steps to connect body-system knowledge
+      with practical care situations.
     </p>
-    <p><i>
-      Tim bên phải đưa máu đến phổi. Tim bên trái bơm máu giàu oxy
-      đến các cơ quan trong cơ thể.
-    </i></p>
-  </div>
 
-  <h4>Heart rate | Nhịp tim</h4>
+    <div class="study-pathway">
 
-  <p>
-    Heart rate is the number of times the heart beats in one minute.
-    It is commonly measured in beats per minute (bpm).
-  </p>
+      <div class="pathway-card">
+        <h4>1. Understand the structures</h4>
+        <p>
+          Learn the main parts of the heart, blood vessels and lungs.
+        </p>
+        <p><i>Tìm hiểu cấu trúc của tim, mạch máu và phổi.</i></p>
+      </div>
 
-  <p>
-    For many healthy adults at rest, the usual heart rate is
-    approximately 60–100 beats per minute. Individual readings
-    may vary depending on age, health, activity and medication.
-  </p>
+      <div class="pathway-card">
+        <h4>2. Understand the functions</h4>
+        <p>
+          Follow how blood circulates and how oxygen enters the blood.
+        </p>
+        <p><i>Hiểu cách máu lưu thông và oxy đi vào máu.</i></p>
+      </div>
 
-  <p><i>
-    Nhịp tim là số lần tim đập trong một phút. Ở nhiều người trưởng
-    thành khoẻ mạnh khi nghỉ ngơi, nhịp tim thường khoảng 60–100
-    lần mỗi phút.
-  </i></p>
+      <div class="pathway-card">
+        <h4>3. Recognise health changes</h4>
+        <p>
+          Connect common symptoms with possible changes in body function.
+        </p>
+        <p><i>Nhận biết các dấu hiệu thay đổi sức khoẻ.</i></p>
+      </div>
 
-  <hr>
+      <div class="pathway-card">
+        <h4>4. Apply your knowledge</h4>
+        <p>
+          Practise observing, documenting and reporting concerns.
+        </p>
+        <p><i>Thực hành quan sát, ghi chép và báo cáo.</i></p>
+      </div>
 
-  <!-- SECTION 3 -->
+    </div>
 
-  <h3>3. Blood and blood vessels</h3>
-  <p><i>Máu và mạch máu</i></p>
+    <div class="essential-box">
+      <strong>Essential principle for support workers</strong>
+      <p>
+        Your role is to observe, recognise, document and report changes
+        in a person's condition. You are not expected to diagnose a
+        medical condition or independently decide on treatment.
+        Follow the person's care plan, workplace procedures and
+        instructions from the appropriate health professional.
+      </p>
+      <p><i>
+        Vai trò của nhân viên hỗ trợ là quan sát, nhận biết, ghi chép
+        và báo cáo những thay đổi. Không tự chẩn đoán bệnh hoặc quyết
+        định phương pháp điều trị.
+      </i></p>
+    </div>
 
-  <h4>Blood | Máu</h4>
-
-  <p>
-    Blood is a fluid that transports oxygen, nutrients and waste
-    products throughout the body.
-  </p>
-
-  <p>Blood has four main components:</p>
-
-  <ul>
-    <li><b>Red blood cells:</b> Carry oxygen using haemoglobin.</li>
-    <li><b>White blood cells:</b> Help protect the body against infection.</li>
-    <li><b>Platelets:</b> Help blood clot and stop bleeding.</li>
-    <li><b>Plasma:</b> The liquid component that carries blood cells and other substances.</li>
-  </ul>
-
-  <p><i>
-    Máu gồm hồng cầu, bạch cầu, tiểu cầu và huyết tương.
-    Mỗi thành phần có chức năng riêng trong việc vận chuyển oxy,
-    bảo vệ cơ thể và đông máu.
-  </i></p>
-
-  <figure>
-    <img src="../../../assets/images/blood-components.png"
-         alt="Blood components showing red blood cells, white blood cells, platelets and plasma"
-         class="lesson-image">
-    <figcaption class="muted">
-      Main components of blood.
-      <br>Các thành phần chính của máu.
-    </figcaption>
-  </figure>
-
-  <h4>Types of blood vessels | Các loại mạch máu</h4>
-
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Blood vessel</th>
-          <th>Function</th>
-          <th>Vietnamese</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Arteries</td>
-          <td>Carry blood away from the heart.</td>
-          <td>Động mạch</td>
-        </tr>
-        <tr>
-          <td>Veins</td>
-          <td>Carry blood towards the heart.</td>
-          <td>Tĩnh mạch</td>
-        </tr>
-        <tr>
-          <td>Capillaries</td>
-          <td>Allow exchange of oxygen, nutrients and waste between blood and tissues.</td>
-          <td>Mao mạch</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <p>
-    Remember that arteries carry blood away from the heart,
-    while veins carry blood towards the heart. This is true
-    regardless of whether the blood contains more or less oxygen.
-  </p>
+  </section>
 
   <hr>
 
-  <!-- SECTION 4 -->
+  <!-- CARDIOVASCULAR SYSTEM -->
 
-  <h3>4. How blood circulation works</h3>
-  <p><i>Quá trình tuần hoàn máu</i></p>
+  <section id="cardiovascular">
 
-  <p>
-    Blood travels through two main circulation pathways:
-    pulmonary circulation and systemic circulation.
-  </p>
-
-  <figure>
-    <img src="../../../assets/images/blood-circulation.png"
-         alt="Diagram showing pulmonary and systemic blood circulation"
-         class="lesson-image">
-    <figcaption class="muted">
-      Pulmonary and systemic circulation.
-      <br>Tuần hoàn phổi và tuần hoàn hệ thống.
-    </figcaption>
-  </figure>
-
-  <h4>Pulmonary circulation | Tuần hoàn phổi</h4>
-
-  <p>
-    Blood travels from the right side of the heart to the lungs.
-    Carbon dioxide is released and oxygen enters the blood.
-    Oxygen-rich blood then returns to the left side of the heart.
-  </p>
-
-  <h4>Systemic circulation | Tuần hoàn hệ thống</h4>
-
-  <p>
-    The left side of the heart pumps oxygen-rich blood through
-    the arteries to the body. After delivering oxygen, blood
-    returns to the right side of the heart through the veins.
-  </p>
-
-  <div class="fact">
-    <b>Simple summary | Tóm tắt</b>
-    <p>
-      Heart → Lungs → Heart → Body → Heart
-    </p>
-    <p><i>
-      Tim → Phổi → Tim → Cơ thể → Tim
-    </i></p>
-  </div>
-
-  <hr>
-
-  <!-- SECTION 5 -->
-
-  <h3>5. Introduction to the respiratory system</h3>
-  <p><i>Giới thiệu về hệ hô hấp</i></p>
-
-  <p>
-    The respiratory system allows the body to take in oxygen
-    and remove carbon dioxide through breathing.
-  </p>
-
-  <p><i>
-    Hệ hô hấp giúp cơ thể tiếp nhận oxy và loại bỏ carbon dioxide
-    thông qua quá trình hô hấp.
-  </i></p>
-
-  <figure>
-    <img src="../../../assets/images/respiratory-system.png"
-         alt="Human respiratory system showing the nose, trachea, bronchi, lungs and diaphragm"
-         class="lesson-image">
-    <figcaption class="muted">
-      Main structures of the respiratory system.
-      <br>Các cấu trúc chính của hệ hô hấp.
-    </figcaption>
-  </figure>
-
-  <h4>Main structures and functions</h4>
-
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Structure</th>
-          <th>Function</th>
-          <th>Vietnamese</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Nose and nasal cavity</td>
-          <td>Filter, warm and moisten incoming air.</td>
-          <td>Mũi và khoang mũi</td>
-        </tr>
-        <tr>
-          <td>Pharynx</td>
-          <td>Passageway for air from the nose and mouth.</td>
-          <td>Hầu</td>
-        </tr>
-        <tr>
-          <td>Larynx</td>
-          <td>Contains the vocal cords and helps protect the airway.</td>
-          <td>Thanh quản</td>
-        </tr>
-        <tr>
-          <td>Trachea</td>
-          <td>Tube that carries air towards the lungs.</td>
-          <td>Khí quản</td>
-        </tr>
-        <tr>
-          <td>Bronchi</td>
-          <td>Two main branches that carry air into each lung.</td>
-          <td>Phế quản</td>
-        </tr>
-        <tr>
-          <td>Bronchioles</td>
-          <td>Smaller air passages inside the lungs.</td>
-          <td>Tiểu phế quản</td>
-        </tr>
-        <tr>
-          <td>Alveoli</td>
-          <td>Tiny air sacs where gas exchange occurs.</td>
-          <td>Phế nang</td>
-        </tr>
-        <tr>
-          <td>Diaphragm</td>
-          <td>Main muscle involved in breathing.</td>
-          <td>Cơ hoành</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <hr>
-
-  <!-- SECTION 6 -->
-
-  <h3>6. How breathing works</h3>
-  <p><i>Quá trình hô hấp</i></p>
-
-  <figure>
-    <img src="../../../assets/images/breathing-process.png"
-         alt="Diagram showing inhalation and exhalation with diaphragm movement"
-         class="lesson-image">
-    <figcaption class="muted">
-      Inhalation and exhalation.
-      <br>Hít vào và thở ra.
-    </figcaption>
-  </figure>
-
-  <h4>Inhalation | Hít vào</h4>
-
-  <ul>
-    <li>The diaphragm contracts and moves downwards.</li>
-    <li>The chest cavity expands.</li>
-    <li>Air enters the lungs.</li>
-  </ul>
-
-  <h4>Exhalation | Thở ra</h4>
-
-  <ul>
-    <li>The diaphragm relaxes and moves upwards.</li>
-    <li>The chest cavity becomes smaller.</li>
-    <li>Air moves out of the lungs.</li>
-  </ul>
-
-  <p><i>
-    Khi hít vào, cơ hoành co lại và di chuyển xuống dưới,
-    giúp không khí đi vào phổi. Khi thở ra, cơ hoành thư giãn
-    và di chuyển lên trên, đẩy không khí ra ngoài.
-  </i></p>
-
-  <hr>
-
-  <!-- SECTION 7 -->
-
-  <h3>7. Gas exchange: oxygen and carbon dioxide</h3>
-  <p><i>Trao đổi khí: oxy và carbon dioxide</i></p>
-
-  <figure>
-    <img src="../../../assets/images/gas-exchange.png"
-         alt="Gas exchange between alveoli and surrounding blood capillaries"
-         class="lesson-image">
-    <figcaption class="muted">
-      Gas exchange takes place in the alveoli.
-      <br>Quá trình trao đổi khí diễn ra tại phế nang.
-    </figcaption>
-  </figure>
-
-  <p>
-    The alveoli are tiny air sacs located at the ends of the
-    bronchioles. They are surrounded by small blood vessels
-    called capillaries.
-  </p>
-
-  <p>During gas exchange:</p>
-
-  <ul>
-    <li>Oxygen moves from the alveoli into the blood.</li>
-    <li>Oxygen is carried around the body by red blood cells.</li>
-    <li>Carbon dioxide moves from the blood into the alveoli.</li>
-    <li>Carbon dioxide is removed when we breathe out.</li>
-  </ul>
-
-  <p><i>
-    Oxy từ phế nang đi vào máu và được hồng cầu vận chuyển đến
-    các cơ quan. Carbon dioxide từ máu đi vào phế nang và được
-    thải ra ngoài khi thở ra.
-  </i></p>
-
-  <div class="fact">
-    <b>Key concept | Khái niệm quan trọng</b>
-    <p>
-      Oxygen is needed by body cells to produce energy.
-      Carbon dioxide is a waste product that must be removed.
-    </p>
-    <p><i>
-      Oxy cần thiết để tế bào tạo năng lượng. Carbon dioxide
-      là chất thải cần được loại bỏ.
-    </i></p>
-  </div>
-
-  <hr>
-
-  <!-- SECTION 8 -->
-
-  <h3>8. How the two systems work together</h3>
-  <p><i>Sự phối hợp giữa hai hệ cơ quan</i></p>
-
-  <p>
-    The cardiovascular and respiratory systems depend on each
-    other to supply oxygen to the body.
-  </p>
-
-  <ul>
-    <li>The respiratory system brings oxygen into the lungs.</li>
-    <li>Oxygen moves into the blood through the alveoli.</li>
-    <li>The cardiovascular system transports oxygen-rich blood.</li>
-    <li>Body cells use oxygen to produce energy.</li>
-    <li>Carbon dioxide returns to the lungs and is breathed out.</li>
-  </ul>
-
-  <figure>
-    <img src="../../../assets/images/heart-lung-cooperation.png"
-         alt="Illustration showing how the heart, lungs and blood work together"
-         class="lesson-image">
-    <figcaption class="muted">
-      The heart and lungs work together to deliver oxygen.
-      <br>Tim và phổi phối hợp để cung cấp oxy cho cơ thể.
-    </figcaption>
-  </figure>
-
-  <p>
-    For example, during physical activity, muscles need more oxygen.
-    Breathing and heart rate usually increase to help meet this demand.
-  </p>
-
-  <p><i>
-    Khi vận động, cơ bắp cần nhiều oxy hơn. Nhịp thở và nhịp tim
-    thường tăng để đáp ứng nhu cầu này.
-  </i></p>
-
-  <hr>
-
-  <!-- SECTION 9 -->
-
-  <h3>9. Common cardiovascular conditions in older people</h3>
-  <p><i>Các bệnh tim mạch thường gặp ở người cao tuổi</i></p>
-
-  <h4>Hypertension | Tăng huyết áp</h4>
-
-  <p>
-    Hypertension means persistently high blood pressure.
-    It often has no obvious symptoms but increases the risk
-    of heart disease, stroke and kidney problems.
-  </p>
-
-  <p><i>
-    Tăng huyết áp là tình trạng huyết áp cao kéo dài.
-    Bệnh thường không có triệu chứng rõ ràng nhưng làm tăng
-    nguy cơ mắc bệnh tim, đột quỵ và bệnh thận.
-  </i></p>
-
-  <h4>Coronary artery disease | Bệnh động mạch vành</h4>
-
-  <p>
-    This occurs when the arteries supplying blood to the heart
-    become narrowed, often due to fatty deposits.
-  </p>
-
-  <p><i>
-    Bệnh xảy ra khi động mạch cung cấp máu cho tim bị hẹp,
-    thường do sự tích tụ chất béo.
-  </i></p>
-
-  <h4>Heart failure | Suy tim</h4>
-
-  <p>
-    Heart failure occurs when the heart cannot pump blood
-    effectively enough to meet the body's needs.
-  </p>
-
-  <p>Possible signs include:</p>
-
-  <ul>
-    <li>Shortness of breath.</li>
-    <li>Swelling in the legs or ankles.</li>
-    <li>Unusual tiredness.</li>
-    <li>Reduced ability to perform usual activities.</li>
-  </ul>
-
-  <h4>Stroke | Đột quỵ</h4>
-
-  <p>
-    A stroke occurs when blood supply to part of the brain
-    is interrupted or bleeding occurs in the brain.
-  </p>
-
-  <p>Remember the FAST signs:</p>
-
-  <ul>
-    <li><b>F – Face:</b> Facial drooping.</li>
-    <li><b>A – Arms:</b> Arm weakness.</li>
-    <li><b>S – Speech:</b> Speech difficulty.</li>
-    <li><b>T – Time:</b> Call 000 immediately.</li>
-  </ul>
-
-  <div class="fact">
-    <b>Important | Quan trọng</b>
-    <p>
-      A suspected stroke is a medical emergency. Call 000
-      immediately. Do not wait for symptoms to improve.
-    </p>
-  </div>
-
-  <hr>
-
-  <!-- SECTION 10 -->
-
-  <h3>10. Common respiratory conditions in older people</h3>
-  <p><i>Các bệnh hô hấp thường gặp ở người cao tuổi</i></p>
-
-  <h4>Chronic obstructive pulmonary disease (COPD)</h4>
-
-  <p>
-    COPD is a long-term lung condition that causes airflow
-    obstruction and makes breathing difficult.
-  </p>
-
-  <p>Common symptoms include:</p>
-
-  <ul>
-    <li>Persistent cough.</li>
-    <li>Shortness of breath.</li>
-    <li>Wheezing.</li>
-    <li>Increased mucus production.</li>
-  </ul>
-
-  <p><i>
-    COPD là bệnh phổi mạn tính gây tắc nghẽn luồng khí,
-    khiến người bệnh khó thở, ho kéo dài và có thể thở khò khè.
-  </i></p>
-
-  <h4>Pneumonia | Viêm phổi</h4>
-
-  <p>
-    Pneumonia is an infection that causes inflammation in
-    the lungs and may fill the alveoli with fluid or pus.
-  </p>
-
-  <p>Possible symptoms include:</p>
-
-  <ul>
-    <li>Cough.</li>
-    <li>Fever or chills.</li>
-    <li>Shortness of breath.</li>
-    <li>Chest discomfort.</li>
-    <li>Confusion or unusual weakness in older people.</li>
-  </ul>
-
-  <h4>Asthma | Hen suyễn</h4>
-
-  <p>
-    Asthma is a condition in which the airways become inflamed
-    and narrowed, making breathing difficult.
-  </p>
-
-  <p>Common symptoms include wheezing, coughing and chest tightness.</p>
-
-  <h4>Upper respiratory tract infection | Nhiễm trùng đường hô hấp trên</h4>
-
-  <p>
-    These infections affect areas such as the nose and throat.
-    A common cold is one example.
-  </p>
-
-  <p>
-    Symptoms may include a runny nose, sore throat, cough
-    and sneezing.
-  </p>
-
-  <hr>
-
-  <!-- SECTION 11 -->
-
-  <h3>11. Recognising changes in health and reporting</h3>
-  <p><i>Nhận biết thay đổi sức khoẻ và báo cáo</i></p>
-
-  <p>
-    Support workers play an important role in observing changes
-    in residents' health and reporting concerns promptly.
-  </p>
-
-  <h4>Cardiovascular observations</h4>
-
-  <ul>
-    <li>Unusual tiredness or weakness.</li>
-    <li>Chest discomfort or pain.</li>
-    <li>Swelling in the legs or ankles.</li>
-    <li>Changes in pulse or heart rate.</li>
-    <li>Dizziness or fainting.</li>
-    <li>Changes in skin colour or temperature.</li>
-  </ul>
-
-  <h4>Respiratory observations</h4>
-
-  <ul>
-    <li>Shortness of breath.</li>
-    <li>Rapid or unusual breathing.</li>
-    <li>Persistent or worsening cough.</li>
-    <li>Wheezing or noisy breathing.</li>
-    <li>Changes in oxygen saturation, if measured within the worker's role.</li>
-    <li>Blue or grey colour around the lips or skin.</li>
-  </ul>
-
-  <h4>What should a support worker do?</h4>
-
-  <ol>
-    <li>Observe the resident carefully.</li>
-    <li>Ensure the resident is safe and comfortable.</li>
-    <li>Report concerns promptly to the registered nurse or supervisor.</li>
-    <li>Follow workplace escalation and emergency procedures.</li>
-    <li>Document observations and actions taken accurately.</li>
-  </ol>
-
-  <div class="fact">
-    <b>Emergency warning | Cảnh báo khẩn cấp</b>
-    <p>
-      Severe breathing difficulty, suspected heart attack or
-      stroke requires immediate emergency assistance. Call 000
-      according to workplace emergency procedures.
-    </p>
-    <p>
-      Support workers must not diagnose or independently change
-      medication or treatment.
-    </p>
-  </div>
-
-  <hr>
-
-  <!-- SECTION 12 -->
-
-  <h3>12. Practical case studies | Tình huống thực hành</h3>
-
-  <p>
-    Read each scenario carefully. Think about the questions
-    before clicking to reveal the suggested answers.
-  </p>
-
-  <!-- CASE STUDY 1 -->
-
-  <div class="case-card">
-    <span class="case-number">CASE STUDY 01</span>
-    <h4>Understanding hypertension</h4>
-    <p><i>Tìm hiểu về tăng huyết áp</i></p>
+    <h3>1. The cardiovascular system | Hệ tim mạch</h3>
 
     <p>
-      Mrs Tran is 79 years old and has hypertension.
-      During the morning routine, she reports feeling dizzy
-      when standing up from her chair.
+      The cardiovascular system, also called the circulatory system,
+      is responsible for moving blood throughout the body. It supplies
+      cells with oxygen and nutrients and helps transport waste
+      products away from tissues.
     </p>
 
     <p><i>
-      Bà Trần, 79 tuổi, bị tăng huyết áp. Trong quá trình chăm sóc
-      buổi sáng, bà cho biết bị chóng mặt khi đứng dậy khỏi ghế.
+      Hệ tim mạch, còn gọi là hệ tuần hoàn, có nhiệm vụ vận chuyển máu
+      khắp cơ thể. Hệ thống này cung cấp oxy và chất dinh dưỡng cho
+      tế bào, đồng thời vận chuyển các chất thải ra khỏi mô.
     </i></p>
 
-    <div class="case-question">
-      <p><b>1.</b> Which body system is affected by hypertension?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          The cardiovascular system. Hypertension involves
-          persistently high blood pressure.
-          <p><i>Hệ tim mạch. Tăng huyết áp liên quan đến tình trạng
-          huyết áp cao kéo dài.</i></p>
-        </div>
-      </details>
+    <h4>Main structures of the cardiovascular system</h4>
+
+    <div class="study-pathway">
+
+      <div class="pathway-card">
+        <h4>Heart | Tim</h4>
+        <p>
+          A muscular organ that pumps blood through the circulatory
+          system.
+        </p>
+        <p><i>Cơ quan cơ bắp có chức năng bơm máu đi khắp cơ thể.</i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Arteries | Động mạch</h4>
+        <p>
+          Blood vessels that generally carry blood away from the heart.
+        </p>
+        <p><i>Mạch máu thường vận chuyển máu từ tim đi ra.</i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Veins | Tĩnh mạch</h4>
+        <p>
+          Blood vessels that generally return blood towards the heart.
+        </p>
+        <p><i>Mạch máu đưa máu trở về tim.</i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Capillaries | Mao mạch</h4>
+        <p>
+          Very small blood vessels where oxygen, nutrients and waste
+          products are exchanged between blood and tissues.
+        </p>
+        <p><i>
+          Các mạch máu rất nhỏ, nơi diễn ra quá trình trao đổi oxy,
+          chất dinh dưỡng và chất thải giữa máu và mô.
+        </i></p>
+      </div>
+
     </div>
 
-    <div class="case-question">
-      <p><b>2.</b> What should the support worker do?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          Ensure Mrs Tran is safe, assist her to sit down,
-          report the dizziness promptly and document the
-          observations and actions taken.
-          <p><i>Đảm bảo an toàn, hỗ trợ bà ngồi xuống, báo cáo
-          tình trạng chóng mặt và ghi chép các quan sát.</i></p>
-        </div>
-      </details>
-    </div>
-
-    <div class="case-question">
-      <p><b>3.</b> Should the support worker change her medication?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          No. Medication must only be administered or changed
-          according to authorised instructions and workplace
-          procedures.
-          <p><i>Không. Thuốc chỉ được sử dụng hoặc thay đổi theo
-          hướng dẫn được phép và quy trình tại nơi làm việc.</i></p>
-        </div>
-      </details>
-    </div>
-  </div>
-
-  <!-- CASE STUDY 2 -->
-
-  <div class="case-card">
-    <span class="case-number">CASE STUDY 02</span>
-    <h4>Recognising respiratory changes</h4>
-    <p><i>Nhận biết thay đổi về hô hấp</i></p>
+    <h4>The heart: structure and function</h4>
 
     <p>
-      Mr Wilson is 84 years old and has COPD. Today he is more
-      breathless than usual and has difficulty walking to the
-      dining room.
+      The heart is located in the chest, between the lungs, slightly
+      towards the left side. It is divided into four chambers:
     </p>
 
-    <p><i>
-      Ông Wilson, 84 tuổi, bị COPD. Hôm nay ông khó thở hơn
-      bình thường và gặp khó khăn khi đi đến phòng ăn.
-    </i></p>
+    <ul>
+      <li><strong>Right atrium:</strong> receives oxygen-poor blood returning from the body.</li>
+      <li><strong>Right ventricle:</strong> pumps oxygen-poor blood to the lungs.</li>
+      <li><strong>Left atrium:</strong> receives oxygen-rich blood from the lungs.</li>
+      <li><strong>Left ventricle:</strong> pumps oxygen-rich blood to the rest of the body.</li>
+    </ul>
 
-    <div class="case-question">
-      <p><b>1.</b> Which body system is primarily affected?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          The respiratory system, particularly the lungs
-          and airways.
-          <p><i>Hệ hô hấp, đặc biệt là phổi và đường dẫn khí.</i></p>
-        </div>
-      </details>
-    </div>
+    <details class="vietnamese">
+      <summary>Giải thích bốn buồng tim</summary>
+      <ul>
+        <li><strong>Tâm nhĩ phải:</strong> nhận máu ít oxy từ cơ thể trở về tim.</li>
+        <li><strong>Tâm thất phải:</strong> bơm máu đến phổi để nhận oxy.</li>
+        <li><strong>Tâm nhĩ trái:</strong> nhận máu giàu oxy từ phổi.</li>
+        <li><strong>Tâm thất trái:</strong> bơm máu giàu oxy đến các bộ phận khác của cơ thể.</li>
+      </ul>
+    </details>
 
-    <div class="case-question">
-      <p><b>2.</b> Why might he become breathless when walking?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          Physical activity increases the body's oxygen demand.
-          COPD can make it harder to move air in and out of
-          the lungs.
-          <p><i>Hoạt động thể chất làm tăng nhu cầu oxy.
-          COPD khiến việc đưa không khí vào và ra khỏi phổi
-          trở nên khó khăn hơn.</i></p>
-        </div>
-      </details>
-    </div>
-
-    <div class="case-question">
-      <p><b>3.</b> What should the support worker report?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          Increased breathlessness, difficulty walking,
-          changes in breathing and any other unusual symptoms.
-          Report promptly to the registered nurse.
-          <p><i>Báo cáo tình trạng khó thở tăng lên, khó đi lại,
-          thay đổi nhịp thở và các triệu chứng bất thường khác
-          cho điều dưỡng.</i></p>
-        </div>
-      </details>
-    </div>
-  </div>
-
-  <!-- CASE STUDY 3 -->
-
-  <div class="case-card">
-    <span class="case-number">CASE STUDY 03</span>
-    <h4>Understanding how the heart and lungs work together</h4>
-    <p><i>Tìm hiểu sự phối hợp giữa tim và phổi</i></p>
+    <h4>How does the heart pump blood?</h4>
 
     <p>
-      Mrs Taylor is recovering from a respiratory infection.
-      She becomes tired easily and needs more rest than usual.
+      The heart works as two connected pumps:
     </p>
 
-    <p><i>
-      Bà Taylor đang hồi phục sau nhiễm trùng đường hô hấp.
-      Bà dễ mệt mỏi và cần nghỉ ngơi nhiều hơn bình thường.
-    </i></p>
+    <ol>
+      <li>
+        Blood returning from the body enters the right side of the heart.
+      </li>
+      <li>
+        The right side pumps blood to the lungs.
+      </li>
+      <li>
+        In the lungs, blood releases carbon dioxide and receives oxygen.
+      </li>
+      <li>
+        Oxygen-rich blood returns to the left side of the heart.
+      </li>
+      <li>
+        The left side pumps blood to the rest of the body.
+      </li>
+    </ol>
 
-    <div class="case-question">
-      <p><b>1.</b> Which two body systems work together to deliver oxygen?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          The respiratory and cardiovascular systems.
-          <p><i>Hệ hô hấp và hệ tim mạch.</i></p>
-        </div>
-      </details>
+    <div class="essential-box">
+      <strong>Remember:</strong>
+      <p>
+        The right side of the heart sends blood to the lungs. The left
+        side sends oxygen-rich blood to the body.
+      </p>
+      <p><i>
+        Tim phải bơm máu đến phổi. Tim trái bơm máu giàu oxy đến cơ thể.
+      </i></p>
     </div>
 
-    <div class="case-question">
-      <p><b>2.</b> What happens to oxygen in the lungs?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          Oxygen moves from the alveoli into the blood
-          and is transported around the body.
-          <p><i>Oxy đi từ phế nang vào máu và được vận chuyển
-          đến các cơ quan trong cơ thể.</i></p>
-        </div>
-      </details>
-    </div>
+    <h4>Heart rate and pulse</h4>
 
-    <div class="case-question">
-      <p><b>3.</b> What should the support worker do if her tiredness worsens?</p>
-      <details>
-        <summary>Check answer</summary>
-        <div class="answer">
-          Report the change promptly to the registered nurse
-          or supervisor, monitor according to the care plan
-          and workplace procedures, and document observations.
-          <p><i>Báo cáo ngay khi tình trạng mệt mỏi trở nên nghiêm
-          trọng hơn, theo dõi theo kế hoạch chăm sóc và ghi chép
-          các quan sát.</i></p>
-        </div>
-      </details>
-    </div>
-  </div>
+    <p>
+      <strong>Heart rate</strong> is the number of times the heart beats
+      in one minute. It is commonly expressed as beats per minute (bpm).
+    </p>
+
+    <p>
+      <strong>Pulse</strong> is the rhythmic expansion of an artery
+      caused by the heart pumping blood. A pulse can commonly be felt
+      at the wrist or neck.
+    </p>
+
+    <p>
+      A person's pulse may change with physical activity, emotions,
+      illness, medication and other factors. A pulse that seems
+      unusually fast, slow or irregular, particularly with other
+      symptoms, should be reported according to workplace procedures.
+    </p>
+
+    <details class="vietnamese">
+      <summary>Nhịp tim và mạch</summary>
+      <p>
+        Nhịp tim là số lần tim đập trong một phút. Mạch là sự giãn nở
+        nhịp nhàng của động mạch khi tim bơm máu. Nhịp tim có thể thay
+        đổi do vận động, cảm xúc, bệnh lý hoặc thuốc.
+      </p>
+    </details>
+
+  </section>
 
   <hr>
 
-  <!-- SECTION 13 -->
+  <!-- BLOOD AND CIRCULATION -->
 
-  <h3>13. Common medical terminology and abbreviations</h3>
-  <p><i>Thuật ngữ và chữ viết tắt y khoa</i></p>
+  <section id="blood">
 
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Term</th>
-          <th>Meaning</th>
-          <th>Vietnamese</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>BP</td>
-          <td>Blood pressure</td>
-          <td>Huyết áp</td>
-        </tr>
-        <tr>
-          <td>HR</td>
-          <td>Heart rate</td>
-          <td>Nhịp tim</td>
-        </tr>
-        <tr>
-          <td>RR</td>
-          <td>Respiratory rate</td>
-          <td>Nhịp thở</td>
-        </tr>
-        <tr>
-          <td>SpO₂</td>
-          <td>Peripheral oxygen saturation</td>
-          <td>Độ bão hoà oxy ngoại vi</td>
-        </tr>
-        <tr>
-          <td>COPD</td>
-          <td>Chronic obstructive pulmonary disease</td>
-          <td>Bệnh phổi tắc nghẽn mạn tính</td>
-        </tr>
-        <tr>
-          <td>CAD</td>
-          <td>Coronary artery disease</td>
-          <td>Bệnh động mạch vành</td>
-        </tr>
-        <tr>
-          <td>MI</td>
-          <td>Myocardial infarction</td>
-          <td>Nhồi máu cơ tim</td>
-        </tr>
-        <tr>
-          <td>CHF</td>
-          <td>Congestive heart failure</td>
-          <td>Suy tim sung huyết</td>
-        </tr>
-        <tr>
-          <td>Dyspnoea</td>
-          <td>Shortness of breath</td>
-          <td>Khó thở</td>
-        </tr>
-        <tr>
-          <td>Apnoea</td>
-          <td>Temporary cessation of breathing</td>
-          <td>Ngừng thở tạm thời</td>
-        </tr>
-        <tr>
-          <td>Oedema</td>
-          <td>Swelling caused by fluid accumulation</td>
-          <td>Phù</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+    <h3>2. Blood and circulation | Máu và tuần hoàn</h3>
 
-  <p class="muted">
-    Note: Some abbreviations may vary between healthcare
-    organisations. Always follow workplace terminology policies.
-  </p>
+    <p>
+      Blood is a specialised fluid that transports substances around
+      the body. It also contributes to immune defence, temperature
+      regulation and clotting.
+    </p>
+
+    <h4>Main components of blood</h4>
+
+    <div class="study-pathway">
+
+      <div class="pathway-card">
+        <h4>Red blood cells</h4>
+        <p>
+          Carry oxygen using a protein called haemoglobin.
+        </p>
+        <p><i>
+          Hồng cầu vận chuyển oxy nhờ protein haemoglobin.
+        </i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>White blood cells</h4>
+        <p>
+          Help the body defend itself against infection.
+        </p>
+        <p><i>
+          Bạch cầu giúp cơ thể chống lại nhiễm trùng.
+        </i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Platelets</h4>
+        <p>
+          Help blood clot and reduce bleeding after an injury.
+        </p>
+        <p><i>
+          Tiểu cầu giúp đông máu và hạn chế chảy máu khi bị thương.
+        </i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Plasma</h4>
+        <p>
+          The liquid part of blood that carries cells, nutrients,
+          hormones and waste products.
+        </p>
+        <p><i>
+          Huyết tương là phần dịch lỏng vận chuyển tế bào, chất dinh
+          dưỡng, hormone và chất thải.
+        </i></p>
+      </div>
+
+    </div>
+
+    <h4>Blood pressure</h4>
+
+    <p>
+      Blood pressure is the force of blood pushing against the walls
+      of the arteries. It is recorded using two numbers:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Systolic pressure:</strong> the pressure when the heart
+        contracts and pumps blood.
+      </li>
+      <li>
+        <strong>Diastolic pressure:</strong> the pressure when the heart
+        relaxes between beats.
+      </li>
+    </ul>
+
+    <p>
+      Blood pressure is usually written as systolic over diastolic,
+      for example 120/80 mmHg. This is an example only, not a target
+      for every person.
+    </p>
+
+    <details class="vietnamese">
+      <summary>Huyết áp là gì?</summary>
+      <p>
+        Huyết áp là lực của máu tác động lên thành động mạch. Chỉ số
+        huyết áp gồm hai số: huyết áp tâm thu khi tim co bóp và huyết
+        áp tâm trương khi tim giãn ra giữa các nhịp đập.
+      </p>
+    </details>
+
+    <h4>What can affect circulation?</h4>
+
+    <ul>
+      <li>Physical activity and mobility.</li>
+      <li>Hydration and fluid balance.</li>
+      <li>Heart and blood vessel health.</li>
+      <li>Age-related changes.</li>
+      <li>Medical conditions and prescribed medicines.</li>
+      <li>Smoking and lifestyle factors.</li>
+    </ul>
+
+    <div class="warning-box">
+      <strong>In aged-care practice</strong>
+      <p>
+        Swelling in the legs, unusual skin colour, cold extremities,
+        dizziness or new fatigue may be relevant observations.
+        These signs can have different causes. Do not assume that
+        one symptom confirms a particular condition.
+      </p>
+    </div>
+
+  </section>
+
+  <hr>
+
+  <!-- RESPIRATORY SYSTEM -->
+
+  <section id="respiratory">
+
+    <h3>3. The respiratory system | Hệ hô hấp</h3>
+
+    <p>
+      The respiratory system allows the body to take in oxygen and
+      remove carbon dioxide. It includes the airways and lungs.
+    </p>
+
+    <p><i>
+      Hệ hô hấp giúp cơ thể hấp thụ oxy và thải carbon dioxide.
+      Hệ thống này bao gồm đường dẫn khí và phổi.
+    </i></p>
+
+    <h4>Main structures of the respiratory system</h4>
+
+    <div class="study-pathway">
+
+      <div class="pathway-card">
+        <h4>Nose and nasal cavity</h4>
+        <p>
+          Air enters through the nose, where it is filtered, warmed
+          and moistened.
+        </p>
+        <p><i>Mũi và khoang mũi lọc, làm ấm và làm ẩm không khí.</i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Pharynx and larynx</h4>
+        <p>
+          The pharynx is a passage behind the nose and mouth.
+          The larynx contains the vocal cords and connects to the
+          lower airway.
+        </p>
+        <p><i>
+          Hầu là đường dẫn phía sau mũi và miệng. Thanh quản chứa
+          dây thanh âm và nối với đường hô hấp dưới.
+        </i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Trachea</h4>
+        <p>
+          The windpipe carries air towards the lungs.
+        </p>
+        <p><i>Khí quản dẫn không khí xuống phổi.</i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Bronchi and bronchioles</h4>
+        <p>
+          The airways branch into smaller tubes inside the lungs.
+        </p>
+        <p><i>
+          Phế quản chia thành các nhánh nhỏ hơn bên trong phổi.
+        </i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Alveoli</h4>
+        <p>
+          Tiny air sacs where oxygen and carbon dioxide are exchanged.
+        </p>
+        <p><i>
+          Phế nang là các túi khí nhỏ, nơi trao đổi oxy và carbon dioxide.
+        </i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Diaphragm</h4>
+        <p>
+          The main muscle used for breathing, located beneath the lungs.
+        </p>
+        <p><i>
+          Cơ hoành là cơ chính tham gia vào quá trình hô hấp,
+          nằm bên dưới phổi.
+        </i></p>
+      </div>
+
+    </div>
+
+    <h4>How does breathing work?</h4>
+
+    <p>Breathing has two main phases:</p>
+
+    <div class="study-pathway">
+
+      <div class="pathway-card">
+        <h4>Inhalation | Hít vào</h4>
+        <ol>
+          <li>The diaphragm contracts and moves downwards.</li>
+          <li>The chest cavity expands.</li>
+          <li>Air moves into the lungs.</li>
+        </ol>
+        <p><i>
+          Cơ hoành co và hạ xuống, lồng ngực mở rộng, không khí đi vào phổi.
+        </i></p>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Exhalation | Thở ra</h4>
+        <ol>
+          <li>The diaphragm relaxes and moves upwards.</li>
+          <li>The chest cavity becomes smaller.</li>
+          <li>Air moves out of the lungs.</li>
+        </ol>
+        <p><i>
+          Cơ hoành giãn và nâng lên, lồng ngực thu nhỏ, không khí thoát ra ngoài.
+        </i></p>
+      </div>
+
+    </div>
+
+    <h4>Gas exchange in the lungs</h4>
+
+    <p>
+      Gas exchange takes place in the alveoli. Oxygen moves from the
+      air in the alveoli into the surrounding blood vessels. Carbon
+      dioxide moves from the blood into the alveoli and is removed
+      when a person breathes out.
+    </p>
+
+    <p><i>
+      Quá trình trao đổi khí diễn ra tại phế nang. Oxy đi từ không khí
+      trong phế nang vào các mạch máu xung quanh. Carbon dioxide đi
+      từ máu vào phế nang và được thải ra ngoài khi thở ra.
+    </i></p>
+
+    <div class="essential-box">
+      <strong>Remember:</strong>
+      <p>
+        The lungs bring oxygen into the body. The blood transports
+        oxygen to body tissues. Carbon dioxide is carried back to
+        the lungs to be exhaled.
+      </p>
+    </div>
+
+    <h4>Breathing rate</h4>
+
+    <p>
+      Respiratory rate is the number of breaths a person takes in
+      one minute. Changes in breathing rate, breathing effort or
+      breathing pattern may indicate a change in health.
+    </p>
+
+    <p>
+      Observe whether the person appears comfortable, is using extra
+      effort to breathe, is able to speak normally, or has a change
+      from their usual breathing pattern.
+    </p>
+
+    <details class="vietnamese">
+      <summary>Nhịp thở và dấu hiệu bất thường</summary>
+      <p>
+        Nhịp thở là số lần một người hít vào và thở ra trong một phút.
+        Nhân viên hỗ trợ cần chú ý khi người được chăm sóc thở nhanh
+        hoặc chậm bất thường, khó thở, phải gắng sức để thở hoặc có
+        thay đổi so với bình thường.
+      </p>
+    </details>
+
+  </section>
+
+  <hr>
+
+  <!-- SYSTEMS WORKING TOGETHER -->
+
+  <section id="systems-working-together">
+
+    <h3>4. How the cardiovascular and respiratory systems work together</h3>
+
+    <p>
+      The respiratory and cardiovascular systems depend on each other.
+      The respiratory system brings oxygen into the lungs, while the
+      cardiovascular system transports that oxygen through the blood
+      to the body's cells.
+    </p>
+
+    <h4>Follow the oxygen pathway</h4>
+
+    <ol>
+      <li>A person breathes air into the lungs.</li>
+      <li>Oxygen reaches the alveoli.</li>
+      <li>Oxygen moves into the blood.</li>
+      <li>The blood travels to the left side of the heart.</li>
+      <li>The heart pumps oxygen-rich blood around the body.</li>
+      <li>Body cells use oxygen to produce energy.</li>
+      <li>Carbon dioxide returns in the blood to the right side of the heart and then to the lungs.</li>
+      <li>Carbon dioxide is breathed out.</li>
+    </ol>
+
+    <div class="essential-box">
+      <strong>Connect the two systems:</strong>
+      <p>
+        If breathing is impaired, the body may not receive enough
+        oxygen. If circulation is impaired, oxygen may not be
+        transported effectively to body tissues.
+      </p>
+      <p><i>
+        Nếu hô hấp bị ảnh hưởng, cơ thể có thể không nhận đủ oxy.
+        Nếu tuần hoàn bị ảnh hưởng, oxy có thể không được vận chuyển
+        hiệu quả đến các mô.
+      </i></p>
+    </div>
+
+    <h4>Why does this matter during everyday activities?</h4>
+
+    <p>
+      Walking, showering, dressing and eating all require energy.
+      The heart and lungs work harder during physical activity to
+      supply the muscles with oxygen. A person who suddenly becomes
+      breathless or unusually tired while completing an activity
+      may be experiencing a change that needs to be reported.
+    </p>
+
+  </section>
+
+  <hr>
+
+  <!-- COMMON CONDITIONS -->
+
+  <section id="conditions">
+
+    <h3>5. Common cardiovascular and respiratory conditions</h3>
+
+    <p>
+      Older people may live with one or more long-term cardiovascular
+      or respiratory conditions. Support workers should understand
+      common terms and recognise changes that may need attention.
+    </p>
+
+    <h4>Cardiovascular conditions</h4>
+
+    <div class="case-study">
+
+      <h4>Hypertension | High blood pressure</h4>
+
+      <p>
+        Hypertension means blood pressure is persistently higher than
+        the recommended range. It is often called high blood pressure.
+        Many people do not experience obvious symptoms.
+      </p>
+
+      <p><i>
+        Tăng huyết áp là tình trạng huyết áp thường xuyên cao hơn
+        mức khuyến nghị. Nhiều người không có triệu chứng rõ ràng.
+      </i></p>
+
+      <p><strong>Possible relevance in aged care:</strong></p>
+      <ul>
+        <li>The person may have a history of hypertension.</li>
+        <li>They may take prescribed blood pressure medication.</li>
+        <li>Follow the care plan for monitoring and reporting.</li>
+      </ul>
+
+    </div>
+
+    <div class="case-study">
+
+      <h4>Heart failure | Suy tim</h4>
+
+      <p>
+        Heart failure occurs when the heart cannot pump blood as
+        effectively as the body needs. It does not mean the heart
+        has stopped working.
+      </p>
+
+      <p><strong>Possible signs and symptoms include:</strong></p>
+      <ul>
+        <li>Shortness of breath, particularly during activity or when lying down.</li>
+        <li>Swelling in the feet, ankles or legs.</li>
+        <li>Unusual tiredness or reduced activity tolerance.</li>
+        <li>Sudden changes in weight may occur due to fluid retention.</li>
+      </ul>
+
+      <p><i>
+        Suy tim là tình trạng tim không bơm máu hiệu quả như nhu cầu
+        của cơ thể. Các dấu hiệu có thể bao gồm khó thở, phù chân,
+        mệt mỏi và giảm khả năng vận động.
+      </i></p>
+
+    </div>
+
+    <div class="case-study">
+
+      <h4>Coronary artery disease | Bệnh động mạch vành</h4>
+
+      <p>
+        Coronary artery disease occurs when the blood vessels supplying
+        the heart muscle become narrowed or blocked, reducing blood
+        flow to the heart.
+      </p>
+
+      <p>
+        A person may experience chest discomfort, breathlessness,
+        sweating or nausea. Symptoms can vary, and some people may
+        have less typical symptoms.
+      </p>
+
+      <p><i>
+        Bệnh động mạch vành xảy ra khi các động mạch cung cấp máu
+        cho cơ tim bị hẹp hoặc tắc nghẽn, làm giảm lưu lượng máu đến tim.
+      </i></p>
+
+    </div>
+
+    <div class="case-study">
+
+      <h4>Arrhythmia | Rối loạn nhịp tim</h4>
+
+      <p>
+        An arrhythmia is an abnormal heart rhythm. The heartbeat may
+        be too fast, too slow or irregular.
+      </p>
+
+      <p>
+        Some people may notice palpitations, dizziness, fatigue or
+        breathlessness. Others may not notice any symptoms.
+      </p>
+
+    </div>
+
+    <h4>Respiratory conditions</h4>
+
+    <div class="case-study">
+
+      <h4>Chronic obstructive pulmonary disease (COPD)</h4>
+
+      <p>
+        COPD is a long-term lung condition that causes airflow
+        limitation and can make breathing difficult. It includes
+        conditions such as emphysema and chronic bronchitis.
+      </p>
+
+      <p><strong>Possible signs and symptoms include:</strong></p>
+      <ul>
+        <li>Persistent cough.</li>
+        <li>Increased mucus or sputum.</li>
+        <li>Shortness of breath.</li>
+        <li>Wheezing.</li>
+        <li>Reduced ability to complete physical activities.</li>
+      </ul>
+
+      <p><i>
+        COPD là bệnh phổi tắc nghẽn mạn tính, gây hạn chế luồng khí
+        và khiến người bệnh khó thở. Các dấu hiệu có thể bao gồm
+        ho kéo dài, nhiều đờm, thở khò khè và khó thở.
+      </i></p>
+
+    </div>
+
+    <div class="case-study">
+
+      <h4>Asthma | Hen suyễn</h4>
+
+      <p>
+        Asthma is a condition in which the airways become inflamed
+        and narrowed, making breathing difficult. Symptoms may include
+        wheezing, coughing, chest tightness and shortness of breath.
+      </p>
+
+      <p>
+        Symptoms can vary and may be triggered by factors such as
+        allergens, respiratory infections, exercise or cold air.
+      </p>
+
+    </div>
+
+    <div class="case-study">
+
+      <h4>Pneumonia | Viêm phổi</h4>
+
+      <p>
+        Pneumonia is an infection that causes inflammation in the
+        lungs. It can affect the air sacs and make it harder for
+        oxygen to move into the blood.
+      </p>
+
+      <p><strong>Possible signs in older people include:</strong></p>
+      <ul>
+        <li>Cough, with or without sputum.</li>
+        <li>Fever or chills.</li>
+        <li>Breathlessness.</li>
+        <li>Unusual tiredness or weakness.</li>
+        <li>New confusion or changes in behaviour.</li>
+        <li>Reduced appetite or mobility.</li>
+      </ul>
+
+      <p><i>
+        Viêm phổi là tình trạng nhiễm trùng gây viêm ở phổi.
+        Ở người cao tuổi, dấu hiệu có thể bao gồm ho, sốt, khó thở,
+        mệt mỏi, lú lẫn mới xuất hiện hoặc giảm khả năng vận động.
+      </i></p>
+
+    </div>
+
+    <div class="warning-box">
+      <strong>Important:</strong>
+      <p>
+        These symptoms can have several possible causes. A support
+        worker should not diagnose hypertension, heart failure,
+        pneumonia or any other condition. Report the person's actual
+        signs, symptoms and changes to the appropriate health
+        professional.
+      </p>
+    </div>
+
+  </section>
+
+  <hr>
+
+  <!-- RECOGNISING CHANGES -->
+
+  <section id="recognising-changes">
+
+    <h3>6. Recognising changes in cardiovascular and respiratory health</h3>
+
+    <p>
+      Knowing what is normal for a person is important. A change
+      from their usual condition may be more meaningful than a
+      single observation considered on its own.
+    </p>
+
+    <h4>What should a support worker observe?</h4>
+
+    <div class="study-pathway">
+
+      <div class="pathway-card">
+        <h4>Breathing</h4>
+        <ul>
+          <li>Breathing faster or slower than usual.</li>
+          <li>Shortness of breath.</li>
+          <li>Wheezing or noisy breathing.</li>
+          <li>Difficulty speaking due to breathlessness.</li>
+        </ul>
+      </div>
+
+      <div class="pathway-card">
+        <h4>Circulation</h4>
+        <ul>
+          <li>Unusual paleness or bluish colour.</li>
+          <li>Swelling in the legs or ankles.</li>
+          <li>Cold hands or feet.</li>
+          <li>New dizziness or faintness.</li>
+        </ul>
+      </div>
+
+      <div class="pathway-card">
+        <h4>General wellbeing</h4>
+        <ul>
+          <li>Unusual tiredness or weakness.</li>
+          <li>Reduced mobility or activity tolerance.</li>
+          <li>New confusion or changes in alertness.</li>
+          <li>Chest discomfort or pain.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <h4>When should concerns be reported?</h4>
+
+    <p>
+      Report changes promptly in accordance with the person's care
+      plan and workplace escalation procedures. Do not wait for a
+      routine handover if the person appears acutely unwell.
+    </p>
+
+    <div class="warning-box">
+      <strong>Emergency response</strong>
+      <p>
+        Severe difficulty breathing, collapse, unresponsiveness,
+        suspected heart attack or other signs of a life-threatening
+        emergency require an immediate emergency response. Follow
+        workplace emergency procedures and call 000 in Australia
+        when required. Do not leave the person alone if it is safe
+        to remain with them.
+      </p>
+      <p><i>
+        Nếu người được chăm sóc khó thở nghiêm trọng, bất tỉnh,
+        ngã quỵ hoặc có dấu hiệu cấp cứu đe doạ tính mạng, cần
+        thực hiện quy trình cấp cứu ngay lập tức. Tại Úc, gọi 000
+        khi cần thiết.
+      </i></p>
+    </div>
+
+    <h4>Observations and documentation</h4>
+
+    <p>
+      Record objective information in accordance with workplace
+      requirements. Include:
+    </p>
+
+    <ul>
+      <li>Date and time of the observation.</li>
+      <li>What you noticed and what the person reported.</li>
+      <li>Whether the change is different from their usual condition.</li>
+      <li>What activity the person was doing when the change occurred.</li>
+      <li>Who you reported the concern to and when.</li>
+      <li>Any instructions or actions taken within your role.</li>
+    </ul>
+
+    <div class="essential-box">
+      <strong>Write what you observe, not what you assume.</strong>
+      <p>
+        Instead of writing "resident has heart failure", document
+        the actual observation, for example: "Resident's ankles
+        appeared more swollen than yesterday. RN informed at 10:15 am."
+      </p>
+    </div>
+
+  </section>
+
+  <hr>
+
+  <!-- CASE STUDIES -->
+
+  <section id="case-studies">
+
+    <h3>7. Practical aged-care case studies | Tình huống thực tế</h3>
+
+    <p>
+      Read each scenario and consider what the support worker should
+      notice, do and report.
+    </p>
+
+    <!-- CASE 1 -->
+
+    <div class="case-study">
+
+      <span class="case-label">CASE 1 – RESPIRATORY SYSTEM</span>
+
+      <h4>Mr Brown – New shortness of breath</h4>
+
+      <p>
+        Mr Brown usually walks independently from his bedroom to
+        the dining room. Today, you notice that he is walking more
+        slowly, appears unusually tired and is breathing harder
+        than normal.
+      </p>
+
+      <p>
+        When you ask how he is feeling, he says,
+        "I feel a bit breathless today."
+      </p>
+
+      <details class="vietnamese">
+        <summary>Tình huống bằng tiếng Việt</summary>
+        <p>
+          Ông Brown thường tự đi bộ từ phòng ngủ đến phòng ăn.
+          Hôm nay, bạn nhận thấy ông đi chậm hơn, có vẻ mệt mỏi
+          bất thường và thở khó hơn bình thường.
+        </p>
+        <p>
+          Khi bạn hỏi thăm, ông nói: "Hôm nay tôi hơi khó thở."
+        </p>
+      </details>
+
+      <h4>What should the support worker do?</h4>
+
+      <ol>
+        <li>Stay with Mr Brown and assess whether he appears acutely unwell.</li>
+        <li>Stop the activity and support him to rest in a comfortable position, if appropriate.</li>
+        <li>Promptly report the change to the RN or appropriate supervisor.</li>
+        <li>Follow instructions and the workplace escalation procedure.</li>
+        <li>Document the observations and actions taken.</li>
+      </ol>
+
+      <div class="essential-box">
+        <strong>Key learning point</strong>
+        <p>
+          New or worsening breathlessness is a health change that
+          should be reported promptly. Do not assume it is simply
+          due to ageing or lack of fitness.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- CASE 2 -->
+
+    <div class="case-study">
+
+      <span class="case-label">CASE 2 – CARDIOVASCULAR SYSTEM</span>
+
+      <h4>Mrs Nguyen – Swelling in the lower legs</h4>
+
+      <p>
+        Mrs Nguyen has a history of a cardiovascular condition.
+        During morning personal care, you notice that both of her
+        ankles appear more swollen than usual. She tells you that
+        her shoes feel tighter and she has been more tired recently.
+      </p>
+
+      <details class="vietnamese">
+        <summary>Tình huống bằng tiếng Việt</summary>
+        <p>
+          Bà Nguyen có tiền sử bệnh tim mạch. Trong lúc hỗ trợ
+          chăm sóc cá nhân buổi sáng, bạn nhận thấy cả hai mắt cá
+          chân của bà sưng hơn bình thường. Bà cho biết giày dép
+          cảm thấy chật hơn và gần đây bà mệt mỏi hơn.
+        </p>
+      </details>
+
+      <h4>What should the support worker do?</h4>
+
+      <ul>
+        <li>Observe and describe the swelling without attempting to diagnose its cause.</li>
+        <li>Ask whether Mrs Nguyen has noticed any other changes, such as breathlessness, and report her response.</li>
+        <li>Inform the RN or appropriate supervisor promptly.</li>
+        <li>Follow the care plan and any instructions received.</li>
+        <li>Document the change objectively.</li>
+      </ul>
+
+      <div class="warning-box">
+        <strong>Do not assume:</strong>
+        <p>
+          Swollen ankles can have different causes. Do not independently
+          change medication, restrict fluids or recommend treatment.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- CASE 3 -->
+
+    <div class="case-study">
+
+      <span class="case-label">CASE 3 – RESPIRATORY SYSTEM AND GENERAL HEALTH</span>
+
+      <h4>Mr Lee – Cough and reduced appetite</h4>
+
+      <p>
+        Mr Lee usually enjoys breakfast and participates in morning
+        activities. Today, he has a persistent cough, appears weaker
+        than usual and has eaten very little. He also seems less
+        interested in talking.
+      </p>
+
+      <details class="vietnamese">
+        <summary>Tình huống bằng tiếng Việt</summary>
+        <p>
+          Ông Lee thường thích ăn sáng và tham gia các hoạt động
+          buổi sáng. Hôm nay, ông ho liên tục, yếu hơn bình thường
+          và ăn rất ít. Ông cũng ít nói chuyện hơn.
+        </p>
+      </details>
+
+      <h4>What should the support worker consider?</h4>
+
+      <ul>
+        <li>A new cough may indicate a change in respiratory health.</li>
+        <li>Reduced appetite and weakness may accompany illness.</li>
+        <li>Older people may show less typical signs of infection.</li>
+        <li>Changes in behaviour or alertness should also be reported.</li>
+      </ul>
+
+      <p>
+        Report the observations to the RN or appropriate supervisor.
+        Do not diagnose pneumonia or another infection.
+      </p>
+
+    </div>
+
+    <!-- CASE 4 -->
+
+    <div class="case-study">
+
+      <span class="case-label">CASE 4 – CARDIOVASCULAR AND RESPIRATORY SYSTEMS</span>
+
+      <h4>Mrs Taylor – Chest discomfort during activity</h4>
+
+      <p>
+        While walking with Mrs Taylor to the activity room, she
+        suddenly stops and tells you that she has discomfort in
+        her chest. She looks pale and says she feels unwell.
+      </p>
+
+      <details class="vietnamese">
+        <summary>Tình huống bằng tiếng Việt</summary>
+        <p>
+          Khi đang đi bộ cùng bà Taylor đến phòng sinh hoạt, bà
+          đột nhiên dừng lại và nói rằng bà cảm thấy khó chịu
+          ở ngực. Bà trông nhợt nhạt và nói rằng bà cảm thấy không khoẻ.
+        </p>
+      </details>
+
+      <h4>What should the support worker do?</h4>
+
+      <ul>
+        <li>Stop the activity immediately.</li>
+        <li>Stay with Mrs Taylor and seek urgent assistance.</li>
+        <li>Follow the workplace emergency procedure.</li>
+        <li>Call 000 when required by the emergency response procedure.</li>
+        <li>Do not leave her alone or delay seeking help.</li>
+      </ul>
+
+      <div class="warning-box">
+        <strong>Remember:</strong>
+        <p>
+          New chest discomfort, particularly with pallor or feeling
+          unwell, may be a medical emergency. Do not attempt to
+          determine the cause yourself.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <hr>
+
+  <!-- ASSESSMENT PRACTICE -->
+
+  <section id="assessment">
+
+    <h3>8. Assessment practice | Luyện tập đánh giá</h3>
+
+    <p>
+      Test your understanding of the cardiovascular and respiratory
+      systems. Select one answer for each question, then check your
+      response.
+    </p>
+
+    <div class="question">
+      <p><strong>Question 1.</strong> What is the main function of the cardiovascular system?</p>
+
+      <label><input type="radio" name="q1" value="a"> To digest food and absorb nutrients.</label>
+      <label><input type="radio" name="q1" value="b"> To transport blood, oxygen and nutrients around the body.</label>
+      <label><input type="radio" name="q1" value="c"> To control body movement.</label>
+
+      <button class="action-button" type="button" onclick="checkAnswer('q1','b','f1')">Check answer</button>
+      <div class="feedback" id="f1" aria-live="polite"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>Question 2.</strong> Which chamber pumps oxygen-rich blood to the rest of the body?</p>
+
+      <label><input type="radio" name="q2" value="a"> Right atrium.</label>
+      <label><input type="radio" name="q2" value="b"> Right ventricle.</label>
+      <label><input type="radio" name="q2" value="c"> Left ventricle.</label>
+
+      <button class="action-button" type="button" onclick="checkAnswer('q2','c','f2')">Check answer</button>
+      <div class="feedback" id="f2" aria-live="polite"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>Question 3.</strong> Where does gas exchange take place in the lungs?</p>
+
+      <label><input type="radio" name="q3" value="a"> Alveoli.</label>
+      <label><input type="radio" name="q3" value="b"> Trachea.</label>
+      <label><input type="radio" name="q3" value="c"> Diaphragm.</label>
+
+      <button class="action-button" type="button" onclick="checkAnswer('q3','a','f3')">Check answer</button>
+      <div class="feedback" id="f3" aria-live="polite"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>Question 4.</strong> Which blood component helps carry oxygen?</p>
+
+      <label><input type="radio" name="q4" value="a"> Platelets.</label>
+      <label><input type="radio" name="q4" value="b"> Red blood cells.</label>
+      <label><input type="radio" name="q4" value="c"> Plasma only.</label>
+
+      <button class="action-button" type="button" onclick="checkAnswer('q4','b','f4')">Check answer</button>
+      <div class="feedback" id="f4" aria-live="polite"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>Question 5.</strong> A resident is more breathless than usual when walking to the dining room. What should you do?</p>
+
+      <label><input type="radio" name="q5" value="a"> Assume this is a normal part of ageing.</label>
+      <label><input type="radio" name="q5" value="b"> Encourage the resident to continue walking.</label>
+      <label><input type="radio" name="q5" value="c"> Stop the activity, observe the resident and promptly report the change.</label>
+
+      <button class="action-button" type="button" onclick="checkAnswer('q5','c','f5')">Check answer</button>
+      <div class="feedback" id="f5" aria-live="polite"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>Question 6.</strong> Which statement about a support worker's role is correct?</p>
+
+      <label><input type="radio" name="q6" value="a"> Diagnose the cause of a resident's breathlessness.</label>
+      <label><input type="radio" name="q6" value="b"> Observe, document and report changes according to workplace procedures.</label>
+      <label><input type="radio" name="q6" value="c"> Change the resident's prescribed medication.</label>
+
+      <button class="action-button" type="button" onclick="checkAnswer('q6','b','f6')">Check answer</button>
+      <div class="feedback" id="f6" aria-live="polite"></div>
+    </div>
+
+    <h4>Scenario question – Apply your knowledge</h4>
+
+    <div class="case-study">
+
+      <p>
+        A resident who normally walks independently is now unusually
+        tired and breathless after walking a short distance.
+      </p>
+
+      <p><strong>Write down three observations you would report to the RN.</strong></p>
+
+      <textarea
+        id="scenario-answer"
+        rows="5"
+        style="width:100%;"
+        placeholder="1. What I observed...&#10;2. What the resident reported...&#10;3. What was different from usual..."></textarea>
+
+      <p>
+        <button class="action-button" type="button" onclick="showScenarioTip()">
+          Show guidance
+        </button>
+      </p>
+
+      <div class="feedback" id="scenario-tip">
+        <strong>Possible points to include:</strong>
+        <ul>
+          <li>The resident was more breathless than usual.</li>
+          <li>The resident appeared unusually tired after a short walk.</li>
+          <li>The resident's walking ability or activity tolerance had changed.</li>
+          <li>Include the time, activity and the resident's own words where possible.</li>
+        </ul>
+        <p>
+          Remember to report the change promptly and follow workplace
+          procedures. Your observations should be factual and objective.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
 
   <hr>
 
   <!-- REVISION -->
 
-  <h3>Quick revision | Ôn tập nhanh</h3>
+  <section id="revision">
 
-  <ul>
-    <li>The heart pumps blood around the body.</li>
-    <li>Arteries carry blood away from the heart.</li>
-    <li>Veins carry blood towards the heart.</li>
-    <li>Red blood cells transport oxygen.</li>
-    <li>The lungs take in oxygen and remove carbon dioxide.</li>
-    <li>Gas exchange occurs in the alveoli.</li>
-    <li>The heart and lungs work together to supply oxygen.</li>
-    <li>Support workers observe, document and report changes.</li>
-  </ul>
+    <h3>9. Revision checklist | Kiểm tra kiến thức</h3>
 
-  <p><i>
-    Tim bơm máu; động mạch đưa máu ra khỏi tim; tĩnh mạch đưa
-    máu về tim; phổi tiếp nhận oxy và loại bỏ carbon dioxide.
-    Nhân viên hỗ trợ cần quan sát, ghi chép và báo cáo những
-    thay đổi sức khoẻ.
-  </i></p>
+    <p>
+      Before completing this module, check that you can explain
+      each of the following topics.
+    </p>
 
-  <hr>
+    <ul class="revision-list">
+      <li>☐ Identify the four chambers of the heart.</li>
+      <li>☐ Explain the difference between arteries, veins and capillaries.</li>
+      <li>☐ Describe the main components and functions of blood.</li>
+      <li>☐ Explain systolic and diastolic blood pressure.</li>
+      <li>☐ Identify the main structures of the respiratory system.</li>
+      <li>☐ Explain inhalation, exhalation and gas exchange.</li>
+      <li>☐ Describe how the heart and lungs work together.</li>
+      <li>☐ Recognise common cardiovascular and respiratory conditions.</li>
+      <li>☐ Identify changes in breathing, circulation and general wellbeing.</li>
+      <li>☐ Explain how to document and report a health concern within your role.</li>
+    </ul>
 
-  <!-- KNOWLEDGE CHECK -->
+    <details class="vietnamese">
+      <summary>Danh sách ôn tập bằng tiếng Việt</summary>
+      <p>
+        Hãy đảm bảo bạn có thể giải thích cấu trúc và chức năng của
+        tim, mạch máu, máu và phổi; quá trình hô hấp và trao đổi khí;
+        cách hệ tim mạch và hô hấp phối hợp; các bệnh lý thường gặp
+        và cách nhận biết, ghi chép, báo cáo những thay đổi sức khoẻ.
+      </p>
+    </details>
 
-  <h3>Knowledge check | Kiểm tra kiến thức</h3>
+    <div class="progress-message">
+      <h4>Well done! | Hoàn thành bài học</h4>
+      <p>
+        You have explored how the cardiovascular and respiratory
+        systems function and how changes in these systems may affect
+        an older person's everyday activities and wellbeing.
+      </p>
+      <p>
+        The next step is to apply this knowledge when observing,
+        supporting and reporting changes in a person's health.
+      </p>
+    </div>
+
+  </section>
 
   <p>
-    Test your understanding of the cardiovascular and respiratory
-    systems. Think about each question before revealing the answer.
+    <a href="../index.html">← Return to CHCCCS041 module contents</a>
   </p>
-
-  <div class="case-question">
-    <p><b>1.</b> What is the main function of the heart?</p>
-    <details>
-      <summary>Show answer</summary>
-      <div class="answer">
-        To pump blood around the body.
-      </div>
-    </details>
-  </div>
-
-  <div class="case-question">
-    <p><b>2.</b> Which blood vessels carry blood away from the heart?</p>
-    <details>
-      <summary>Show answer</summary>
-      <div class="answer">
-        Arteries.
-      </div>
-    </details>
-  </div>
-
-  <div class="case-question">
-    <p><b>3.</b> Which blood cells carry oxygen?</p>
-    <details>
-      <summary>Show answer</summary>
-      <div class="answer">
-        Red blood cells, using haemoglobin.
-      </div>
-    </details>
-  </div>
-
-  <div class="case-question">
-    <p><b>4.</b> Where does gas exchange occur in the lungs?</p>
-    <details>
-      <summary>Show answer</summary>
-      <div class="answer">
-        In the alveoli.
-      </div>
-    </details>
-  </div>
-
-  <div class="case-question">
-    <p><b>5.</b> What muscle plays a major role in breathing?</p>
-    <details>
-      <summary>Show answer</summary>
-      <div class="answer">
-        The diaphragm.
-      </div>
-    </details>
-  </div>
-
-  <div class="case-question">
-    <p><b>6.</b> Which two body systems work together to deliver oxygen?</p>
-    <details>
-      <summary>Show answer</summary>
-      <div class="answer">
-        The cardiovascular and respiratory systems.
-      </div>
-    </details>
-  </div>
-
-  <div class="case-question">
-    <p><b>7.</b> What does COPD stand for?</p>
-    <details>
-      <summary>Show answer</summary>
-      <div class="answer">
-        Chronic obstructive pulmonary disease.
-      </div>
-    </details>
-  </div>
-
-  <div class="case-question">
-    <p><b>8.</b> What should you do if a resident develops severe shortness of breath?</p>
-    <details>
-      <summary>Show answer</summary>
-      <div class="answer">
-        Seek immediate emergency assistance according to
-        workplace procedures, including calling 000.
-        Notify the appropriate clinical staff.
-      </div>
-    </details>
-  </div>
-
-  <hr>
-
-  <!-- COMPLETION -->
-
-  <h3>Module completion checklist</h3>
-
-  <p>Before moving to the next module, make sure you can:</p>
-
-  <ul class="checklist">
-    <li>Identify the main parts of the heart.</li>
-    <li>Explain the role of blood and blood vessels.</li>
-    <li>Describe pulmonary and systemic circulation.</li>
-    <li>Identify the main structures of the respiratory system.</li>
-    <li>Explain inhalation, exhalation and gas exchange.</li>
-    <li>Describe how the heart and lungs work together.</li>
-    <li>Recognise common cardiovascular and respiratory conditions.</li>
-    <li>Identify changes and report concerns appropriately.</li>
-  </ul>
-
-  <div class="fact">
-    <b>Key message | Thông điệp chính</b>
-    <p>
-      A healthy cardiovascular and respiratory system is essential
-      for delivering oxygen and maintaining body functions.
-      Support workers help protect residents by recognising
-      changes early and reporting concerns promptly.
-    </p>
-    <p><i>
-      Hệ tim mạch và hệ hô hấp khoẻ mạnh rất quan trọng đối với
-      việc cung cấp oxy và duy trì hoạt động của cơ thể. Nhân viên
-      hỗ trợ góp phần bảo vệ người cao tuổi bằng cách nhận biết
-      sớm những thay đổi và báo cáo kịp thời.
-    </i></p>
-  </div>
-
-  <hr>
-
-  <div class="module-navigation">
-    <a href="module-02.html">← Previous: Medical Terminology</a>
-    <a href="module-04.html">Next: Musculoskeletal System →</a>
-  </div>
 
 </main>
 
-<footer>
-  <p>CareStudy Australia | CHC33021 Certificate III in Individual Support</p>
-  <p class="muted">
-    Educational resource. Follow workplace policies, care plans
-    and directions from authorised health professionals.
-  </p>
-</footer>
+<script>
+  function checkAnswer(questionName, correctAnswer, feedbackId) {
+    const selected = document.querySelector(
+      'input[name="' + questionName + '"]:checked'
+    );
+    const feedback = document.getElementById(feedbackId);
+
+    feedback.style.display = "block";
+
+    if (!selected) {
+      feedback.textContent = "Please select an answer before checking.";
+      return;
+    }
+
+    if (selected.value === correctAnswer) {
+      feedback.textContent = "Correct! Well done.";
+    } else {
+      feedback.textContent = "Not quite. Review the relevant section and try again.";
+    }
+  }
+
+  function showScenarioTip() {
+    const tip = document.getElementById("scenario-tip");
+    tip.style.display = "block";
+  }
+</script>
 
 </body>
 </html>
-
